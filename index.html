@@ -428,8 +428,15 @@
     const TECH_NAME_KEY = 'trolley_weekly_checks_tech_name';
     const CUSTOM_FB_KEY = 'trolley_weekly_checks_fb_config';
 
-    // Optional: Paste your Firebase web config object below so every coworker connects automatically on GitHub Pages
-    const EMBEDDED_FIREBASE_CONFIG = null;
+    // Embedded Firebase web config so every coworker connects automatically on GitHub Pages
+    const EMBEDDED_FIREBASE_CONFIG = {
+      apiKey: "AIzaSyDdECTLt4X4Roel1KPYfH7OXMt8z4e0I-Q",
+      authDomain: "trolley-weekly-checks-dbd71.firebaseapp.com",
+      projectId: "trolley-weekly-checks-dbd71",
+      storageBucket: "trolley-weekly-checks-dbd71.firebasestorage.app",
+      messagingSenderId: "221176045906",
+      appId: "1:221176045906:web:e14f6e64c1937cc992da8b"
+    };
 
     const DEFAULT_THRESHOLDS = {
       steerTread: { label: 'Steer Tires (DOT 4/32")', unit: '/32"', warn: 6, crit: 4 },
