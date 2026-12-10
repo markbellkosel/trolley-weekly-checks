@@ -1,5 +1,6 @@
+```html
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
@@ -10,32 +11,82 @@
   <meta name="theme-color" content="#3D6B35" />
   <title>Trolley Weekly Checks</title>
   <link rel="manifest" href="./manifest.json?v=3" />
-  <link id="app-icon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23477A3E'/%3E%3Cstop offset='100%25' stop-color='%232D5327'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cline x1='34' y1='138' x2='128' y2='138' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='222' y1='138' x2='396' y2='138' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M72 126 C118 96, 198 84, 214 128 C224 156, 194 176, 162 172 C136 168, 128 144, 146 132 C160 123, 182 132, 178 146 C175 156, 158 156, 156 147' fill='none' stroke='%23FFFFFF' stroke-width='7.5' stroke-linecap='round'/%3E%3Cpath d='M138 172 C116 154, 86 150, 82 160 C79 167, 108 166, 134 176 Z' fill='%23FFFFFF'/%3E%3Cpath d='M104 184 C82 170, 52 162, 48 171 C45 178, 76 184, 102 188 Z' fill='%23FFFFFF'/%3E%3Cpath d='M110 198 C88 194, 64 198, 64 205 C64 211, 90 207, 112 201 Z' fill='%23FFFFFF'/%3E%3Cg transform='rotate(-9.5 256 266)' fill='%23FFFFFF' font-family='Georgia, Times New Roman, serif'%3E%3Ctext x='46' y='214' font-size='64' font-style='italic'%3EInterurban%3C/text%3E%3Ctext x='36' y='324' font-size='114' font-weight='700' letter-spacing='2'%3ETROLLEY%3C/text%3E%3C/g%3E%3Cline x1='174' y1='388' x2='318' y2='388' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='422' y1='388' x2='482' y2='388' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M202 398 C242 426, 314 436, 330 394 C340 368, 312 348, 282 352 C258 356, 250 378, 267 390 C280 399, 300 390, 297 377 C294 368, 278 368, 276 376' fill='none' stroke='%23FFFFFF' stroke-width='7.5' stroke-linecap='round'/%3E%3Cpath d='M334 388 C362 358, 412 344, 422 362 C429 374, 404 378, 394 368 C384 358, 356 374, 326 418' fill='none' stroke='%23FFFFFF' stroke-width='8.5' stroke-linecap='round'/%3E%3Cpath d='M346 372 C344 350, 352 332, 360 334 C366 336, 356 356, 350 372 Z' fill='%23FFFFFF'/%3E%3Cpath d='M362 364 C366 342, 378 326, 385 330 C391 334, 376 352, 366 364 Z' fill='%23FFFFFF'/%3E%3Cpath d='M378 360 C388 342, 402 332, 407 338 C412 343, 394 354, 382 361 Z' fill='%23FFFFFF'/%3E%3Cpath d='M342 414 C372 394, 402 384, 412 390 C419 394, 384 406, 344 418 Z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
-  <link id="apple-touch-icon" rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23477A3E'/%3E%3Cstop offset='100%25' stop-color='%232D5327'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cline x1='34' y1='138' x2='128' y2='138' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='222' y1='138' x2='396' y2='138' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M72 126 C118 96, 198 84, 214 128 C224 156, 194 176, 162 172 C136 168, 128 144, 146 132 C160 123, 182 132, 178 146 C175 156, 158 156, 156 147' fill='none' stroke='%23FFFFFF' stroke-width='7.5' stroke-linecap='round'/%3E%3Cpath d='M138 172 C116 154, 86 150, 82 160 C79 167, 108 166, 134 176 Z' fill='%23FFFFFF'/%3E%3Cpath d='M104 184 C82 170, 52 162, 48 171 C45 178, 76 184, 102 188 Z' fill='%23FFFFFF'/%3E%3Cpath d='M110 198 C88 194, 64 198, 64 205 C64 211, 90 207, 112 201 Z' fill='%23FFFFFF'/%3E%3Cg transform='rotate(-9.5 256 266)' fill='%23FFFFFF' font-family='Georgia, Times New Roman, serif'%3E%3Ctext x='46' y='214' font-size='64' font-style='italic'%3EInterurban%3C/text%3E%3Ctext x='36' y='324' font-size='114' font-weight='700' letter-spacing='2'%3ETROLLEY%3C/text%3E%3C/g%3E%3Cline x1='174' y1='388' x2='318' y2='388' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='422' y1='388' x2='482' y2='388' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M202 398 C242 426, 314 436, 330 394 C340 368, 312 348, 282 352 C258 356, 250 378, 267 390 C280 399, 300 390, 297 377 C294 368, 278 368, 276 376' fill='none' stroke='%23FFFFFF' stroke-width='7.5' stroke-linecap='round'/%3E%3Cpath d='M334 388 C362 358, 412 344, 422 362 C429 374, 404 378, 394 368 C384 358, 356 374, 326 418' fill='none' stroke='%23FFFFFF' stroke-width='8.5' stroke-linecap='round'/%3E%3Cpath d='M346 372 C344 350, 352 332, 360 334 C366 336, 356 356, 350 372 Z' fill='%23FFFFFF'/%3E%3Cpath d='M362 364 C366 342, 378 326, 385 330 C391 334, 376 352, 366 364 Z' fill='%23FFFFFF'/%3E%3Cpath d='M378 360 C388 342, 402 332, 407 338 C412 343, 394 354, 382 361 Z' fill='%23FFFFFF'/%3E%3Cpath d='M342 414 C372 394, 402 384, 412 390 C419 394, 384 406, 344 418 Z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
-  <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', function () {
-        navigator.serviceWorker.register('./sw.js?v=3').catch(function () {});
-      });
-    }
-  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23477A3E'/%3E%3Cstop offset='100%25' stop-color='%232D5327'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cline x1='34' y1='138' x2='128' y2='138' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='222' y1='138' x2='396' y2='138' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M72 126 C118 96, 198 84, 214 128 C224 156, 194 176, 162 172 C136 168, 128 144, 146 132 C160 123, 182 132, 178 146 C175 156, 158 156, 156 147' fill='none' stroke='%23FFFFFF' stroke-width='7.5' stroke-linecap='round'/%3E%3Cpath d='M138 172 C116 154, 86 150, 82 160 C79 167, 108 166, 134 176 Z' fill='%23FFFFFF'/%3E%3Cpath d='M104 184 C82 170, 52 162, 48 171 C45 178, 76 184, 102 188 Z' fill='%23FFFFFF'/%3E%3Cpath d='M110 198 C88 194, 64 198, 64 205 C64 211, 90 207, 112 201 Z' fill='%23FFFFFF'/%3E%3Cg transform='rotate(-9.5 256 266)' fill='%23FFFFFF' font-family='Georgia, Times New Roman, serif'%3E%3Ctext x='46' y='214' font-size='64' font-style='italic'%3EInterurban%3C/text%3E%3Ctext x='36' y='324' font-size='114' font-weight='700' letter-spacing='2'%3ETROLLEY%3C/text%3E%3C/g%3E%3Cline x1='174' y1='388' x2='318' y2='388' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='422' y1='388' x2='482' y2='388' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M202 398 C242 426, 314 436, 330 394 C340 368, 312 348, 282 352 C258 356, 250 378, 267 390 C280 399, 300 390, 297 377 C294 368, 278 368, 276 376' fill='none' stroke='%23FFFFFF' stroke-width='7.5' stroke-linecap='round'/%3E%3Cpath d='M334 388 C362 358, 412 344, 422 362 C429 374, 404 378, 394 368 C384 358, 356 374, 326 418' fill='none' stroke='%23FFFFFF' stroke-width='8.5' stroke-linecap='round'/%3E%3Cpath d='M346 372 C344 350, 352 332, 360 334 C366 336, 356 356, 350 372 Z' fill='%23FFFFFF'/%3E%3Cpath d='M362 364 C366 342, 378 326, 385 330 C391 334, 376 352, 366 364 Z' fill='%23FFFFFF'/%3E%3Cpath d='M378 360 C388 342, 402 332, 407 338 C412 343, 394 354, 382 361 Z' fill='%23FFFFFF'/%3E%3Cpath d='M342 414 C372 394, 402 384, 412 390 C419 394, 384 406, 344 418 Z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+
   <script src="https://cdn.tailwindcss.com"></script>
+  <script type="module">
+    window.__cloudSync = { ready: false, mode: 'local', push: null };
+    async function initCloudSync() {
+      try {
+        if (typeof __firebase_config === 'undefined' || !__firebase_config) return;
+        const { initializeApp } = await import('https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js');
+        const { getAuth, signInAnonymously, signInWithCustomToken } = await import('https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js');
+        const { getFirestore, doc, setDoc, onSnapshot } = await import('https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js');
+
+        const firebaseConfig = JSON.parse(__firebase_config);
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'trolley-weekly-checks';
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+        if (!auth.currentUser) return;
+
+        const stateDocRef = doc(db, 'artifacts', appId, 'public', 'data', 'fleetState', 'shared');
+
+        window.__cloudSync.push = async function (stateObj) {
+          if (!auth.currentUser) return;
+          try {
+            await setDoc(stateDocRef, {
+              payload: JSON.stringify(stateObj),
+              updatedAt: Date.now(),
+            });
+          } catch (err) {
+            console.error('Cloud sync write failed:', err);
+          }
+        };
+
+        onSnapshot(
+          stateDocRef,
+          function (snap) {
+            window.__cloudSync.ready = true;
+            window.__cloudSync.mode = 'live';
+            if (snap.exists() && snap.data().payload && typeof window.__applyRemoteState === 'function') {
+              window.__applyRemoteState(JSON.parse(snap.data().payload));
+            } else if (!snap.exists() && typeof window.__getCurrentState === 'function') {
+              window.__cloudSync.push(window.__getCurrentState());
+            }
+          },
+          function (err) {
+            console.error('Cloud sync listener error:', err);
+          }
+        );
+      } catch (e) {
+        console.warn('Running in local/GitHub Pages mode:', e);
+      }
+    }
+    initCloudSync();
+  </script>
+
   <style>
-    * { box-sizing: border-box; }
     html, body {
-      margin: 0;
-      padding: 0;
       background-color: #0B1120;
       color: #F1F5F9;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       -webkit-tap-highlight-color: transparent;
+      margin: 0;
+      padding: 0;
     }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
-<body class="bg-[#0B1120] text-slate-100 antialiased min-h-screen">
-  <div id="root"></div>
+<body class="bg-[#0B1120] text-slate-100 antialiased">
+  <div id="app"></div>
 
   <script>
     (function () {
@@ -49,47 +100,8 @@
       };
 
       const PAD_CHOICES = [100, 75, 50, 25, 10, 0];
-      const ROTOR_OPTIONS = ['Ok', 'Small lip', 'Bad lip'];
-      const BALANCE_OPTIONS = ['Even', 'Imbalance'];
-
-      const TIRE_POSITIONS = [
-        { key: 'leftSteer', label: 'Left Steer', axle: 'steer' },
-        { key: 'rightSteer', label: 'Right Steer', axle: 'steer' },
-        { key: 'leftOuterDrive', label: 'Left Outer Drive', axle: 'drive' },
-        { key: 'leftInnerDrive', label: 'Left Inner Drive', axle: 'drive' },
-        { key: 'rightInnerDrive', label: 'Right Inner Drive', axle: 'drive' },
-        { key: 'rightOuterDrive', label: 'Right Outer Drive', axle: 'drive' },
-      ];
-
-      const ICONS = {
-        gauge: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg>',
-        checkSquare: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="m9 12 2 2 4-4"/></svg>',
-        message: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>',
-        sliders: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="4" y1="21" y2="14"/><line x1="4" x2="4" y1="10" y2="3"/><line x1="12" x2="12" y1="21" y2="12"/><line x1="12" x2="12" y1="8" y2="3"/><line x1="20" x2="20" y1="21" y2="16"/><line x1="20" x2="20" y1="12" y2="3"/><line x1="2" x2="6" y1="14" y2="14"/><line x1="10" x2="14" y1="8" y2="8"/><line x1="18" x2="22" y1="16" y2="16"/></svg>',
-        bell: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>',
-        phone: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>',
-        search: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>',
-        wrench: '<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
-        history: '<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>',
-        edit: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>',
-        trash: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>',
-        plus: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>',
-        send: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>',
-        arrowRight: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>',
-        x: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>',
-        download: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>',
-        upload: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>',
-        clock: '<svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
-        checkCircle: '<svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>',
-      };
-
-      function esc(str) {
-        return String(str ?? '')
-          .replace(/&/g, '&amp;')
-          .replace(/</g, '&lt;')
-          .replace(/>/g, '&gt;')
-          .replace(/"/g, '&quot;');
-      }
+      const ROTOR_CHOICES = ['Ok', 'Small lip', 'Bad lip'];
+      const BALANCE_CHOICES = ['Even', 'Imbalance'];
 
       function getCurrentFridayCycle() {
         const now = new Date();
@@ -101,125 +113,110 @@
       }
 
       function getPreviousFridayCycle(weeksAgo) {
-        const fri = new Date(getCurrentFridayCycle() + 'T12:00:00');
-        fri.setDate(fri.getDate() - weeksAgo * 7);
-        return fri.toISOString().split('T')[0];
-      }
-
-      function formatDateTime(isoStr) {
-        if (!isoStr) return 'Never';
-        try {
-          const d = new Date(isoStr);
-          return d.toLocaleString('en-US', {
-            month: 'short',
-            day: 'numeric',
-            hour: 'numeric',
-            minute: '2-digit',
-          });
-        } catch (e) {
-          return isoStr;
-        }
+        const currentFri = new Date(getCurrentFridayCycle() + 'T12:00:00');
+        currentFri.setDate(currentFri.getDate() - (weeksAgo || 1) * 7);
+        return currentFri.toISOString().split('T')[0];
       }
 
       function createInitialData() {
-        const currentCycle = getCurrentFridayCycle();
-        const lastWeek = getPreviousFridayCycle(1);
-        const twoWeeksAgo = getPreviousFridayCycle(2);
+        const cur = getCurrentFridayCycle();
+        const prev = getPreviousFridayCycle(1);
+        const twoAgo = getPreviousFridayCycle(2);
 
         return {
           smsPhone: '+1 (574) 555-0194',
           webhookUrl: '',
           thresholds: JSON.parse(JSON.stringify(DEFAULT_THRESHOLDS)),
           buses: [
-            { id: 'bus-9011', unitNumber: '9011', status: 'Active', lastCheckedCycle: currentCycle, lastCheckedTimestamp: currentCycle + 'T08:10:00' },
-            { id: 'bus-9012', unitNumber: '9012', status: 'Active', lastCheckedCycle: currentCycle, lastCheckedTimestamp: currentCycle + 'T08:25:00' },
-            { id: 'bus-9013', unitNumber: '9013', status: 'Active', lastCheckedCycle: lastWeek, lastCheckedTimestamp: lastWeek + 'T09:10:00' },
-            { id: 'bus-9014', unitNumber: '9014', status: 'Active', lastCheckedCycle: currentCycle, lastCheckedTimestamp: currentCycle + 'T08:45:00' },
-            { id: 'bus-9015', unitNumber: '9015', status: 'Active', lastCheckedCycle: lastWeek, lastCheckedTimestamp: lastWeek + 'T08:50:00' },
-            { id: 'bus-9016', unitNumber: '9016', status: 'Active', lastCheckedCycle: currentCycle, lastCheckedTimestamp: currentCycle + 'T09:02:00' },
-            { id: 'bus-9017', unitNumber: '9017', status: 'Active', lastCheckedCycle: lastWeek, lastCheckedTimestamp: lastWeek + 'T09:18:00' },
-            { id: 'bus-9018', unitNumber: '9018', status: 'Active', lastCheckedCycle: currentCycle, lastCheckedTimestamp: currentCycle + 'T09:15:00' },
-            { id: 'bus-9019', unitNumber: '9019', status: 'Active', lastCheckedCycle: lastWeek, lastCheckedTimestamp: lastWeek + 'T09:30:00' },
-            { id: 'bus-9020', unitNumber: '9020', status: 'Active', lastCheckedCycle: currentCycle, lastCheckedTimestamp: currentCycle + 'T09:28:00' },
+            { id: 'bus-9011', unitNumber: '9011', status: 'Active', lastCheckedCycle: cur, lastCheckedTimestamp: cur + 'T08:10:00' },
+            { id: 'bus-9012', unitNumber: '9012', status: 'Active', lastCheckedCycle: cur, lastCheckedTimestamp: cur + 'T08:25:00' },
+            { id: 'bus-9013', unitNumber: '9013', status: 'Active', lastCheckedCycle: prev, lastCheckedTimestamp: prev + 'T09:10:00' },
+            { id: 'bus-9014', unitNumber: '9014', status: 'Active', lastCheckedCycle: cur, lastCheckedTimestamp: cur + 'T08:45:00' },
+            { id: 'bus-9015', unitNumber: '9015', status: 'Active', lastCheckedCycle: prev, lastCheckedTimestamp: prev + 'T08:50:00' },
+            { id: 'bus-9016', unitNumber: '9016', status: 'Active', lastCheckedCycle: cur, lastCheckedTimestamp: cur + 'T09:02:00' },
+            { id: 'bus-9017', unitNumber: '9017', status: 'Active', lastCheckedCycle: prev, lastCheckedTimestamp: prev + 'T09:18:00' },
+            { id: 'bus-9018', unitNumber: '9018', status: 'Active', lastCheckedCycle: cur, lastCheckedTimestamp: cur + 'T09:15:00' },
+            { id: 'bus-9019', unitNumber: '9019', status: 'Active', lastCheckedCycle: prev, lastCheckedTimestamp: prev + 'T09:30:00' },
+            { id: 'bus-9020', unitNumber: '9020', status: 'Active', lastCheckedCycle: cur, lastCheckedTimestamp: cur + 'T09:28:00' },
           ],
           logs: [
             {
-              id: 'log-101', busId: 'bus-9011', unitNumber: '9011', cycleDate: currentCycle, timestamp: currentCycle + 'T08:10:00',
+              id: 'log-101', busId: 'bus-9011', unitNumber: '9011', checkedBy: 'Mike', cycleDate: cur, timestamp: cur + 'T08:10:00',
               leftSteer: 11, rightSteer: 11, leftOuterDrive: 9, leftInnerDrive: 9, rightInnerDrive: 8, rightOuterDrive: 9,
               steerBrakePads: 75, steerRotors: 'Ok', steerBrakeBalance: 'Even',
               driveBrakePads: 75, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: 'All 6 tires wearing evenly. Brakes look good.',
+              notes: 'All 6 tires wearing evenly. Brakes look good.'
             },
             {
-              id: 'log-102', busId: 'bus-9012', unitNumber: '9012', cycleDate: currentCycle, timestamp: currentCycle + 'T08:25:00',
+              id: 'log-102', busId: 'bus-9012', unitNumber: '9012', checkedBy: 'Mike', cycleDate: cur, timestamp: cur + 'T08:25:00',
               leftSteer: 4, rightSteer: 7, leftOuterDrive: 6, leftInnerDrive: 4, rightInnerDrive: 6, rightOuterDrive: 7,
               steerBrakePads: 25, steerRotors: 'Small lip', steerBrakeBalance: 'Imbalance',
               driveBrakePads: 50, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: 'Left steer at DOT 4/32" limit. Noticeable L/R steer pad wear imbalance.',
+              notes: 'Left steer at DOT 4/32" limit. Noticeable L/R steer pad wear imbalance.'
             },
             {
-              id: 'log-111', busId: 'bus-9012', unitNumber: '9012', cycleDate: twoWeeksAgo, timestamp: twoWeeksAgo + 'T08:30:00',
-              leftSteer: 6, rightSteer: 8, leftOuterDrive: 7, leftInnerDrive: 5, rightInnerDrive: 7, rightOuterDrive: 8,
-              steerBrakePads: 50, steerRotors: 'Ok', steerBrakeBalance: 'Even',
-              driveBrakePads: 75, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: 'Left steer tread trending down.',
-            },
-            {
-              id: 'log-103', busId: 'bus-9014', unitNumber: '9014', cycleDate: currentCycle, timestamp: currentCycle + 'T08:45:00',
+              id: 'log-103', busId: 'bus-9014', unitNumber: '9014', checkedBy: 'Sarah', cycleDate: cur, timestamp: cur + 'T08:45:00',
               leftSteer: 9, rightSteer: 9, leftOuterDrive: 7, leftInnerDrive: 6, rightInnerDrive: 3, rightOuterDrive: 7,
               steerBrakePads: 75, steerRotors: 'Ok', steerBrakeBalance: 'Even',
               driveBrakePads: 25, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: 'Right inner drive wearing faster; drive pads at 25%.',
+              notes: 'Right inner drive wearing faster; drive pads at 25%.'
             },
             {
-              id: 'log-104', busId: 'bus-9016', unitNumber: '9016', cycleDate: currentCycle, timestamp: currentCycle + 'T09:02:00',
+              id: 'log-104', busId: 'bus-9016', unitNumber: '9016', checkedBy: 'Sarah', cycleDate: cur, timestamp: cur + 'T09:02:00',
               leftSteer: 10, rightSteer: 10, leftOuterDrive: 8, leftInnerDrive: 8, rightInnerDrive: 8, rightOuterDrive: 8,
               steerBrakePads: 75, steerRotors: 'Ok', steerBrakeBalance: 'Even',
               driveBrakePads: 75, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: '',
+              notes: ''
             },
             {
-              id: 'log-105', busId: 'bus-9018', unitNumber: '9018', cycleDate: currentCycle, timestamp: currentCycle + 'T09:15:00',
+              id: 'log-105', busId: 'bus-9018', unitNumber: '9018', checkedBy: 'Mike', cycleDate: cur, timestamp: cur + 'T09:15:00',
               leftSteer: 12, rightSteer: 12, leftOuterDrive: 10, leftInnerDrive: 10, rightInnerDrive: 9, rightOuterDrive: 10,
               steerBrakePads: 100, steerRotors: 'Ok', steerBrakeBalance: 'Even',
               driveBrakePads: 75, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: '',
+              notes: ''
             },
             {
-              id: 'log-106', busId: 'bus-9020', unitNumber: '9020', cycleDate: currentCycle, timestamp: currentCycle + 'T09:28:00',
+              id: 'log-106', busId: 'bus-9020', unitNumber: '9020', checkedBy: 'Mike', cycleDate: cur, timestamp: cur + 'T09:28:00',
               leftSteer: 13, rightSteer: 13, leftOuterDrive: 11, leftInnerDrive: 11, rightInnerDrive: 11, rightOuterDrive: 11,
               steerBrakePads: 100, steerRotors: 'Ok', steerBrakeBalance: 'Even',
               driveBrakePads: 100, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: '',
+              notes: ''
             },
             {
-              id: 'log-107', busId: 'bus-9013', unitNumber: '9013', cycleDate: lastWeek, timestamp: lastWeek + 'T09:10:00',
+              id: 'log-107', busId: 'bus-9013', unitNumber: '9013', checkedBy: 'Mike', cycleDate: prev, timestamp: prev + 'T09:10:00',
               leftSteer: 9, rightSteer: 8, leftOuterDrive: 7, leftInnerDrive: 7, rightInnerDrive: 7, rightOuterDrive: 8,
               steerBrakePads: 50, steerRotors: 'Ok', steerBrakeBalance: 'Even',
               driveBrakePads: 50, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: '',
+              notes: ''
             },
             {
-              id: 'log-108', busId: 'bus-9015', unitNumber: '9015', cycleDate: lastWeek, timestamp: lastWeek + 'T08:50:00',
+              id: 'log-108', busId: 'bus-9015', unitNumber: '9015', checkedBy: 'Sarah', cycleDate: prev, timestamp: prev + 'T08:50:00',
               leftSteer: 10, rightSteer: 10, leftOuterDrive: 8, leftInnerDrive: 8, rightInnerDrive: 8, rightOuterDrive: 9,
               steerBrakePads: 75, steerRotors: 'Ok', steerBrakeBalance: 'Even',
               driveBrakePads: 75, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: '',
+              notes: ''
             },
             {
-              id: 'log-109', busId: 'bus-9017', unitNumber: '9017', cycleDate: lastWeek, timestamp: lastWeek + 'T09:18:00',
+              id: 'log-109', busId: 'bus-9017', unitNumber: '9017', checkedBy: 'Mike', cycleDate: prev, timestamp: prev + 'T09:18:00',
               leftSteer: 11, rightSteer: 11, leftOuterDrive: 9, leftInnerDrive: 9, rightInnerDrive: 9, rightOuterDrive: 9,
               steerBrakePads: 75, steerRotors: 'Ok', steerBrakeBalance: 'Even',
               driveBrakePads: 75, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: '',
+              notes: ''
             },
             {
-              id: 'log-110', busId: 'bus-9019', unitNumber: '9019', cycleDate: lastWeek, timestamp: lastWeek + 'T09:30:00',
+              id: 'log-110', busId: 'bus-9019', unitNumber: '9019', checkedBy: 'Sarah', cycleDate: prev, timestamp: prev + 'T09:30:00',
               leftSteer: 12, rightSteer: 12, leftOuterDrive: 10, leftInnerDrive: 10, rightInnerDrive: 10, rightOuterDrive: 10,
               steerBrakePads: 100, steerRotors: 'Ok', steerBrakeBalance: 'Even',
               driveBrakePads: 75, driveRotors: 'Ok', driveBrakeBalance: 'Even',
-              notes: '',
+              notes: ''
             },
+            {
+              id: 'log-111', busId: 'bus-9012', unitNumber: '9012', checkedBy: 'Mike', cycleDate: twoAgo, timestamp: twoAgo + 'T08:30:00',
+              leftSteer: 6, rightSteer: 8, leftOuterDrive: 7, leftInnerDrive: 5, rightInnerDrive: 7, rightOuterDrive: 8,
+              steerBrakePads: 50, steerRotors: 'Ok', steerBrakeBalance: 'Even',
+              driveBrakePads: 75, driveRotors: 'Ok', driveBrakeBalance: 'Even',
+              notes: 'Left steer tread trending down.'
+            }
           ],
           alerts: [
             {
@@ -227,22 +224,22 @@
               type: 'THRESHOLD',
               severity: 'CRITICAL',
               unitNumber: '9012',
-              timestamp: currentCycle + 'T08:25:05',
+              timestamp: cur + 'T08:25:05',
               recipient: '+1 (574) 555-0194',
-              message: 'TROLLEY WEEKLY CHECKS ALERT [Unit #9012]: Left Steer: 4/32" (DOT LIMIT <= 4/32"), Left Inner Drive: 4/32" (WARN <= 4/32"), Steer Brake Pads: 25% (WARN <= 35%), Steer Brakes: L/R Imbalance.',
-              read: false,
+              message: 'TROLLEY WEEKLY CHECKS ALERT [Unit #9012 by Mike]: Left Steer: 4/32" (DOT LIMIT <= 4/32"), Left Inner Drive: 4/32" (WARN <= 4/32"), Steer Brake Pads: 25% (WARN <= 35%), Steer Brakes: L/R Imbalance.',
+              read: false
             },
             {
               id: 'alert-2',
               type: 'THRESHOLD',
               severity: 'WARNING',
               unitNumber: '9014',
-              timestamp: currentCycle + 'T08:45:12',
+              timestamp: cur + 'T08:45:12',
               recipient: '+1 (574) 555-0194',
-              message: 'TROLLEY WEEKLY CHECKS WARN [Unit #9014]: Right Inner Drive: 3/32" (WARN <= 4/32"), Drive Brake Pads: 25% (WARN <= 35%).',
-              read: true,
-            },
-          ],
+              message: 'TROLLEY WEEKLY CHECKS WARN [Unit #9014 by Sarah]: Right Inner Drive: 3/32" (WARN <= 4/32"), Drive Brake Pads: 25% (WARN <= 35%).',
+              read: true
+            }
+          ]
         };
       }
 
@@ -260,11 +257,31 @@
       }
 
       let appData = loadState();
-      function saveState() {
+      let techName = '';
+      try { techName = localStorage.getItem('trolley_tech_name') || ''; } catch (e) {}
+
+      function saveState(skipCloud) {
         try {
           localStorage.setItem(STORAGE_KEY, JSON.stringify(appData));
         } catch (e) {}
+        if (!skipCloud && window.__cloudSync && typeof window.__cloudSync.push === 'function') {
+          window.__cloudSync.push(appData);
+        }
       }
+
+      window.__getCurrentState = function () { return appData; };
+      window.__applyRemoteState = function (remoteData) {
+        if (!remoteData || !Array.isArray(remoteData.buses) || !remoteData.thresholds) return;
+        appData = remoteData;
+        saveState(true);
+        if (ui.tab === 'inspect' && ui.form) {
+          const prevBus = ui.form.busId;
+          const prevNotes = ui.form.notes;
+          initCheckInForm(prevBus);
+          ui.form.notes = prevNotes;
+        }
+        render();
+      };
 
       const ui = {
         tab: 'dashboard',
@@ -272,39 +289,58 @@
         filter: 'ALL',
         priorOpen: {},
         toast: null,
-        toastTimer: null,
-        modal: null,
         form: null,
+        busModal: null,
       };
 
       function showToast(title, subtitle, tone) {
         ui.toast = { title, subtitle, tone: tone || 'info' };
-        if (ui.toastTimer) clearTimeout(ui.toastTimer);
-        ui.toastTimer = setTimeout(function () {
-          ui.toast = null;
-          render();
-        }, 4200);
+        render();
+        setTimeout(function () {
+          if (ui.toast && ui.toast.title === title) {
+            ui.toast = null;
+            render();
+          }
+        }, 4000);
       }
 
-      function evaluateMetric(value, cfg) {
-        const num = Number(value);
-        if (isNaN(num)) return 'OK';
-        if (num <= Number(cfg.crit)) return 'CRITICAL';
-        if (num <= Number(cfg.warn)) return 'WARNING';
+      function esc(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function formatDateTime(isoStr) {
+        if (!isoStr) return 'Never';
+        try {
+          const d = new Date(isoStr);
+          return d.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+        } catch (e) {
+          return isoStr;
+        }
+      }
+
+      function evalNum(val, cfg) {
+        const n = Number(val);
+        if (isNaN(n)) return 'OK';
+        if (n <= Number(cfg.crit)) return 'CRITICAL';
+        if (n <= Number(cfg.warn)) return 'WARNING';
         return 'OK';
       }
 
       function evaluateLog(log, thresholds) {
         if (!log) return { overall: 'NO_DATA', issues: [], metrics: {} };
-        const metrics = {
-          leftSteer: evaluateMetric(log.leftSteer, thresholds.steerTread),
-          rightSteer: evaluateMetric(log.rightSteer, thresholds.steerTread),
-          leftOuterDrive: evaluateMetric(log.leftOuterDrive, thresholds.driveTread),
-          leftInnerDrive: evaluateMetric(log.leftInnerDrive, thresholds.driveTread),
-          rightInnerDrive: evaluateMetric(log.rightInnerDrive, thresholds.driveTread),
-          rightOuterDrive: evaluateMetric(log.rightOuterDrive, thresholds.driveTread),
-          steerBrakePads: evaluateMetric(log.steerBrakePads, thresholds.steerBrakePads),
-          driveBrakePads: evaluateMetric(log.driveBrakePads, thresholds.driveBrakePads),
+        const m = {
+          leftSteer: evalNum(log.leftSteer, thresholds.steerTread),
+          rightSteer: evalNum(log.rightSteer, thresholds.steerTread),
+          leftOuterDrive: evalNum(log.leftOuterDrive, thresholds.driveTread),
+          leftInnerDrive: evalNum(log.leftInnerDrive, thresholds.driveTread),
+          rightInnerDrive: evalNum(log.rightInnerDrive, thresholds.driveTread),
+          rightOuterDrive: evalNum(log.rightOuterDrive, thresholds.driveTread),
+          steerBrakePads: evalNum(log.steerBrakePads, thresholds.steerBrakePads),
+          driveBrakePads: evalNum(log.driveBrakePads, thresholds.driveBrakePads),
           steerRotors: log.steerRotors === 'Bad lip' ? 'WARNING' : 'OK',
           driveRotors: log.driveRotors === 'Bad lip' ? 'WARNING' : 'OK',
           steerBrakeBalance: log.steerBrakeBalance === 'Imbalance' ? 'WARNING' : 'OK',
@@ -312,50 +348,56 @@
         };
 
         const issues = [];
-        TIRE_POSITIONS.forEach(function (pos) {
-          const st = metrics[pos.key];
-          const cfg = pos.axle === 'steer' ? thresholds.steerTread : thresholds.driveTread;
+        const tires = [
+          ['leftSteer', 'Left Steer', thresholds.steerTread],
+          ['rightSteer', 'Right Steer', thresholds.steerTread],
+          ['leftOuterDrive', 'Left Outer Drive', thresholds.driveTread],
+          ['leftInnerDrive', 'Left Inner Drive', thresholds.driveTread],
+          ['rightInnerDrive', 'Right Inner Drive', thresholds.driveTread],
+          ['rightOuterDrive', 'Right Outer Drive', thresholds.driveTread],
+        ];
+        tires.forEach(function (t) {
+          const st = m[t[0]];
           if (st !== 'OK') {
             issues.push({
               severity: st,
-              label: pos.label + ': ' + log[pos.key] + '/32"',
-              detail: (st === 'CRITICAL' ? 'DOT LIMIT' : 'WARN') + ' <= ' + (st === 'CRITICAL' ? cfg.crit : cfg.warn) + '/32"',
+              label: t[1] + ': ' + log[t[0]] + '/32"',
+              detail: (st === 'CRITICAL' ? 'DOT LIMIT <= ' + t[2].crit : 'WARN <= ' + t[2].warn) + '/32"',
             });
           }
         });
 
-        if (metrics.steerBrakePads !== 'OK') {
+        if (m.steerBrakePads !== 'OK') {
           issues.push({
-            severity: metrics.steerBrakePads,
+            severity: m.steerBrakePads,
             label: 'Steer Brake Pads: ' + log.steerBrakePads + '%',
-            detail: (metrics.steerBrakePads === 'CRITICAL' ? 'CRIT' : 'WARN') + ' <= ' + (metrics.steerBrakePads === 'CRITICAL' ? thresholds.steerBrakePads.crit : thresholds.steerBrakePads.warn) + '%',
+            detail: (m.steerBrakePads === 'CRITICAL' ? 'CRIT <= ' + thresholds.steerBrakePads.crit : 'WARN <= ' + thresholds.steerBrakePads.warn) + '%',
           });
         }
-        if (metrics.steerRotors !== 'OK') {
+        if (m.steerRotors !== 'OK') {
           issues.push({ severity: 'WARNING', label: 'Steer Rotors: ' + log.steerRotors, detail: log.steerRotors });
         }
-        if (metrics.steerBrakeBalance !== 'OK') {
+        if (m.steerBrakeBalance !== 'OK') {
           issues.push({ severity: 'WARNING', label: 'Steer Brakes: L/R Imbalance', detail: 'Imbalance' });
         }
-        if (metrics.driveBrakePads !== 'OK') {
+        if (m.driveBrakePads !== 'OK') {
           issues.push({
-            severity: metrics.driveBrakePads,
+            severity: m.driveBrakePads,
             label: 'Drive Brake Pads: ' + log.driveBrakePads + '%',
-            detail: (metrics.driveBrakePads === 'CRITICAL' ? 'CRIT' : 'WARN') + ' <= ' + (metrics.driveBrakePads === 'CRITICAL' ? thresholds.driveBrakePads.crit : thresholds.driveBrakePads.warn) + '%',
+            detail: (m.driveBrakePads === 'CRITICAL' ? 'CRIT <= ' + thresholds.driveBrakePads.crit : 'WARN <= ' + thresholds.driveBrakePads.warn) + '%',
           });
         }
-        if (metrics.driveRotors !== 'OK') {
+        if (m.driveRotors !== 'OK') {
           issues.push({ severity: 'WARNING', label: 'Drive Rotors: ' + log.driveRotors, detail: log.driveRotors });
         }
-        if (metrics.driveBrakeBalance !== 'OK') {
+        if (m.driveBrakeBalance !== 'OK') {
           issues.push({ severity: 'WARNING', label: 'Drive Brakes: L/R Imbalance', detail: 'Imbalance' });
         }
 
         let overall = 'OK';
         if (issues.some(function (i) { return i.severity === 'CRITICAL'; })) overall = 'CRITICAL';
         else if (issues.some(function (i) { return i.severity === 'WARNING'; })) overall = 'WARNING';
-
-        return { overall, issues, metrics };
+        return { overall: overall, issues: issues, metrics: m };
       }
 
       function getMeasurementsMap() {
@@ -371,20 +413,24 @@
       }
 
       function initCheckInForm(busId) {
-        const sortedBuses = appData.buses.slice().sort(function (a, b) {
+        const currentCycle = getCurrentFridayCycle();
+        const sorted = appData.buses.slice().sort(function (a, b) {
           return a.unitNumber.localeCompare(b.unitNumber, undefined, { numeric: true });
         });
-        const currentCycle = getCurrentFridayCycle();
         const chosen =
-          sortedBuses.find(function (b) { return b.id === busId; }) ||
-          sortedBuses.find(function (b) { return b.status === 'Active' && b.lastCheckedCycle !== currentCycle; }) ||
-          sortedBuses[0];
-        if (!chosen) return;
-        const map = getMeasurementsMap();
-        const prev = map[chosen.id] ? map[chosen.id].current : null;
+          sorted.find(function (b) { return b.id === busId; }) ||
+          sorted.find(function (b) { return b.status === 'Active' && b.lastCheckedCycle !== currentCycle; }) ||
+          sorted[0];
 
+        if (!chosen) {
+          ui.form = null;
+          return;
+        }
+        const pair = getMeasurementsMap()[chosen.id];
+        const prev = pair ? pair.current : null;
         ui.form = {
           busId: chosen.id,
+          checkedBy: techName,
           leftSteer: prev ? prev.leftSteer : 11,
           rightSteer: prev ? prev.rightSteer : 11,
           leftOuterDrive: prev ? prev.leftOuterDrive : 9,
@@ -392,15 +438,16 @@
           rightInnerDrive: prev ? prev.rightInnerDrive : 9,
           rightOuterDrive: prev ? prev.rightOuterDrive : 9,
           steerBrakePads: prev ? prev.steerBrakePads : 75,
-          steerRotors: prev && ROTOR_OPTIONS.indexOf(prev.steerRotors) >= 0 ? prev.steerRotors : 'Ok',
-          steerBrakeBalance: prev && prev.steerBrakeBalance === 'Imbalance' ? 'Imbalance' : 'Even',
+          steerRotors: prev && ROTOR_CHOICES.includes(prev.steerRotors) ? prev.steerRotors : 'Ok',
+          steerBrakeBalance: prev && BALANCE_CHOICES.includes(prev.steerBrakeBalance) ? prev.steerBrakeBalance : 'Even',
           driveBrakePads: prev ? prev.driveBrakePads : 75,
-          driveRotors: prev && ROTOR_OPTIONS.indexOf(prev.driveRotors) >= 0 ? prev.driveRotors : 'Ok',
-          driveBrakeBalance: prev && prev.driveBrakeBalance === 'Imbalance' ? 'Imbalance' : 'Even',
+          driveRotors: prev && ROTOR_CHOICES.includes(prev.driveRotors) ? prev.driveRotors : 'Ok',
+          driveBrakeBalance: prev && BALANCE_CHOICES.includes(prev.driveBrakeBalance) ? prev.driveBrakeBalance : 'Even',
           notes: '',
         };
       }
 
+      // Global Event Handlers
       window.appActions = {
         setTab: function (tab) {
           ui.tab = tab;
@@ -413,35 +460,32 @@
           window.scrollTo(0, 0);
         },
         startCheckIn: function (busId) {
-          initCheckInForm(busId);
+          initCheckInForm(busId || '');
           ui.tab = 'inspect';
           render();
           window.scrollTo(0, 0);
         },
-        setSearch: function (val) {
-          ui.search = val;
-          render();
-        },
-        setFilter: function (val) {
-          ui.filter = val;
-          render();
-        },
-        togglePrior: function (busId) {
-          ui.priorOpen[busId] = !ui.priorOpen[busId];
-          render();
-        },
-        dismissToast: function () {
-          ui.toast = null;
+        selectFormBus: function (busId) {
+          initCheckInForm(busId);
           render();
         },
         updateFormField: function (field, val) {
           if (!ui.form) return;
           ui.form[field] = val;
+          if (field === 'checkedBy') {
+            techName = val;
+            try { localStorage.setItem('trolley_tech_name', val); } catch (e) {}
+          }
           render();
         },
         updateTreadField: function (field, raw) {
           if (!ui.form) return;
-          ui.form[field] = raw === '' ? '' : Math.max(0, Math.min(32, parseInt(raw, 10) || 0));
+          if (raw === '') {
+            ui.form[field] = '';
+          } else {
+            const n = Math.max(0, Math.min(32, parseInt(raw, 10) || 0));
+            ui.form[field] = n;
+          }
           render();
         },
         submitCheckIn: function (e) {
@@ -450,12 +494,17 @@
           const targetBus = appData.buses.find(function (b) { return b.id === ui.form.busId; });
           if (!targetBus) return;
 
+          const enteredBy = (ui.form.checkedBy || techName || '').trim() || 'Shop Tech';
+          techName = enteredBy;
+          try { localStorage.setItem('trolley_tech_name', enteredBy); } catch (e) {}
+
           const currentCycle = getCurrentFridayCycle();
           const nowIso = new Date().toISOString();
           const newLog = {
             id: 'log-' + Date.now(),
             busId: targetBus.id,
             unitNumber: targetBus.unitNumber,
+            checkedBy: enteredBy,
             cycleDate: currentCycle,
             timestamp: nowIso,
             leftSteer: Number(ui.form.leftSteer) || 0,
@@ -464,10 +513,10 @@
             leftInnerDrive: Number(ui.form.leftInnerDrive) || 0,
             rightInnerDrive: Number(ui.form.rightInnerDrive) || 0,
             rightOuterDrive: Number(ui.form.rightOuterDrive) || 0,
-            steerBrakePads: Number(ui.form.steerBrakePads),
+            steerBrakePads: Number(ui.form.steerBrakePads) || 0,
             steerRotors: ui.form.steerRotors,
             steerBrakeBalance: ui.form.steerBrakeBalance,
-            driveBrakePads: Number(ui.form.driveBrakePads),
+            driveBrakePads: Number(ui.form.driveBrakePads) || 0,
             driveRotors: ui.form.driveRotors,
             driveBrakeBalance: ui.form.driveBrakeBalance,
             notes: (ui.form.notes || '').trim(),
@@ -484,32 +533,37 @@
               unitNumber: targetBus.unitNumber,
               timestamp: nowIso,
               recipient: appData.smsPhone || 'Unconfigured',
-              message: 'TROLLEY WEEKLY CHECKS ' + (evalRes.overall === 'CRITICAL' ? 'ALERT' : 'WARN') + ' [Unit #' + targetBus.unitNumber + ']: ' + summary + (newLog.notes ? '. Note: ' + newLog.notes : '.'),
+              message: 'TROLLEY WEEKLY CHECKS ' + (evalRes.overall === 'CRITICAL' ? 'ALERT' : 'WARN') + ' [Unit #' + targetBus.unitNumber + ' by ' + enteredBy + ']: ' + summary + (newLog.notes ? '. Note: ' + newLog.notes : '.'),
               read: false,
             };
           }
 
           appData.buses = appData.buses.map(function (b) {
-            return b.id === targetBus.id ? Object.assign({}, b, { lastCheckedCycle: currentCycle, lastCheckedTimestamp: nowIso }) : b;
+            if (b.id === targetBus.id) {
+              return Object.assign({}, b, { lastCheckedCycle: currentCycle, lastCheckedTimestamp: nowIso });
+            }
+            return b;
           });
 
-          const existingUnitLogs = appData.logs
+          const existingForUnit = appData.logs
             .filter(function (l) { return l.busId === targetBus.id; })
             .sort(function (a, b) { return new Date(b.timestamp) - new Date(a.timestamp); });
-          const priorUnitLog = existingUnitLogs[0] ? [existingUnitLogs[0]] : [];
+          const priorForUnit = existingForUnit[0] ? [existingForUnit[0]] : [];
           const otherLogs = appData.logs.filter(function (l) { return l.busId !== targetBus.id; });
-          appData.logs = [newLog].concat(priorUnitLog, otherLogs);
+          appData.logs = [newLog].concat(priorForUnit, otherLogs);
 
-          if (newAlert) appData.alerts = [newAlert].concat(appData.alerts);
+          if (newAlert) {
+            appData.alerts = [newAlert].concat(appData.alerts);
+          }
+
           saveState();
 
-          const nextUnchecked = appData.buses
-            .slice()
-            .sort(function (a, b) { return a.unitNumber.localeCompare(b.unitNumber, undefined, { numeric: true }); })
-            .find(function (b) { return b.status === 'Active' && b.lastCheckedCycle !== currentCycle; });
+          const nextUnchecked = appData.buses.find(function (b) {
+            return b.status === 'Active' && b.lastCheckedCycle !== currentCycle;
+          });
 
           showToast(
-            'Unit #' + targetBus.unitNumber + (newAlert ? ' Logged + Alert Queued' : ' Check-In Saved'),
+            'Unit #' + targetBus.unitNumber + (newAlert ? ' Logged + Alert Queued' : ' Saved by ' + enteredBy),
             nextUnchecked ? 'Next pending unit: #' + nextUnchecked.unitNumber : 'All active units checked for Friday!',
             newAlert ? (evalRes.overall === 'CRITICAL' ? 'critical' : 'warning') : 'success'
           );
@@ -521,90 +575,105 @@
             ui.tab = 'dashboard';
           }
           render();
-          window.scrollTo(0, 0);
+        },
+        setSearch: function (val) {
+          ui.search = val;
+          render();
+        },
+        setFilter: function (f) {
+          ui.filter = f;
+          render();
+        },
+        togglePrior: function (busId) {
+          ui.priorOpen[busId] = !ui.priorOpen[busId];
+          render();
         },
         runAudit: function () {
           const currentCycle = getCurrentFridayCycle();
-          const activeBuses = appData.buses.filter(function (b) { return b.status === 'Active'; });
-          const missed = activeBuses.filter(function (b) { return b.lastCheckedCycle !== currentCycle; });
+          const active = appData.buses.filter(function (b) { return b.status === 'Active'; });
+          const missed = active.filter(function (b) { return b.lastCheckedCycle !== currentCycle; });
           const nowIso = new Date().toISOString();
-
           const msg = missed.length === 0
-            ? 'TROLLEY WEEKLY CHECKS COMPLETE (' + currentCycle + '): All ' + activeBuses.length + ' active units checked and logged.'
-            : 'TROLLEY WEEKLY CHECKS MISSING (' + currentCycle + ' 11:30 AM): ' + missed.length + ' active unit(s) pending: ' + missed.map(function (b) { return '#' + b.unitNumber; }).join(', ') + '.';
-
+            ? 'TROLLEY WEEKLY CHECKS (' + currentCycle + '): All ' + active.length + ' active buses inspected and logged.'
+            : 'TROLLEY WEEKLY CHECKS MISSING (' + currentCycle + ' 11:30 AM): ' + missed.length + ' unit(s) not yet logged: ' + missed.map(function (b) { return '#' + b.unitNumber; }).join(', ') + '.';
           appData.alerts = [{
             id: 'alert-fri-' + Date.now(),
             type: 'ACCOUNTABILITY',
-            severity: missed.length > 0 ? 'WARNING' : 'OK',
-            unitNumber: missed.length > 0 ? missed.map(function (b) { return b.unitNumber; }).join(', ') : 'ALL',
+            severity: missed.length === 0 ? 'OK' : 'WARNING',
+            unitNumber: missed.length ? missed.map(function (b) { return b.unitNumber; }).join(', ') : 'ALL',
             timestamp: nowIso,
             recipient: appData.smsPhone || 'Unconfigured',
             message: msg,
             read: false,
           }].concat(appData.alerts);
           saveState();
-
           showToast(
             'Friday 11:30 AM Audit Executed',
-            missed.length > 0 ? missed.length + ' pending unit(s) flagged.' : 'All active units accounted for!',
-            missed.length > 0 ? 'warning' : 'success'
+            missed.length ? 'Flagged ' + missed.length + ' pending unit(s).' : 'All active units accounted for!',
+            missed.length ? 'warning' : 'success'
           );
-          render();
         },
-        openModal: function (type, busId) {
-          if (type === 'bus') {
-            const bus = busId ? appData.buses.find(function (b) { return b.id === busId; }) : null;
-            ui.modal = { type: 'bus', busId: bus ? bus.id : null, unitNumber: bus ? bus.unitNumber : '', status: bus ? bus.status : 'Active' };
+        updatePhone: function (val) {
+          appData.smsPhone = val;
+          saveState();
+        },
+        updateWebhook: function (val) {
+          appData.webhookUrl = val;
+          saveState();
+        },
+        updateThreshold: function (key, bound, val) {
+          const num = parseFloat(val);
+          if (!isNaN(num)) {
+            appData.thresholds[key][bound] = num;
+            saveState();
+          }
+        },
+        openBusModal: function (busId) {
+          if (busId) {
+            const found = appData.buses.find(function (b) { return b.id === busId; });
+            ui.busModal = found ? { id: found.id, unitNumber: found.unitNumber, status: found.status } : null;
           } else {
-            ui.modal = { type: type };
+            ui.busModal = { id: null, unitNumber: '', status: 'Active' };
           }
           render();
         },
-        closeModal: function () {
-          ui.modal = null;
+        closeBusModal: function () {
+          ui.busModal = null;
           render();
         },
         saveBusModal: function (e) {
           e.preventDefault();
-          const unit = (document.getElementById('modal-unit-number').value || '').trim();
-          const st = document.getElementById('modal-unit-status').value;
+          const unitInput = document.getElementById('modal-unit-number');
+          const statusInput = document.getElementById('modal-unit-status');
+          const unit = (unitInput ? unitInput.value : '').trim();
+          const st = statusInput ? statusInput.value : 'Active';
           if (!unit) return;
-          if (ui.modal.busId) {
+
+          if (ui.busModal && ui.busModal.id) {
             appData.buses = appData.buses.map(function (b) {
-              return b.id === ui.modal.busId ? Object.assign({}, b, { unitNumber: unit, status: st }) : b;
+              return b.id === ui.busModal.id ? Object.assign({}, b, { unitNumber: unit, status: st }) : b;
             });
             showToast('Unit Updated', 'Unit #' + unit + ' saved.', 'success');
           } else {
-            appData.buses.push({ id: 'bus-' + Date.now(), unitNumber: unit, status: st, lastCheckedCycle: null, lastCheckedTimestamp: null });
+            appData.buses.push({
+              id: 'bus-' + Date.now(),
+              unitNumber: unit,
+              status: st,
+              lastCheckedCycle: null,
+              lastCheckedTimestamp: null,
+            });
             showToast('Unit Added', 'Unit #' + unit + ' added to fleet.', 'success');
           }
           saveState();
-          ui.modal = null;
+          ui.busModal = null;
           render();
         },
         deleteBus: function (busId) {
-          const target = appData.buses.find(function (b) { return b.id === busId; });
+          const found = appData.buses.find(function (b) { return b.id === busId; });
           appData.buses = appData.buses.filter(function (b) { return b.id !== busId; });
           appData.logs = appData.logs.filter(function (l) { return l.busId !== busId; });
           saveState();
-          showToast('Unit Removed', 'Unit #' + (target ? target.unitNumber : '') + ' removed.', 'info');
-          render();
-        },
-        saveSmsSettings: function () {
-          const phoneEl = document.getElementById('sms-phone-input');
-          const hookEl = document.getElementById('sms-webhook-input');
-          if (phoneEl) appData.smsPhone = phoneEl.value;
-          if (hookEl) appData.webhookUrl = hookEl.value;
-          saveState();
-          ui.modal = null;
-          showToast('SMS Settings Saved', 'Alert delivery settings updated.', 'success');
-          render();
-        },
-        updateThreshold: function (key, bound, rawVal) {
-          appData.thresholds[key][bound] = parseFloat(rawVal) || 0;
-          saveState();
-          render();
+          showToast('Unit Removed', 'Unit #' + (found ? found.unitNumber : '') + ' removed.', 'info');
         },
         exportJSON: function () {
           const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
@@ -614,11 +683,10 @@
           a.download = 'trolley-weekly-checks-' + new Date().toISOString().split('T')[0] + '.json';
           a.click();
           URL.revokeObjectURL(url);
-          showToast('Backup Exported', 'JSON backup file downloaded.', 'success');
-          render();
+          showToast('Backup Downloaded', 'JSON backup saved.', 'success');
         },
-        importJSON: function (input) {
-          const file = input.files && input.files[0];
+        importJSON: function (inputEl) {
+          const file = inputEl.files && inputEl.files[0];
           if (!file) return;
           const reader = new FileReader();
           reader.onload = function (ev) {
@@ -629,161 +697,119 @@
                 saveState();
                 showToast('Backup Restored', 'Fleet data imported successfully.', 'success');
               } else {
-                showToast('Invalid File', 'Backup structure not recognized.', 'critical');
+                showToast('Invalid File', 'Backup format did not match.', 'critical');
               }
             } catch (err) {
               showToast('Import Error', 'Could not read JSON file.', 'critical');
             }
-            render();
           };
           reader.readAsText(file);
         },
-        resetData: function () {
+        resetDemo: function () {
           appData = createInitialData();
           saveState();
-          ui.modal = null;
-          showToast('Data Reset', 'Restored Units #9011–#9020 sample data.', 'info');
-          render();
+          showToast('Sample Data Reset', 'Restored default fleet & logs.', 'info');
         },
+        copyAlert: function (id) {
+          const found = appData.alerts.find(function (a) { return a.id === id; });
+          if (!found) return;
+          const ta = document.createElement('textarea');
+          ta.value = found.message;
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          showToast('Copied', 'SMS alert text copied to clipboard.', 'success');
+        },
+        dismissToast: function () {
+          ui.toast = null;
+          render();
+        }
       };
 
-      function renderWheelBadge(short, val, priorVal, status) {
-        const tone = status === 'CRITICAL'
+      function renderWheelBadge(shortLabel, val, priorVal, status) {
+        const boxTone = status === 'CRITICAL'
           ? 'bg-red-500/15 border-red-500/40 text-red-200'
           : status === 'WARNING'
           ? 'bg-amber-500/15 border-amber-500/35 text-amber-200'
           : 'bg-[#131C31] border-white/[0.07] text-slate-200';
-        const valColor = status === 'CRITICAL'
+        const valTone = status === 'CRITICAL'
           ? 'text-red-300'
           : status === 'WARNING'
           ? 'text-amber-300'
           : 'text-emerald-300';
-        return '<div class="px-2 py-1.5 rounded-lg border text-center ' + tone + '">' +
-          '<div class="text-[10px] text-slate-400 truncate">' + short + '</div>' +
-          '<div class="font-mono text-xs font-bold mt-0.5 ' + valColor + '">' + (val !== undefined && val !== null ? val : '—') + '</div>' +
-          (priorVal !== undefined && priorVal !== null ? '<div class="font-mono text-[9px] text-slate-500 mt-0.5">was ' + priorVal + '</div>' : '') +
-          '</div>';
+
+        return (
+          '<div class="px-2 py-1.5 rounded-lg border text-center ' + boxTone + '">' +
+            '<div class="text-[10px] text-slate-400 truncate">' + esc(shortLabel) + '</div>' +
+            '<div class="font-mono text-xs font-bold mt-0.5 ' + valTone + '">' + (val != null ? esc(val) : '—') + '</div>' +
+            (priorVal != null ? '<div class="font-mono text-[9px] text-slate-500 mt-0.5">was ' + esc(priorVal) + '</div>' : '') +
+          '</div>'
+        );
       }
 
-      function renderBrakeSummary(title, padVal, priorPadVal, padStatus, rotorVal, rotorStatus, balVal, balStatus) {
+      function renderAxleBrake(title, padVal, priorPadVal, padStatus, rotorVal, rotorStatus, balVal, balStatus) {
         const pct = Math.min(100, Math.max(4, Number(padVal) || 0));
         const barColor = padStatus === 'CRITICAL' ? 'bg-red-500' : padStatus === 'WARNING' ? 'bg-amber-400' : 'bg-emerald-400';
-        const rotorBadge = rotorStatus === 'WARNING'
+        const rotorTone = rotorStatus === 'WARNING'
           ? 'bg-amber-500/15 text-amber-300 border-amber-500/30'
           : 'bg-emerald-500/10 text-emerald-300 border-emerald-500/20';
         const isImb = balStatus === 'WARNING' || balVal === 'Imbalance';
 
-        return '<div class="bg-[#0B1120]/80 border border-white/[0.06] rounded-xl p-3 space-y-2">' +
-          '<div class="flex items-center justify-between gap-1.5 flex-wrap">' +
-          '<span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">' + title + '</span>' +
-          '<div class="flex items-center gap-1">' +
-          (isImb ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold border bg-amber-500/15 text-amber-300 border-amber-500/30">L/R Imbalance</span>' : '') +
-          '<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold border ' + rotorBadge + '">Rotors: ' + esc(rotorVal || 'Ok') + '</span>' +
-          '</div></div>' +
-          '<div class="flex items-center justify-between text-xs">' +
-          '<span class="text-slate-400">Pads</span>' +
-          '<div class="flex items-center gap-1.5 font-mono">' +
-          (priorPadVal !== undefined && priorPadVal !== null ? '<span class="text-[10px] text-slate-500">was ' + priorPadVal + '%</span>' : '') +
-          '<span class="font-bold ' + (padStatus === 'CRITICAL' ? 'text-red-300' : padStatus === 'WARNING' ? 'text-amber-300' : 'text-white') + '">' + (padVal !== undefined && padVal !== null ? padVal : '—') + '%</span>' +
-          '</div></div>' +
-          '<div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">' +
-          '<div class="h-full rounded-full ' + barColor + '" style="width:' + pct + '%"></div>' +
-          '</div></div>';
+        return (
+          '<div class="bg-[#0B1120]/80 border border-white/[0.06] rounded-xl p-3 space-y-2">' +
+            '<div class="flex items-center justify-between gap-1.5 flex-wrap">' +
+              '<span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">' + esc(title) + '</span>' +
+              '<div class="flex items-center gap-1">' +
+                (isImb ? '<span class="px-1.5 py-0.5 rounded text-[10px] font-bold border bg-amber-500/15 text-amber-300 border-amber-500/30">L/R Imbalance</span>' : '') +
+                '<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold border ' + rotorTone + '">Rotors: ' + esc(rotorVal || 'Ok') + '</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="flex items-center justify-between text-xs">' +
+              '<span class="text-slate-400">Pads</span>' +
+              '<div class="flex items-center gap-1.5 font-mono">' +
+                (priorPadVal != null ? '<span class="text-[10px] text-slate-500">was ' + esc(priorPadVal) + '%</span>' : '') +
+                '<span class="font-bold ' + (padStatus === 'CRITICAL' ? 'text-red-300' : padStatus === 'WARNING' ? 'text-amber-300' : 'text-white') + '">' + (padVal != null ? esc(padVal) : '—') + '%</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">' +
+              '<div class="h-full rounded-full ' + barColor + '" style="width:' + pct + '%"></div>' +
+            '</div>' +
+          '</div>'
+        );
       }
 
-      function renderTreadInput(field, label, val, priorVal, status) {
-        const boxTone = status === 'CRITICAL'
+      function renderTreadInput(label, field, value, priorValue, status) {
+        const boxClass = status === 'CRITICAL'
           ? 'bg-red-950/25 border-red-500/40'
           : status === 'WARNING'
           ? 'bg-amber-950/20 border-amber-500/35'
           : 'bg-[#0B1120] border-white/[0.07]';
-        const pillTone = status === 'CRITICAL'
+        const pillClass = status === 'CRITICAL'
           ? 'bg-red-500/20 text-red-300'
           : status === 'WARNING'
           ? 'bg-amber-500/20 text-amber-300'
           : 'bg-emerald-500/15 text-emerald-300';
 
-        return '<div class="p-3 sm:p-3.5 rounded-xl border transition ' + boxTone + '">' +
-          '<div class="flex items-center justify-between gap-1.5 mb-1">' +
-          '<span class="text-xs font-semibold text-white truncate">' + label + '</span>' +
-          '<span class="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded-md shrink-0 ' + pillTone + '">' + (status === 'CRITICAL' ? 'DOT' : status) + '</span>' +
-          '</div>' +
-          (priorVal !== undefined && priorVal !== null ? '<div class="text-[11px] font-mono text-slate-400 mb-1.5">Prior: <span class="text-slate-200 font-semibold">' + priorVal + '/32&quot;</span></div>' : '') +
-          '<div class="relative">' +
-          '<input type="number" inputmode="numeric" pattern="[0-9]*" min="0" max="32" value="' + esc(val) + '" onfocus="this.select()" onchange="appActions.updateTreadField(\'' + field + '\', this.value)" class="w-full h-12 px-3 pr-11 font-mono font-bold text-xl bg-[#131C31] border border-white/10 rounded-xl text-white focus:border-[#F4D06F] focus:outline-none" />' +
-          '<span class="text-xs font-mono text-slate-400 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">/32&quot;</span>' +
-          '</div></div>';
-      }
-
-      function renderPadSelector(field, label, val, priorVal, status) {
-        const pillTone = status === 'CRITICAL'
-          ? 'bg-red-500/20 text-red-300'
-          : status === 'WARNING'
-          ? 'bg-amber-500/20 text-amber-300'
-          : 'bg-emerald-500/15 text-emerald-300';
-
-        const buttons = PAD_CHOICES.map(function (pct) {
-          const active = Number(val) === pct;
-          let activeCls = 'bg-emerald-500/20 border-emerald-500/70 text-emerald-200';
-          if (pct <= 20) activeCls = 'bg-red-500/20 border-red-500/70 text-red-200';
-          else if (pct <= 35) activeCls = 'bg-amber-500/20 border-amber-500/70 text-amber-200';
-          return '<button type="button" onclick="appActions.updateFormField(\'' + field + '\', ' + pct + ')" class="py-3 px-2 rounded-xl font-mono text-sm font-bold border transition text-center min-h-[46px] ' +
-            (active ? activeCls : 'bg-[#0B1120] border-white/[0.06] text-slate-400 active:bg-white/10') + '">' + pct + '%</button>';
-        }).join('');
-
-        return '<div class="space-y-2">' +
-          '<div class="flex items-center justify-between gap-2">' +
-          '<div><span class="text-xs font-semibold text-slate-300">' + label + '</span>' +
-          (priorVal !== undefined && priorVal !== null ? '<span class="ml-2 text-[11px] font-mono text-slate-400">(Prior: ' + priorVal + '%)</span>' : '') +
-          '</div>' +
-          '<span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-md ' + pillTone + '">' + val + '% (' + status + ')</span>' +
-          '</div>' +
-          '<div class="grid grid-cols-3 sm:grid-cols-6 gap-2">' + buttons + '</div>' +
-          '</div>';
-      }
-
-      function renderRotorSelector(field, label, val, priorVal) {
-        const buttons = ROTOR_OPTIONS.map(function (cond) {
-          const active = val === cond;
-          let activeCls = 'bg-emerald-500/15 border-emerald-500/60 text-emerald-200';
-          if (cond === 'Small lip') activeCls = 'bg-sky-500/15 border-sky-500/60 text-sky-200';
-          if (cond === 'Bad lip') activeCls = 'bg-amber-500/15 border-amber-500/60 text-amber-200';
-          return '<button type="button" onclick="appActions.updateFormField(\'' + field + '\', \'' + cond + '\')" class="py-3 px-2 rounded-xl text-xs sm:text-sm font-semibold border transition text-center min-h-[46px] ' +
-            (active ? activeCls : 'bg-[#0B1120] border-white/[0.06] text-slate-400 active:bg-white/10') + '">' + cond + '</button>';
-        }).join('');
-
-        return '<div class="space-y-2">' +
-          '<div class="flex items-center justify-between">' +
-          '<span class="text-xs font-semibold text-slate-300">' + label + '</span>' +
-          (priorVal ? '<span class="text-[11px] font-mono text-slate-400">Prior: ' + esc(priorVal) + '</span>' : '') +
-          '</div>' +
-          '<div class="grid grid-cols-3 gap-2">' + buttons + '</div>' +
-          '</div>';
-      }
-
-      function renderBalanceSelector(field, label, val, priorVal) {
-        const buttons = BALANCE_OPTIONS.map(function (opt) {
-          const active = val === opt;
-          const isImb = opt === 'Imbalance';
-          const activeCls = isImb
-            ? 'bg-amber-500/15 border-amber-500/60 text-amber-200'
-            : 'bg-emerald-500/15 border-emerald-500/60 text-emerald-200';
-          return '<button type="button" onclick="appActions.updateFormField(\'' + field + '\', \'' + opt + '\')" class="py-3 px-3 rounded-xl text-xs sm:text-sm font-semibold border transition text-center min-h-[46px] ' +
-            (active ? activeCls : 'bg-[#0B1120] border-white/[0.06] text-slate-400 active:bg-white/10') + '">' +
-            (isImb ? 'L/R Imbalance' : 'Even L/R Wear') + '</button>';
-        }).join('');
-
-        return '<div class="space-y-2">' +
-          '<div class="flex items-center justify-between">' +
-          '<span class="text-xs font-semibold text-slate-300">' + label + '</span>' +
-          (priorVal ? '<span class="text-[11px] font-mono text-slate-400">Prior: ' + esc(priorVal) + '</span>' : '') +
-          '</div>' +
-          '<div class="grid grid-cols-2 gap-2">' + buttons + '</div>' +
-          '</div>';
+        return (
+          '<div class="p-3 rounded-xl border ' + boxClass + '">' +
+            '<div class="flex items-center justify-between gap-1.5 mb-1">' +
+              '<span class="text-xs font-semibold text-white truncate">' + esc(label) + '</span>' +
+              '<span class="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded-md shrink-0 ' + pillClass + '">' + (status === 'CRITICAL' ? 'DOT' : status) + '</span>' +
+            '</div>' +
+            (priorValue != null ? '<div class="text-[11px] font-mono text-slate-400 mb-1.5">Prior: <span class="text-slate-200 font-semibold">' + esc(priorValue) + '/32&quot;</span></div>' : '') +
+            '<div class="relative">' +
+              '<input type="number" inputmode="numeric" pattern="[0-9]*" min="0" max="32" value="' + esc(value) + '" ' +
+              'onfocus="this.select()" onchange="appActions.updateTreadField(\'' + field + '\', this.value)" ' +
+              'class="w-full h-12 px-3 pr-11 font-mono font-bold text-xl bg-[#131C31] border border-white/10 rounded-xl text-white focus:border-[#F4D06F] focus:outline-none" />' +
+              '<span class="text-xs font-mono text-slate-400 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none">/32&quot;</span>' +
+            '</div>' +
+          '</div>'
+        );
       }
 
       function render() {
-        const root = document.getElementById('root');
+        const root = document.getElementById('app');
         if (!root) return;
 
         const currentCycle = getCurrentFridayCycle();
@@ -794,62 +820,110 @@
 
         let criticalCount = 0;
         let warningCount = 0;
-        appData.buses.forEach(function (bus) {
-          const latest = measMap[bus.id] ? measMap[bus.id].current : null;
-          const ev = evaluateLog(latest, appData.thresholds);
+        appData.buses.forEach(function (b) {
+          const pair = measMap[b.id];
+          const ev = evaluateLog(pair ? pair.current : null, appData.thresholds);
           if (ev.overall === 'CRITICAL') criticalCount++;
           else if (ev.overall === 'WARNING') warningCount++;
         });
         const unreadAlerts = appData.alerts.filter(function (a) { return !a.read; }).length;
+        const isLiveSync = window.__cloudSync && window.__cloudSync.mode === 'live';
 
-        // Toast
-        const toastHtml = ui.toast
-          ? '<div class="fixed top-3 right-3 left-3 md:left-auto z-50 md:max-w-md">' +
-            '<div class="flex items-start gap-3 p-3.5 rounded-2xl border shadow-2xl backdrop-blur-xl ' +
-            (ui.toast.tone === 'critical' ? 'bg-red-950/95 border-red-500/40 text-red-100' :
-             ui.toast.tone === 'warning' ? 'bg-amber-950/95 border-amber-500/40 text-amber-100' :
-             ui.toast.tone === 'success' ? 'bg-emerald-950/95 border-emerald-500/40 text-emerald-100' :
-             'bg-[#131C31]/95 border-white/10 text-slate-100') + '">' +
-            '<div class="flex-1 text-sm"><p class="font-semibold">' + esc(ui.toast.title) + '</p>' +
-            '<p class="text-xs opacity-80 mt-0.5">' + esc(ui.toast.subtitle) + '</p></div>' +
-            '<button onclick="appActions.dismissToast()" class="p-1 rounded-lg hover:bg-white/10">' + ICONS.x + '</button>' +
-            '</div></div>'
-          : '';
+        let html = '';
 
-        // Top Navigation Strip
-        const navHtml = '<div class="h-1 w-full bg-gradient-to-r from-[#9E1B32] via-[#F4D06F] to-[#9E1B32]"></div>' +
-          '<nav class="sticky top-0 z-30 bg-[#0B1120]/95 backdrop-blur-xl border-b border-white/[0.08]">' +
-          '<div class="max-w-7xl mx-auto px-2.5 sm:px-6 py-2">' +
-          '<div class="grid grid-cols-4 gap-1.5 bg-[#131C31] p-1 rounded-xl border border-white/[0.07]">' +
-          '<button onclick="appActions.setTab(\'dashboard\')" class="flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-lg text-xs sm:text-sm font-semibold transition min-h-[42px] ' +
-            (ui.tab === 'dashboard' ? 'bg-white/15 text-white' : 'text-slate-400 hover:text-slate-200') + '">' +
-            '<span class="text-[#F4D06F]">' + ICONS.gauge + '</span><span>Fleet</span></button>' +
-          '<button onclick="appActions.setTab(\'inspect\')" class="flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-lg text-xs sm:text-sm font-semibold transition min-h-[42px] ' +
-            (ui.tab === 'inspect' ? 'bg-[#9E1B32] text-white' : 'text-slate-400 hover:text-slate-200') + '">' +
-            '<span class="' + (ui.tab === 'inspect' ? 'text-white' : 'text-emerald-400') + '">' + ICONS.checkSquare + '</span><span>Check-In</span>' +
-            (missedActive.length > 0 ? '<span class="px-1.5 py-0.2 text-[10px] font-bold rounded-full ' + (ui.tab === 'inspect' ? 'bg-white text-[#9E1B32]' : 'bg-amber-500 text-slate-950') + '">' + missedActive.length + '</span>' : '') +
-            '</button>' +
-          '<button onclick="appActions.setTab(\'alerts\')" class="flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-lg text-xs sm:text-sm font-semibold transition min-h-[42px] ' +
-            (ui.tab === 'alerts' ? 'bg-white/15 text-white' : 'text-slate-400 hover:text-slate-200') + '">' +
-            '<span class="text-sky-400">' + ICONS.message + '</span><span>Alerts</span>' +
-            (unreadAlerts > 0 ? '<span class="px-1.5 py-0.2 text-[10px] font-bold rounded-full bg-[#9E1B32] text-white">' + unreadAlerts + '</span>' : '') +
-            '</button>' +
-          '<button onclick="appActions.setTab(\'thresholds\')" class="flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-lg text-xs sm:text-sm font-semibold transition min-h-[42px] ' +
-            (ui.tab === 'thresholds' ? 'bg-white/15 text-white' : 'text-slate-400 hover:text-slate-200') + '">' +
-            '<span class="text-slate-300">' + ICONS.sliders + '</span><span>Settings</span></button>' +
-          '</div></div></nav>';
+        // Top Accent Bar
+        html += '<div class="h-1 w-full bg-gradient-to-r from-[#3D6B35] via-[#F4D06F] to-[#9E1B32]"></div>';
 
-        let mainHtml = '';
+        // Compact Top Navigation Strip
+        html += '<div class="sticky top-0 z-30 bg-[#0B1120]/95 backdrop-blur-xl border-b border-white/[0.08] px-3 py-2.5">';
+        html += '<div class="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-2">';
+        html += '<div class="flex items-center justify-between gap-2">';
+        html += '<div class="flex items-center gap-2 text-xs text-slate-300">';
+        html += '<span class="w-2 h-2 rounded-full ' + (missedActive.length === 0 ? 'bg-emerald-400' : 'bg-amber-400') + '"></span>';
+        html += '<span>Fri (' + esc(currentCycle) + '): <strong class="font-mono text-white">' + checkedActive.length + '/' + activeBuses.length + '</strong> Checked</span>';
+        if (isLiveSync) {
+          html += '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">Live Sync</span>';
+        }
+        html += '</div>';
+        html += '<button onclick="appActions.startCheckIn(\'\')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#9E1B32] active:scale-[0.98] text-white text-xs font-semibold shadow-sm">+ Check In</button>';
+        html += '</div>';
+
+        html += '<div class="grid grid-cols-4 gap-1 bg-[#131C31] p-1 rounded-xl border border-white/[0.07]">';
+        const tabs = [
+          { id: 'dashboard', label: 'Fleet' },
+          { id: 'inspect', label: 'Check-In' + (missedActive.length ? ' (' + missedActive.length + ')' : '') },
+          { id: 'alerts', label: 'Alerts' + (unreadAlerts ? ' (' + unreadAlerts + ')' : '') },
+          { id: 'thresholds', label: 'Settings' },
+        ];
+        tabs.forEach(function (t) {
+          const active = ui.tab === t.id;
+          html += '<button onclick="appActions.setTab(\'' + t.id + '\')" class="py-2 px-2 rounded-lg text-xs font-semibold transition truncate ' +
+            (active ? 'bg-white/15 text-white shadow-sm' : 'text-slate-400 hover:text-slate-200') + '">' + esc(t.label) + '</button>';
+        });
+        html += '</div></div></div>';
+
+        // Toast Banner
+        if (ui.toast) {
+          const tTone = ui.toast.tone === 'critical'
+            ? 'bg-red-950/95 border-red-500/40 text-red-100'
+            : ui.toast.tone === 'warning'
+            ? 'bg-amber-950/95 border-amber-500/40 text-amber-100'
+            : ui.toast.tone === 'success'
+            ? 'bg-emerald-950/95 border-emerald-500/40 text-emerald-100'
+            : 'bg-[#131C31]/95 border-white/15 text-slate-100';
+          html += '<div class="max-w-5xl mx-auto px-3 pt-3">';
+          html += '<div class="flex items-center justify-between gap-3 p-3 rounded-xl border ' + tTone + '">';
+          html += '<div class="text-xs"><p class="font-bold">' + esc(ui.toast.title) + '</p><p class="opacity-80 mt-0.5">' + esc(ui.toast.subtitle) + '</p></div>';
+          html += '<button onclick="appActions.dismissToast()" class="px-2 py-1 rounded-lg bg-white/10 text-xs">✕</button>';
+          html += '</div></div>';
+        }
+
+        // Main Container
+        html += '<main class="max-w-5xl mx-auto px-3 sm:px-6 pt-3 pb-10 space-y-4">';
 
         // TAB 1: FLEET BOARD
         if (ui.tab === 'dashboard') {
+          html += '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">';
+          html += '<div class="space-y-1">';
+          html += '<div class="flex items-center gap-2 flex-wrap">';
+          html += '<span class="text-sm font-bold text-white">' + checkedActive.length + '/' + activeBuses.length + ' Checked Friday</span>';
+          if (criticalCount > 0) html += '<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-red-500/15 text-red-300 border border-red-500/30">' + criticalCount + ' Critical</span>';
+          if (warningCount > 0) html += '<span class="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">' + warningCount + ' Watch</span>';
+          html += '</div>';
+          if (missedActive.length > 0) {
+            html += '<p class="text-xs text-slate-400">Pending: <span class="font-mono font-semibold text-amber-300">' + missedActive.map(function (b) { return '#' + esc(b.unitNumber); }).join(', ') + '</span></p>';
+          } else {
+            html += '<p class="text-xs text-slate-400">All active units are logged for Friday (' + esc(currentCycle) + ').</p>';
+          }
+          html += '</div>';
+          html += '<button onclick="appActions.runAudit()" class="px-3.5 py-2 rounded-xl bg-white/[0.07] hover:bg-white/[0.12] text-slate-200 border border-white/[0.08] text-xs font-semibold self-start sm:self-auto">Run 11:30 AM Audit</button>';
+          html += '</div>';
+
+          // Search & Filter
+          html += '<div class="flex flex-col sm:flex-row gap-2.5 justify-between">';
+          html += '<input type="text" inputmode="numeric" value="' + esc(ui.search) + '" oninput="appActions.setSearch(this.value)" placeholder="Jump to unit # (e.g. 9012)..." class="px-3.5 py-2.5 bg-[#131C31] border border-white/[0.07] rounded-xl text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-[#F4D06F]/50 sm:w-64" />';
+          html += '<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 sm:pb-0">';
+          const filters = [
+            { id: 'ALL', label: 'All (' + appData.buses.length + ')' },
+            { id: 'MISSED', label: 'Needs Check (' + missedActive.length + ')' },
+            { id: 'CRITICAL', label: 'Critical (' + criticalCount + ')' },
+            { id: 'WARNING', label: 'Watchlist (' + warningCount + ')' },
+            { id: 'OK', label: 'Good' },
+          ];
+          filters.forEach(function (f) {
+            html += '<button onclick="appActions.setFilter(\'' + f.id + '\')" class="px-3 py-2 rounded-xl text-xs font-medium whitespace-nowrap border ' +
+              (ui.filter === f.id ? 'bg-white/15 text-white border-white/20' : 'bg-[#131C31]/70 text-slate-400 border-white/[0.05]') + '">' + esc(f.label) + '</button>';
+          });
+          html += '</div></div>';
+
+          // Filtered Units
           const filtered = appData.buses
             .filter(function (bus) {
               if (ui.search && bus.unitNumber.toLowerCase().indexOf(ui.search.toLowerCase()) === -1) return false;
-              const latest = measMap[bus.id] ? measMap[bus.id].current : null;
-              const ev = evaluateLog(latest, appData.thresholds);
-              const checked = bus.lastCheckedCycle === currentCycle;
-              if (ui.filter === 'MISSED') return bus.status === 'Active' && !checked;
+              const pair = measMap[bus.id];
+              const ev = evaluateLog(pair ? pair.current : null, appData.thresholds);
+              const checkedFri = bus.lastCheckedCycle === currentCycle;
+              if (ui.filter === 'MISSED') return bus.status === 'Active' && !checkedFri;
               if (ui.filter === 'CRITICAL') return ev.overall === 'CRITICAL';
               if (ui.filter === 'WARNING') return ev.overall === 'WARNING';
               if (ui.filter === 'OK') return ev.overall === 'OK';
@@ -857,322 +931,382 @@
             })
             .sort(function (a, b) { return a.unitNumber.localeCompare(b.unitNumber, undefined, { numeric: true }); });
 
-          const filterPills = [
-            { id: 'ALL', label: 'All (' + appData.buses.length + ')' },
-            { id: 'MISSED', label: 'Needs Check (' + missedActive.length + ')' },
-            { id: 'CRITICAL', label: 'Critical (' + criticalCount + ')' },
-            { id: 'WARNING', label: 'Watch (' + warningCount + ')' },
-            { id: 'OK', label: 'Good' },
-          ].map(function (p) {
-            return '<button onclick="appActions.setFilter(\'' + p.id + '\')" class="px-3.5 py-2 rounded-xl text-xs font-medium whitespace-nowrap transition border min-h-[40px] ' +
-              (ui.filter === p.id ? 'bg-white/15 text-white border-white/20' : 'bg-[#131C31]/60 text-slate-400 border-white/[0.05]') + '">' + p.label + '</button>';
-          }).join('');
+          if (filtered.length === 0) {
+            html += '<div class="bg-[#131C31]/50 border border-white/[0.07] border-dashed rounded-2xl p-10 text-center text-sm text-slate-400">No matching fleet units found.</div>';
+          } else {
+            html += '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">';
+            filtered.forEach(function (bus) {
+              const pair = measMap[bus.id] || { current: null, prior: null };
+              const latest = pair.current;
+              const prior = pair.prior;
+              const ev = evaluateLog(latest, appData.thresholds);
+              const isCheckedFri = bus.lastCheckedCycle === currentCycle;
+              const priorOpen = !!ui.priorOpen[bus.id];
 
-          const cardsHtml = filtered.map(function (bus) {
-            const pair = measMap[bus.id] || { current: null, prior: null };
-            const latest = pair.current;
-            const prior = pair.prior;
-            const ev = evaluateLog(latest, appData.thresholds);
-            const checkedFri = bus.lastCheckedCycle === currentCycle;
-            const priorOpen = !!ui.priorOpen[bus.id];
+              const cardBorder = ev.overall === 'CRITICAL'
+                ? 'border-red-500/40'
+                : ev.overall === 'WARNING'
+                ? 'border-amber-500/35'
+                : 'border-white/[0.07]';
 
-            const cardBorder = ev.overall === 'CRITICAL' ? 'border-red-500/40' : ev.overall === 'WARNING' ? 'border-amber-500/35' : 'border-white/[0.07]';
-            const badgeTone = ev.overall === 'CRITICAL' ? 'bg-red-500/15 text-red-300 border border-red-500/30'
-              : ev.overall === 'WARNING' ? 'bg-amber-500/15 text-amber-300 border border-amber-500/30'
-              : ev.overall === 'OK' ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/20'
-              : 'bg-slate-800 text-slate-400';
+              const unitBadge = ev.overall === 'CRITICAL'
+                ? 'bg-red-500/10 border-red-500/35 text-red-200'
+                : ev.overall === 'WARNING'
+                ? 'bg-amber-500/10 border-amber-500/35 text-amber-200'
+                : 'bg-[#0B1120] border-white/10 text-white';
 
-            return '<div class="bg-[#131C31] border ' + cardBorder + ' rounded-2xl overflow-hidden flex flex-col justify-between">' +
-              '<div class="p-4 sm:p-5 space-y-4">' +
-              '<div class="flex items-center justify-between gap-3">' +
-              '<div class="flex items-center gap-3">' +
-              '<div class="px-3.5 py-2 rounded-xl flex items-center gap-2 font-mono border bg-[#0B1120] border-white/10 text-white">' +
-              '<span class="text-xs uppercase text-slate-400">Unit</span>' +
-              '<span class="text-xl font-bold">#' + esc(bus.unitNumber) + '</span>' +
-              '</div>' +
-              '<div>' +
-              (checkedFri ? '<span class="text-xs font-semibold text-emerald-400">✓ Checked Friday</span>'
-                : bus.status === 'Active' ? '<span class="text-xs font-semibold text-amber-400">• Needs Friday Check</span>'
-                : '<span class="text-xs font-semibold text-slate-400">Out of Service</span>') +
-              '<p class="text-[11px] text-slate-500 font-mono mt-0.5">' + (latest ? formatDateTime(latest.timestamp) : 'No check-ins yet') + '</p>' +
-              '</div></div>' +
-              '<span class="px-2.5 py-1 rounded-lg text-[11px] font-bold uppercase ' + badgeTone + '">' + (ev.overall === 'NO_DATA' ? 'No Log' : ev.overall) + '</span>' +
-              '</div>' +
-              (latest
-                ? '<div class="space-y-3">' +
-                  '<div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">' +
-                  '<div class="sm:col-span-5 bg-[#0B1120]/80 border border-white/[0.06] rounded-xl p-3">' +
-                  '<div class="flex items-center justify-between mb-2"><span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Steer Tires</span><span class="text-[10px] font-mono text-slate-500">/32&quot;</span></div>' +
-                  '<div class="grid grid-cols-2 gap-2">' +
-                  renderWheelBadge('L-Steer', latest.leftSteer, prior ? prior.leftSteer : null, ev.metrics.leftSteer) +
-                  renderWheelBadge('R-Steer', latest.rightSteer, prior ? prior.rightSteer : null, ev.metrics.rightSteer) +
-                  '</div></div>' +
-                  '<div class="sm:col-span-7 bg-[#0B1120]/80 border border-white/[0.06] rounded-xl p-3">' +
-                  '<div class="flex items-center justify-between mb-2"><span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Drive Duals</span><span class="text-[10px] font-mono text-slate-500">/32&quot;</span></div>' +
-                  '<div class="grid grid-cols-4 gap-1.5">' +
-                  renderWheelBadge('L-Out', latest.leftOuterDrive, prior ? prior.leftOuterDrive : null, ev.metrics.leftOuterDrive) +
-                  renderWheelBadge('L-In', latest.leftInnerDrive, prior ? prior.leftInnerDrive : null, ev.metrics.leftInnerDrive) +
-                  renderWheelBadge('R-In', latest.rightInnerDrive, prior ? prior.rightInnerDrive : null, ev.metrics.rightInnerDrive) +
-                  renderWheelBadge('R-Out', latest.rightOuterDrive, prior ? prior.rightOuterDrive : null, ev.metrics.rightOuterDrive) +
-                  '</div></div></div>' +
-                  '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">' +
-                  renderBrakeSummary('Steer Brakes', latest.steerBrakePads, prior ? prior.steerBrakePads : null, ev.metrics.steerBrakePads, latest.steerRotors, ev.metrics.steerRotors, latest.steerBrakeBalance, ev.metrics.steerBrakeBalance) +
-                  renderBrakeSummary('Drive Brakes', latest.driveBrakePads, prior ? prior.driveBrakePads : null, ev.metrics.driveBrakePads, latest.driveRotors, ev.metrics.driveRotors, latest.driveBrakeBalance, ev.metrics.driveBrakeBalance) +
-                  '</div></div>'
-                : '<div class="p-4 rounded-xl bg-[#0B1120]/70 border border-white/[0.05] text-xs text-slate-400 text-center">No measurements logged yet.</div>') +
-              (latest && latest.notes ? '<p class="text-xs text-slate-300 bg-[#0B1120]/70 border border-white/[0.05] rounded-xl px-3.5 py-2.5">' + esc(latest.notes) + '</p>' : '') +
-              '</div>' +
-              '<div class="px-4 py-3 bg-[#0B1120]/60 border-t border-white/[0.06] flex items-center justify-between gap-2">' +
-              '<div class="flex items-center gap-1">' +
-              '<button onclick="appActions.togglePrior(\'' + bus.id + '\')" ' + (prior ? '' : 'disabled') + ' class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-medium min-h-[40px] ' + (prior ? 'text-slate-300 hover:bg-white/[0.06]' : 'text-slate-600 cursor-not-allowed') + '">' + ICONS.history + '<span>' + (prior ? 'Prior' : 'No Prior') + '</span></button>' +
-              '<button onclick="appActions.openModal(\'bus\', \'' + bus.id + '\')" class="p-2.5 rounded-xl text-slate-400 hover:bg-white/[0.06]">' + ICONS.edit + '</button>' +
-              '<button onclick="appActions.deleteBus(\'' + bus.id + '\')" class="p-2.5 rounded-xl text-slate-500 hover:text-red-400">' + ICONS.trash + '</button>' +
-              '</div>' +
-              '<button onclick="appActions.startCheckIn(\'' + bus.id + '\')" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#9E1B32] active:scale-[0.98] text-white text-xs sm:text-sm font-semibold min-h-[42px]">' + ICONS.wrench + '<span>Check In</span></button>' +
-              '</div>' +
-              (priorOpen && prior
-                ? '<div class="bg-[#0B1120] border-t border-white/[0.06] p-4 space-y-2">' +
-                  '<div class="flex items-center justify-between text-[11px] text-slate-400"><span class="font-semibold uppercase">Prior Check</span><span class="font-mono">' + formatDateTime(prior.timestamp) + '</span></div>' +
-                  '<div class="p-3 rounded-xl bg-[#131C31] border border-white/[0.06] grid grid-cols-2 gap-1.5 text-[11px] font-mono text-slate-300">' +
-                  '<span>L-Steer: ' + prior.leftSteer + '/32&quot;</span>' +
-                  '<span>R-Steer: ' + prior.rightSteer + '/32&quot;</span>' +
-                  '<span>L-Drive: ' + prior.leftOuterDrive + '/' + prior.leftInnerDrive + '/32&quot;</span>' +
-                  '<span>R-Drive: ' + prior.rightInnerDrive + '/' + prior.rightOuterDrive + '/32&quot;</span>' +
-                  '<span>Steer: ' + prior.steerBrakePads + '% (' + esc(prior.steerRotors) + ', ' + esc(prior.steerBrakeBalance || 'Even') + ')</span>' +
-                  '<span>Drive: ' + prior.driveBrakePads + '% (' + esc(prior.driveRotors) + ', ' + esc(prior.driveBrakeBalance || 'Even') + ')</span>' +
-                  '</div></div>'
-                : '') +
-              '</div>';
-          }).join('');
+              const statusBadge = ev.overall === 'CRITICAL'
+                ? 'bg-red-500/15 text-red-300 border-red-500/30'
+                : ev.overall === 'WARNING'
+                ? 'bg-amber-500/15 text-amber-300 border-amber-500/30'
+                : ev.overall === 'OK'
+                ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/20'
+                : 'bg-slate-800 text-slate-400 border-white/5';
 
-          mainHtml = '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3.5">' +
-            '<div class="flex items-start sm:items-center gap-3">' +
-            '<div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ' + (missedActive.length > 0 ? 'bg-amber-500/15 text-amber-400' : 'bg-emerald-500/15 text-emerald-400') + '">' +
-            (missedActive.length > 0 ? ICONS.clock : ICONS.checkCircle) +
-            '</div><div>' +
-            '<div class="flex items-center gap-2 flex-wrap">' +
-            '<p class="text-sm sm:text-base font-bold text-white">' + checkedActive.length + '/' + activeBuses.length + ' Checked Friday</p>' +
-            (criticalCount > 0 ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-red-500/15 text-red-300 border border-red-500/30">' + criticalCount + ' Critical</span>' : '') +
-            (warningCount > 0 ? '<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">' + warningCount + ' Watch</span>' : '') +
-            '</div>' +
-            (missedActive.length > 0
-              ? '<p class="text-xs text-slate-400 mt-1">Pending: <span class="font-mono font-semibold text-amber-300">' + missedActive.map(function (b) { return '#' + b.unitNumber; }).join(', ') + '</span></p>'
-              : '<p class="text-xs text-slate-400 mt-1">All active units logged for Friday (' + currentCycle + ').</p>') +
-            '</div></div>' +
-            '<div class="grid grid-cols-2 sm:flex items-center gap-2 shrink-0">' +
-            '<button onclick="appActions.runAudit()" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-white/[0.06] text-slate-200 border border-white/[0.08] text-xs font-medium min-h-[42px]"><span class="text-[#F4D06F]">' + ICONS.bell + '</span><span>11:30 AM Audit</span></button>' +
-            '<button onclick="appActions.openModal(\'sms\')" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-white/[0.06] text-slate-300 border border-white/[0.08] text-xs font-medium min-h-[42px]"><span class="text-sky-400">' + ICONS.phone + '</span><span>SMS Setup</span></button>' +
-            '</div></div>' +
-            '<div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5">' +
-            '<div class="relative flex-1 sm:max-w-xs">' +
-            '<span class="text-slate-500 absolute left-3.5 top-1/2 -translate-y-1/2">' + ICONS.search + '</span>' +
-            '<input type="text" inputmode="numeric" value="' + esc(ui.search) + '" oninput="appActions.setSearch(this.value)" placeholder="Jump to unit # (e.g. 9012)..." class="w-full pl-10 pr-4 py-2.5 bg-[#131C31] border border-white/[0.07] rounded-xl text-base sm:text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-[#F4D06F]/50 min-h-[44px]" />' +
-            '</div>' +
-            '<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1 sm:pb-0">' + filterPills + '</div>' +
-            '</div>' +
-            '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">' + (cardsHtml || '<div class="col-span-full bg-[#131C31]/50 border border-white/[0.07] rounded-2xl p-10 text-center text-sm text-slate-400">No matching units.</div>') + '</div>';
+              html += '<div class="bg-[#131C31] border ' + cardBorder + ' rounded-2xl overflow-hidden flex flex-col justify-between">';
+              html += '<div class="p-4 space-y-4">';
+              html += '<div class="flex items-center justify-between gap-2">';
+              html += '<div class="flex items-center gap-3">';
+              html += '<div class="px-3 py-1.5 rounded-xl font-mono border ' + unitBadge + '"><span class="text-[11px] text-slate-400 mr-1">Unit</span><strong class="text-lg">#' + esc(bus.unitNumber) + '</strong></div>';
+              html += '<div>';
+              html += isCheckedFri
+                ? '<span class="text-xs font-semibold text-emerald-400">✓ Checked This Friday</span>'
+                : bus.status === 'Active'
+                ? '<span class="text-xs font-semibold text-amber-400">• Needs Friday Check</span>'
+                : '<span class="text-xs font-semibold text-slate-400">Out of Service</span>';
+              html += '<p class="text-[11px] text-slate-500 font-mono mt-0.5">' + (latest ? formatDateTime(latest.timestamp) + (latest.checkedBy ? ' • ' + esc(latest.checkedBy) : '') : 'No check-ins yet') + '</p>';
+              html += '</div></div>';
+              html += '<span class="px-2.5 py-1 rounded-lg text-[11px] font-bold uppercase border ' + statusBadge + '">' + (ev.overall === 'NO_DATA' ? 'No Log' : ev.overall) + '</span>';
+              html += '</div>';
+
+              if (latest) {
+                html += '<div class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">';
+                html += '<div class="sm:col-span-5 bg-[#0B1120]/80 border border-white/[0.06] rounded-xl p-3">';
+                html += '<div class="flex justify-between text-[11px] text-slate-400 mb-2"><span class="font-semibold uppercase">Steer Tires</span><span class="font-mono">/32&quot;</span></div>';
+                html += '<div class="grid grid-cols-2 gap-2">';
+                html += renderWheelBadge('L-Steer', latest.leftSteer, prior ? prior.leftSteer : null, ev.metrics.leftSteer);
+                html += renderWheelBadge('R-Steer', latest.rightSteer, prior ? prior.rightSteer : null, ev.metrics.rightSteer);
+                html += '</div></div>';
+
+                html += '<div class="sm:col-span-7 bg-[#0B1120]/80 border border-white/[0.06] rounded-xl p-3">';
+                html += '<div class="flex justify-between text-[11px] text-slate-400 mb-2"><span class="font-semibold uppercase">Drive Duals</span><span class="font-mono">/32&quot;</span></div>';
+                html += '<div class="grid grid-cols-4 gap-1.5">';
+                html += renderWheelBadge('L-Out', latest.leftOuterDrive, prior ? prior.leftOuterDrive : null, ev.metrics.leftOuterDrive);
+                html += renderWheelBadge('L-In', latest.leftInnerDrive, prior ? prior.leftInnerDrive : null, ev.metrics.leftInnerDrive);
+                html += renderWheelBadge('R-In', latest.rightInnerDrive, prior ? prior.rightInnerDrive : null, ev.metrics.rightInnerDrive);
+                html += renderWheelBadge('R-Out', latest.rightOuterDrive, prior ? prior.rightOuterDrive : null, ev.metrics.rightOuterDrive);
+                html += '</div></div></div>';
+
+                html += '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">';
+                html += renderAxleBrake('Steer Brakes', latest.steerBrakePads, prior ? prior.steerBrakePads : null, ev.metrics.steerBrakePads, latest.steerRotors, ev.metrics.steerRotors, latest.steerBrakeBalance, ev.metrics.steerBrakeBalance);
+                html += renderAxleBrake('Drive Brakes', latest.driveBrakePads, prior ? prior.driveBrakePads : null, ev.metrics.driveBrakePads, latest.driveRotors, ev.metrics.driveRotors, latest.driveBrakeBalance, ev.metrics.driveBrakeBalance);
+                html += '</div>';
+              } else {
+                html += '<div class="p-4 rounded-xl bg-[#0B1120]/70 border border-white/[0.05] text-xs text-slate-400 text-center">No measurements logged yet.</div>';
+              }
+
+              if (latest && latest.notes) {
+                html += '<p class="text-xs text-slate-300 bg-[#0B1120]/70 border border-white/[0.05] rounded-xl px-3.5 py-2.5">' +
+                  (latest.checkedBy ? '<span class="text-[#F4D06F] font-semibold mr-1.5">' + esc(latest.checkedBy) + ':</span>' : '') +
+                  esc(latest.notes) + '</p>';
+              }
+              html += '</div>';
+
+              html += '<div class="px-4 py-3 bg-[#0B1120]/60 border-t border-white/[0.06] flex items-center justify-between gap-2">';
+              html += '<div class="flex items-center gap-1">';
+              html += '<button onclick="appActions.togglePrior(\'' + bus.id + '\')" ' + (prior ? '' : 'disabled') + ' class="px-3 py-2 rounded-xl text-xs font-medium ' + (prior ? 'text-slate-300 hover:bg-white/[0.07]' : 'text-slate-600 cursor-not-allowed') + '">' + (prior ? (priorOpen ? 'Hide Prior ▲' : 'Prior ▼') : 'No Prior') + '</button>';
+              html += '<button onclick="appActions.openBusModal(\'' + bus.id + '\')" class="px-2.5 py-2 rounded-xl text-xs text-slate-400 hover:text-white hover:bg-white/[0.07]">Edit</button>';
+              html += '</div>';
+              html += '<button onclick="appActions.startCheckIn(\'' + bus.id + '\')" class="px-4 py-2 rounded-xl bg-[#9E1B32] hover:bg-[#b5203b] text-white text-xs font-semibold">Check In</button>';
+              html += '</div>';
+
+              if (priorOpen && prior) {
+                html += '<div class="bg-[#0B1120] border-t border-white/[0.06] p-4 space-y-2">';
+                html += '<div class="flex justify-between text-[11px] text-slate-400"><span class="font-semibold uppercase">Prior Check' + (prior.checkedBy ? ' (' + esc(prior.checkedBy) + ')' : '') + '</span><span class="font-mono">' + formatDateTime(prior.timestamp) + '</span></div>';
+                html += '<div class="p-3 rounded-xl bg-[#131C31] border border-white/[0.06] grid grid-cols-2 gap-1.5 text-[11px] font-mono text-slate-300">';
+                html += '<span>L-Steer: ' + esc(prior.leftSteer) + '/32&quot;</span>';
+                html += '<span>R-Steer: ' + esc(prior.rightSteer) + '/32&quot;</span>';
+                html += '<span>L-Drive: ' + esc(prior.leftOuterDrive) + '/' + esc(prior.leftInnerDrive) + '/32&quot;</span>';
+                html += '<span>R-Drive: ' + esc(prior.rightInnerDrive) + '/' + esc(prior.rightOuterDrive) + '/32&quot;</span>';
+                html += '<span>Steer: ' + esc(prior.steerBrakePads) + '% (' + esc(prior.steerRotors) + ', ' + esc(prior.steerBrakeBalance || 'Even') + ')</span>';
+                html += '<span>Drive: ' + esc(prior.driveBrakePads) + '% (' + esc(prior.driveRotors) + ', ' + esc(prior.driveBrakeBalance || 'Even') + ')</span>';
+                html += '</div></div>';
+              }
+              html += '</div>';
+            });
+            html += '</div>';
+          }
         }
 
-        // TAB 2: FRIDAY CHECK-IN
+        // TAB 2: FRIDAY CHECK-IN FORM
         if (ui.tab === 'inspect') {
           if (!ui.form) initCheckInForm('');
           const f = ui.form;
-          const selBus = appData.buses.find(function (b) { return b.id === f.busId; });
-          const prevLog = measMap[f.busId] ? measMap[f.busId].current : null;
-          const liveEval = evaluateLog(f, appData.thresholds);
+          if (!f) {
+            html += '<div class="bg-[#131C31] rounded-2xl p-8 text-center text-sm text-slate-400">No buses configured. Add a unit in Settings first.</div>';
+          } else {
+            const sortedBuses = appData.buses.slice().sort(function (a, b) {
+              return a.unitNumber.localeCompare(b.unitNumber, undefined, { numeric: true });
+            });
+            const selectedBus = appData.buses.find(function (b) { return b.id === f.busId; });
+            const pair = measMap[f.busId];
+            const prevLog = pair ? pair.current : null;
+            const liveEval = evaluateLog(f, appData.thresholds);
 
-          const sortedBuses = appData.buses.slice().sort(function (a, b) {
-            return a.unitNumber.localeCompare(b.unitNumber, undefined, { numeric: true });
-          });
+            html += '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-3.5 space-y-2">';
+            html += '<div class="flex justify-between text-xs"><span class="font-semibold text-slate-300">Select Unit (Fri ' + esc(currentCycle) + ')</span><span class="text-[11px] text-slate-400">Amber = Pending</span></div>';
+            html += '<div class="flex sm:flex-wrap gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">';
+            sortedBuses.forEach(function (b) {
+              const sel = b.id === f.busId;
+              const chk = b.lastCheckedCycle === currentCycle;
+              html += '<button type="button" onclick="appActions.selectFormBus(\'' + b.id + '\')" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl font-mono text-sm font-bold border shrink-0 ' +
+                (sel ? 'bg-[#9E1B32] border-[#F4D06F]/60 text-white' : 'bg-[#0B1120] border-white/[0.08] text-slate-300') + '">' +
+                '<span class="w-2 h-2 rounded-full ' + (chk ? 'bg-emerald-400' : b.status === 'Active' ? 'bg-amber-400' : 'bg-slate-600') + '"></span>#' + esc(b.unitNumber) + '</button>';
+            });
+            html += '</div></div>';
 
-          const unitPills = sortedBuses.map(function (b) {
-            const isSel = b.id === f.busId;
-            const isChk = b.lastCheckedCycle === currentCycle;
-            return '<button type="button" onclick="appActions.startCheckIn(\'' + b.id + '\')" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-mono text-sm font-bold border transition shrink-0 min-h-[44px] ' +
-              (isSel ? 'bg-[#9E1B32] border-[#F4D06F]/60 text-white' : 'bg-[#0B1120] border-white/[0.08] text-slate-300') + '">' +
-              '<span class="w-2.5 h-2.5 rounded-full ' + (isChk ? 'bg-emerald-400' : b.status === 'Active' ? 'bg-amber-400' : 'bg-slate-600') + '"></span>' +
-              '#' + esc(b.unitNumber) + '</button>';
-          }).join('');
+            html += '<form onsubmit="appActions.submitCheckIn(event)" class="bg-[#131C31] border border-white/[0.07] rounded-2xl overflow-hidden">';
+            html += '<div class="p-4 sm:p-6 border-b border-white/[0.07] flex items-center justify-between gap-2">';
+            html += '<div><span class="text-xs font-semibold text-[#F4D06F]">Friday Weekly Check-In</span><h2 class="text-xl font-bold text-white font-mono mt-0.5">Unit #' + esc(selectedBus ? selectedBus.unitNumber : '') + '</h2></div>';
+            if (prevLog) {
+              html += '<div class="text-right"><span class="text-[11px] text-slate-400 block">Prior Check</span><span class="text-xs font-mono text-slate-300">' + formatDateTime(prevLog.timestamp) + (prevLog.checkedBy ? ' • ' + esc(prevLog.checkedBy) : '') + '</span></div>';
+            }
+            html += '</div>';
 
-          const bannerTone = liveEval.overall === 'CRITICAL'
-            ? 'bg-red-950/35 border-red-500/40 text-red-200'
-            : liveEval.overall === 'WARNING'
-            ? 'bg-amber-950/30 border-amber-500/40 text-amber-200'
-            : 'bg-emerald-950/20 border-emerald-500/30 text-emerald-200';
+            html += '<div class="p-4 sm:p-6 space-y-5">';
 
-          mainHtml = '<div class="max-w-4xl mx-auto space-y-3.5">' +
-            '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-3.5 space-y-2">' +
-            '<div class="flex items-center justify-between"><span class="text-xs font-semibold text-slate-300">Select Unit (Fri ' + currentCycle + ')</span><span class="text-[11px] text-slate-400">Amber = Pending</span></div>' +
-            '<div class="flex sm:flex-wrap gap-2 overflow-x-auto no-scrollbar pb-1">' + unitPills + '</div>' +
-            '</div>' +
-            '<form onsubmit="appActions.submitCheckIn(event)" class="bg-[#131C31] border border-white/[0.07] rounded-2xl overflow-hidden shadow-xl">' +
-            '<div class="p-4 sm:p-6 border-b border-white/[0.07] flex items-center justify-between gap-3">' +
-            '<div><span class="text-[11px] font-semibold text-[#F4D06F]">Trolley Weekly Checks • Friday Check-In</span>' +
-            '<h2 class="text-xl sm:text-2xl font-bold text-white font-mono mt-0.5">Unit #' + esc(selBus ? selBus.unitNumber : '') + '</h2></div>' +
-            (prevLog ? '<div class="text-right"><span class="text-[11px] text-slate-400 block">Prior Check</span><span class="text-xs font-mono text-slate-300">' + formatDateTime(prevLog.timestamp) + '</span></div>' : '') +
-            '</div>' +
-            '<div class="p-4 sm:p-6 space-y-5">' +
-            '<div class="space-y-2.5">' +
-            '<div class="flex items-center justify-between"><h3 class="text-xs font-semibold uppercase tracking-wider text-slate-300">1. Steer Tires (32nds)</h3><span class="text-[11px] font-mono text-slate-400">DOT Limit &le; ' + appData.thresholds.steerTread.crit + '/32&quot;</span></div>' +
-            '<div class="grid grid-cols-2 gap-2.5">' +
-            renderTreadInput('leftSteer', 'Left Steer', f.leftSteer, prevLog ? prevLog.leftSteer : null, liveEval.metrics.leftSteer) +
-            renderTreadInput('rightSteer', 'Right Steer', f.rightSteer, prevLog ? prevLog.rightSteer : null, liveEval.metrics.rightSteer) +
-            '</div></div>' +
-            '<div class="space-y-2.5">' +
-            '<div class="flex items-center justify-between"><h3 class="text-xs font-semibold uppercase tracking-wider text-slate-300">2. Drive Duals (32nds)</h3><span class="text-[11px] font-mono text-slate-400">DOT Limit &le; ' + appData.thresholds.driveTread.crit + '/32&quot;</span></div>' +
-            '<div class="grid grid-cols-1 lg:grid-cols-2 gap-3">' +
-            '<div class="p-3 rounded-2xl bg-[#0B1120]/50 border border-white/[0.06] space-y-2"><p class="text-[11px] font-semibold uppercase text-slate-400">Left Drive Duals (Driver Side)</p><div class="grid grid-cols-2 gap-2.5">' +
-            renderTreadInput('leftOuterDrive', 'Left Outer', f.leftOuterDrive, prevLog ? prevLog.leftOuterDrive : null, liveEval.metrics.leftOuterDrive) +
-            renderTreadInput('leftInnerDrive', 'Left Inner', f.leftInnerDrive, prevLog ? prevLog.leftInnerDrive : null, liveEval.metrics.leftInnerDrive) +
-            '</div></div>' +
-            '<div class="p-3 rounded-2xl bg-[#0B1120]/50 border border-white/[0.06] space-y-2"><p class="text-[11px] font-semibold uppercase text-slate-400">Right Drive Duals (Curb Side)</p><div class="grid grid-cols-2 gap-2.5">' +
-            renderTreadInput('rightInnerDrive', 'Right Inner', f.rightInnerDrive, prevLog ? prevLog.rightInnerDrive : null, liveEval.metrics.rightInnerDrive) +
-            renderTreadInput('rightOuterDrive', 'Right Outer', f.rightOuterDrive, prevLog ? prevLog.rightOuterDrive : null, liveEval.metrics.rightOuterDrive) +
-            '</div></div></div></div>' +
-            '<div class="space-y-2.5"><h3 class="text-xs font-semibold uppercase tracking-wider text-slate-300">3. Steer Brakes &amp; Drive Brakes</h3>' +
-            '<div class="grid grid-cols-1 lg:grid-cols-2 gap-3.5">' +
-            '<div class="p-3.5 rounded-2xl bg-[#0B1120]/60 border border-white/[0.07] space-y-4"><div class="text-sm font-bold text-white">Steer Brakes</div>' +
-            renderPadSelector('steerBrakePads', 'Steer Brake Pads', f.steerBrakePads, prevLog ? prevLog.steerBrakePads : null, liveEval.metrics.steerBrakePads) +
-            renderRotorSelector('steerRotors', 'Steer Rotors', f.steerRotors, prevLog ? prevLog.steerRotors : null) +
-            renderBalanceSelector('steerBrakeBalance', 'Left-to-Right Brake Balance', f.steerBrakeBalance, prevLog ? prevLog.steerBrakeBalance : null) +
-            '</div>' +
-            '<div class="p-3.5 rounded-2xl bg-[#0B1120]/60 border border-white/[0.07] space-y-4"><div class="text-sm font-bold text-white">Drive Brakes</div>' +
-            renderPadSelector('driveBrakePads', 'Drive Brake Pads', f.driveBrakePads, prevLog ? prevLog.driveBrakePads : null, liveEval.metrics.driveBrakePads) +
-            renderRotorSelector('driveRotors', 'Drive Rotors', f.driveRotors, prevLog ? prevLog.driveRotors : null) +
-            renderBalanceSelector('driveBrakeBalance', 'Left-to-Right Brake Balance', f.driveBrakeBalance, prevLog ? prevLog.driveBrakeBalance : null) +
-            '</div></div></div>' +
-            '<div><label class="block text-xs font-semibold uppercase text-slate-400 mb-1.5">Notes</label>' +
-            '<textarea rows="2" oninput="appActions.updateFormField(\'notes\', this.value)" placeholder="Optional shop notes..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-[#F4D06F] focus:outline-none">' + esc(f.notes) + '</textarea></div>' +
-            '<div class="p-3.5 rounded-xl border ' + bannerTone + '">' +
-            '<div class="text-xs font-bold uppercase tracking-wider">' +
-            (liveEval.overall === 'CRITICAL' ? 'Critical SMS Alert Will Fire Upon Save' : liveEval.overall === 'WARNING' ? 'Warning SMS Alert Will Fire Upon Save' : 'All 6 Tires &amp; Both Brake Axles Within Safe Thresholds') +
-            '</div>' +
-            (liveEval.issues.length > 0 ? '<ul class="mt-2 space-y-1 text-xs font-mono">' + liveEval.issues.map(function (i) { return '<li>• ' + esc(i.label) + ' (' + esc(i.detail) + ')</li>'; }).join('') + '</ul>' : '') +
-            '</div></div>' +
-            '<div class="px-4 sm:px-5 py-3.5 bg-[#0B1120] border-t border-white/10 flex items-center justify-between sm:justify-end gap-2.5">' +
-            '<button type="button" onclick="appActions.setTab(\'dashboard\')" class="px-4 py-3 rounded-xl bg-white/[0.07] text-slate-200 text-xs sm:text-sm font-medium min-h-[46px]">Cancel</button>' +
-            '<button type="submit" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#9E1B32] active:scale-[0.98] text-white text-sm font-bold shadow-lg min-h-[46px]">' + ICONS.send + '<span>Save #' + esc(selBus ? selBus.unitNumber : '') + ' &amp; Next</span>' + ICONS.arrowRight + '</button>' +
-            '</div></form></div>';
+            // Your Name Box (No Sign-In Needed)
+            html += '<div class="bg-[#0B1120]/80 border border-white/[0.08] rounded-xl p-3.5">';
+            html += '<label class="block text-xs font-semibold uppercase tracking-wider text-[#F4D06F] mb-1.5">Your Name *</label>';
+            html += '<input type="text" required value="' + esc(f.checkedBy || '') + '" oninput="appActions.updateFormField(\'checkedBy\', this.value)" placeholder="Enter your name (e.g. Mike, Sarah)..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#131C31] border border-white/10 text-base sm:text-sm text-white placeholder:text-slate-500 focus:border-[#F4D06F] focus:outline-none min-h-[44px]" />';
+            html += '</div>';
+
+            // 1. Steer Tires
+            html += '<div class="space-y-2.5">';
+            html += '<div class="flex flex-wrap justify-between gap-1 text-xs"><span class="font-semibold uppercase tracking-wider text-slate-300">1. Steer Tires (32nds)</span><span class="font-mono text-[11px] text-slate-400">Warn &le; ' + appData.thresholds.steerTread.warn + '/32&quot; • DOT &le; ' + appData.thresholds.steerTread.crit + '/32&quot;</span></div>';
+            html += '<div class="grid grid-cols-2 gap-3">';
+            html += renderTreadInput('Left Steer', 'leftSteer', f.leftSteer, prevLog ? prevLog.leftSteer : null, liveEval.metrics.leftSteer);
+            html += renderTreadInput('Right Steer', 'rightSteer', f.rightSteer, prevLog ? prevLog.rightSteer : null, liveEval.metrics.rightSteer);
+            html += '</div></div>';
+
+            // 2. Drive Duals
+            html += '<div class="space-y-2.5">';
+            html += '<div class="flex flex-wrap justify-between gap-1 text-xs"><span class="font-semibold uppercase tracking-wider text-slate-300">2. Drive Duals (32nds)</span><span class="font-mono text-[11px] text-slate-400">Warn &le; ' + appData.thresholds.driveTread.warn + '/32&quot; • DOT &le; ' + appData.thresholds.driveTread.crit + '/32&quot;</span></div>';
+            html += '<div class="grid grid-cols-1 md:grid-cols-2 gap-3">';
+            html += '<div class="p-3 rounded-2xl bg-[#0B1120]/50 border border-white/[0.06] space-y-2"><p class="text-[11px] font-semibold uppercase text-slate-400">Left Drive Duals (Driver Side)</p><div class="grid grid-cols-2 gap-2.5">';
+            html += renderTreadInput('Left Outer', 'leftOuterDrive', f.leftOuterDrive, prevLog ? prevLog.leftOuterDrive : null, liveEval.metrics.leftOuterDrive);
+            html += renderTreadInput('Left Inner', 'leftInnerDrive', f.leftInnerDrive, prevLog ? prevLog.leftInnerDrive : null, liveEval.metrics.leftInnerDrive);
+            html += '</div></div>';
+            html += '<div class="p-3 rounded-2xl bg-[#0B1120]/50 border border-white/[0.06] space-y-2"><p class="text-[11px] font-semibold uppercase text-slate-400">Right Drive Duals (Curb Side)</p><div class="grid grid-cols-2 gap-2.5">';
+            html += renderTreadInput('Right Inner', 'rightInnerDrive', f.rightInnerDrive, prevLog ? prevLog.rightInnerDrive : null, liveEval.metrics.rightInnerDrive);
+            html += renderTreadInput('Right Outer', 'rightOuterDrive', f.rightOuterDrive, prevLog ? prevLog.rightOuterDrive : null, liveEval.metrics.rightOuterDrive);
+            html += '</div></div></div></div>';
+
+            // 3. Steer & Drive Brakes
+            html += '<div class="space-y-2.5">';
+            html += '<h3 class="text-xs font-semibold uppercase tracking-wider text-slate-300">3. Steer Brakes &amp; Drive Brakes</h3>';
+            html += '<div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">';
+
+            // Steer Brakes Box
+            html += '<div class="p-3.5 rounded-2xl bg-[#0B1120]/60 border border-white/[0.07] space-y-3.5">';
+            html += '<div class="flex justify-between items-center"><span class="text-sm font-bold text-white">Steer Brakes</span><span class="text-[11px] font-mono text-slate-400">Warn &le; ' + appData.thresholds.steerBrakePads.warn + '%</span></div>';
+            html += '<div class="space-y-1.5"><div class="flex justify-between text-xs"><span class="text-slate-300">Steer Pads ' + (prevLog ? '<span class="text-slate-500 font-mono">(Prior: ' + prevLog.steerBrakePads + '%)</span>' : '') + '</span><span class="font-mono font-bold text-white">' + f.steerBrakePads + '%</span></div>';
+            html += '<div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5">';
+            PAD_CHOICES.forEach(function (pct) {
+              const act = Number(f.steerBrakePads) === pct;
+              const cls = act ? (pct <= 20 ? 'bg-red-500/25 border-red-500 text-red-200' : pct <= 35 ? 'bg-amber-500/25 border-amber-500 text-amber-200' : 'bg-emerald-500/25 border-emerald-500 text-emerald-200') : 'bg-[#0B1120] border-white/[0.06] text-slate-400';
+              html += '<button type="button" onclick="appActions.updateFormField(\'steerBrakePads\', ' + pct + ')" class="py-2.5 rounded-xl font-mono text-xs font-bold border ' + cls + '">' + pct + '%</button>';
+            });
+            html += '</div></div>';
+
+            html += '<div class="space-y-1.5"><div class="flex justify-between text-xs"><span class="text-slate-300">Steer Rotors</span>' + (prevLog ? '<span class="text-[11px] font-mono text-slate-500">Prior: ' + esc(prevLog.steerRotors) + '</span>' : '') + '</div>';
+            html += '<div class="grid grid-cols-3 gap-1.5">';
+            ROTOR_CHOICES.forEach(function (rc) {
+              const act = f.steerRotors === rc;
+              const cls = act ? (rc === 'Bad lip' ? 'bg-amber-500/20 border-amber-500 text-amber-200' : rc === 'Small lip' ? 'bg-sky-500/20 border-sky-500 text-sky-200' : 'bg-emerald-500/20 border-emerald-500 text-emerald-200') : 'bg-[#0B1120] border-white/[0.06] text-slate-400';
+              html += '<button type="button" onclick="appActions.updateFormField(\'steerRotors\', \'' + rc + '\')" class="py-2.5 rounded-xl text-xs font-semibold border ' + cls + '">' + esc(rc) + '</button>';
+            });
+            html += '</div></div>';
+
+            html += '<div class="space-y-1.5"><div class="flex justify-between text-xs"><span class="text-slate-300">Left-to-Right Brake Balance</span>' + (prevLog ? '<span class="text-[11px] font-mono text-slate-500">Prior: ' + esc(prevLog.steerBrakeBalance || 'Even') + '</span>' : '') + '</div>';
+            html += '<div class="grid grid-cols-2 gap-1.5">';
+            BALANCE_CHOICES.forEach(function (bc) {
+              const act = f.steerBrakeBalance === bc;
+              const cls = act ? (bc === 'Imbalance' ? 'bg-amber-500/20 border-amber-500 text-amber-200' : 'bg-emerald-500/20 border-emerald-500 text-emerald-200') : 'bg-[#0B1120] border-white/[0.06] text-slate-400';
+              html += '<button type="button" onclick="appActions.updateFormField(\'steerBrakeBalance\', \'' + bc + '\')" class="py-2.5 rounded-xl text-xs font-semibold border ' + cls + '">' + (bc === 'Imbalance' ? 'L/R Imbalance' : 'Even L/R Wear') + '</button>';
+            });
+            html += '</div></div></div>';
+
+            // Drive Brakes Box
+            html += '<div class="p-3.5 rounded-2xl bg-[#0B1120]/60 border border-white/[0.07] space-y-3.5">';
+            html += '<div class="flex justify-between items-center"><span class="text-sm font-bold text-white">Drive Brakes</span><span class="text-[11px] font-mono text-slate-400">Warn &le; ' + appData.thresholds.driveBrakePads.warn + '%</span></div>';
+            html += '<div class="space-y-1.5"><div class="flex justify-between text-xs"><span class="text-slate-300">Drive Pads ' + (prevLog ? '<span class="text-slate-500 font-mono">(Prior: ' + prevLog.driveBrakePads + '%)</span>' : '') + '</span><span class="font-mono font-bold text-white">' + f.driveBrakePads + '%</span></div>';
+            html += '<div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5">';
+            PAD_CHOICES.forEach(function (pct) {
+              const act = Number(f.driveBrakePads) === pct;
+              const cls = act ? (pct <= 20 ? 'bg-red-500/25 border-red-500 text-red-200' : pct <= 35 ? 'bg-amber-500/25 border-amber-500 text-amber-200' : 'bg-emerald-500/25 border-emerald-500 text-emerald-200') : 'bg-[#0B1120] border-white/[0.06] text-slate-400';
+              html += '<button type="button" onclick="appActions.updateFormField(\'driveBrakePads\', ' + pct + ')" class="py-2.5 rounded-xl font-mono text-xs font-bold border ' + cls + '">' + pct + '%</button>';
+            });
+            html += '</div></div>';
+
+            html += '<div class="space-y-1.5"><div class="flex justify-between text-xs"><span class="text-slate-300">Drive Rotors</span>' + (prevLog ? '<span class="text-[11px] font-mono text-slate-500">Prior: ' + esc(prevLog.driveRotors) + '</span>' : '') + '</div>';
+            html += '<div class="grid grid-cols-3 gap-1.5">';
+            ROTOR_CHOICES.forEach(function (rc) {
+              const act = f.driveRotors === rc;
+              const cls = act ? (rc === 'Bad lip' ? 'bg-amber-500/20 border-amber-500 text-amber-200' : rc === 'Small lip' ? 'bg-sky-500/20 border-sky-500 text-sky-200' : 'bg-emerald-500/20 border-emerald-500 text-emerald-200') : 'bg-[#0B1120] border-white/[0.06] text-slate-400';
+              html += '<button type="button" onclick="appActions.updateFormField(\'driveRotors\', \'' + rc + '\')" class="py-2.5 rounded-xl text-xs font-semibold border ' + cls + '">' + esc(rc) + '</button>';
+            });
+            html += '</div></div>';
+
+            html += '<div class="space-y-1.5"><div class="flex justify-between text-xs"><span class="text-slate-300">Left-to-Right Brake Balance</span>' + (prevLog ? '<span class="text-[11px] font-mono text-slate-500">Prior: ' + esc(prevLog.driveBrakeBalance || 'Even') + '</span>' : '') + '</div>';
+            html += '<div class="grid grid-cols-2 gap-1.5">';
+            BALANCE_CHOICES.forEach(function (bc) {
+              const act = f.driveBrakeBalance === bc;
+              const cls = act ? (bc === 'Imbalance' ? 'bg-amber-500/20 border-amber-500 text-amber-200' : 'bg-emerald-500/20 border-emerald-500 text-emerald-200') : 'bg-[#0B1120] border-white/[0.06] text-slate-400';
+              html += '<button type="button" onclick="appActions.updateFormField(\'driveBrakeBalance\', \'' + bc + '\')" class="py-2.5 rounded-xl text-xs font-semibold border ' + cls + '">' + (bc === 'Imbalance' ? 'L/R Imbalance' : 'Even L/R Wear') + '</button>';
+            });
+            html += '</div></div></div></div></div>';
+
+            // Notes
+            html += '<div><label class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-1.5">Technician Notes</label>';
+            html += '<textarea rows="2" onchange="appActions.updateFormField(\'notes\', this.value)" placeholder="Optional shop notes..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 text-sm text-white placeholder:text-slate-500 focus:border-[#F4D06F] focus:outline-none">' + esc(f.notes) + '</textarea></div>';
+
+            // Live Alert Preview
+            const bannerTone = liveEval.overall === 'CRITICAL'
+              ? 'bg-red-950/35 border-red-500/40 text-red-200'
+              : liveEval.overall === 'WARNING'
+              ? 'bg-amber-950/30 border-amber-500/40 text-amber-200'
+              : 'bg-emerald-950/20 border-emerald-500/30 text-emerald-200';
+            html += '<div class="p-3.5 rounded-xl border ' + bannerTone + ' text-xs">';
+            html += '<p class="font-bold uppercase tracking-wider">' +
+              (liveEval.overall === 'CRITICAL' ? 'Critical SMS Alert Will Fire Upon Save'
+              : liveEval.overall === 'WARNING' ? 'Warning SMS Alert Will Fire Upon Save'
+              : 'All 6 Tires & Both Brake Axles Within Safe Thresholds') + '</p>';
+            if (liveEval.issues.length > 0) {
+              html += '<ul class="mt-1.5 space-y-1 font-mono">';
+              liveEval.issues.forEach(function (iss) {
+                html += '<li>• ' + esc(iss.label) + ' (' + esc(iss.detail) + ')</li>';
+              });
+              html += '</ul>';
+            }
+            html += '</div>';
+
+            // In-Flow Action Buttons
+            html += '<div class="pt-2 flex items-center justify-between sm:justify-end gap-2.5">';
+            html += '<button type="button" onclick="appActions.setTab(\'dashboard\')" class="px-4 py-3 rounded-xl bg-white/[0.08] text-slate-200 text-xs sm:text-sm font-medium min-h-[46px]">Cancel</button>';
+            html += '<button type="submit" class="flex-1 sm:flex-initial px-6 py-3 rounded-xl bg-[#9E1B32] active:scale-[0.98] hover:bg-[#b5203b] text-white text-sm font-bold shadow-lg shadow-[#9E1B32]/30 min-h-[46px]">Save #' + esc(selectedBus ? selectedBus.unitNumber : '') + ' &amp; Next →</button>';
+            html += '</div></div></form>';
+          }
         }
 
         // TAB 3: SMS ALERTS
         if (ui.tab === 'alerts') {
-          const alertItems = appData.alerts.map(function (a) {
-            const boxTone = a.severity === 'CRITICAL' ? 'bg-red-950/35 border-red-500/35 text-red-100'
-              : a.severity === 'WARNING' ? 'bg-amber-950/30 border-amber-500/30 text-amber-100'
-              : 'bg-[#131C31] border-white/[0.08] text-slate-100';
-            return '<div class="space-y-1">' +
-              '<div class="text-[11px] text-slate-500 font-mono">' + formatDateTime(a.timestamp) + '</div>' +
-              '<div class="rounded-2xl p-4 border text-xs sm:text-sm ' + boxTone + '">' +
-              '<p class="font-mono text-xs leading-relaxed">' + esc(a.message) + '</p>' +
-              '</div></div>';
-          }).join('');
+          html += '<div class="grid grid-cols-1 lg:grid-cols-3 gap-5">';
+          html += '<div class="lg:col-span-2 bg-[#131C31] border border-white/[0.07] rounded-2xl overflow-hidden">';
+          html += '<div class="p-4 border-b border-white/[0.07] flex flex-wrap items-center justify-between gap-2">';
+          html += '<div><h2 class="text-base font-bold text-white">SMS Alert Log</h2><p class="text-xs text-slate-400">Recipient: <span class="font-mono text-slate-200">' + esc(appData.smsPhone) + '</span></p></div>';
+          html += '<button onclick="appActions.runAudit()" class="px-3.5 py-2 rounded-xl bg-[#9E1B32] text-white text-xs font-semibold">Run Fri 11:30 AM Audit</button>';
+          html += '</div><div class="p-4 space-y-3 bg-[#0B1120]/60">';
+          if (appData.alerts.length === 0) {
+            html += '<p class="text-xs text-slate-400 text-center py-6">No alerts logged yet.</p>';
+          } else {
+            appData.alerts.forEach(function (al) {
+              const aTone = al.severity === 'CRITICAL'
+                ? 'bg-red-950/35 border-red-500/35 text-red-100'
+                : al.severity === 'WARNING'
+                ? 'bg-amber-950/30 border-amber-500/30 text-amber-100'
+                : 'bg-[#131C31] border-white/[0.08] text-slate-100';
+              html += '<div class="rounded-2xl p-4 border ' + aTone + ' space-y-2">';
+              html += '<div class="flex justify-between text-[11px] text-slate-400"><span>' + esc(al.type) + '</span><span class="font-mono">' + formatDateTime(al.timestamp) + '</span></div>';
+              html += '<p class="font-mono text-xs leading-relaxed">' + esc(al.message) + '</p>';
+              html += '<div class="pt-1 border-t border-white/[0.06] flex justify-end"><button onclick="appActions.copyAlert(\'' + al.id + '\')" class="text-[11px] text-slate-300 hover:text-white">Copy SMS</button></div>';
+              html += '</div>';
+            });
+          }
+          html += '</div></div>';
 
-          mainHtml = '<div class="grid grid-cols-1 lg:grid-cols-3 gap-5">' +
-            '<div class="lg:col-span-2 bg-[#131C31] border border-white/[0.07] rounded-2xl overflow-hidden">' +
-            '<div class="p-4 sm:p-5 border-b border-white/[0.07] flex items-center justify-between gap-3">' +
-            '<div><h2 class="text-base font-bold text-white">SMS Dispatch Thread</h2><p class="text-xs text-slate-400">Recipient: ' + esc(appData.smsPhone) + '</p></div>' +
-            '<button onclick="appActions.runAudit()" class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#9E1B32] text-white text-xs font-semibold min-h-[42px]">' + ICONS.bell + '<span>Run Audit</span></button>' +
-            '</div>' +
-            '<div class="p-4 sm:p-5 space-y-3 bg-[#0B1120]/60">' + (alertItems || '<p class="text-sm text-slate-400 text-center py-6">No alerts logged yet.</p>') + '</div>' +
-            '</div>' +
-            '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-5 space-y-4 self-start">' +
-            '<h3 class="text-base font-bold text-white">Alert Delivery</h3>' +
-            '<div><label class="block text-xs font-medium text-slate-300 mb-1">Cell Number</label>' +
-            '<input id="sms-phone-input" type="tel" value="' + esc(appData.smsPhone) + '" class="w-full px-3.5 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 font-mono text-base sm:text-sm text-white" /></div>' +
-            '<div><label class="block text-xs font-medium text-slate-300 mb-1">Webhook URL (Optional)</label>' +
-            '<input id="sms-webhook-input" type="url" value="' + esc(appData.webhookUrl || '') + '" placeholder="https://hook.us1.make.com/..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 font-mono text-base sm:text-xs text-white" /></div>' +
-            '<button onclick="appActions.saveSmsSettings()" class="w-full py-3 rounded-xl bg-emerald-500 text-slate-950 font-bold text-xs sm:text-sm min-h-[44px]">Save Settings</button>' +
-            '</div></div>';
+          html += '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-4 space-y-4 self-start">';
+          html += '<h3 class="text-base font-bold text-white">SMS Settings</h3>';
+          html += '<div><label class="block text-xs text-slate-400 mb-1">Cell Number</label><input type="tel" value="' + esc(appData.smsPhone) + '" onchange="appActions.updatePhone(this.value)" class="w-full px-3 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 font-mono text-sm text-white" /></div>';
+          html += '<div><label class="block text-xs text-slate-400 mb-1">Webhook URL (Optional)</label><input type="url" value="' + esc(appData.webhookUrl || '') + '" onchange="appActions.updateWebhook(this.value)" placeholder="https://hook.us1.make.com/..." class="w-full px-3 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 font-mono text-xs text-white" /></div>';
+          html += '</div></div>';
         }
 
         // TAB 4: SETTINGS & FLEET
         if (ui.tab === 'thresholds') {
-          const threshCards = Object.keys(appData.thresholds).map(function (key) {
+          html += '<div class="grid grid-cols-1 lg:grid-cols-3 gap-5">';
+          html += '<div class="lg:col-span-2 space-y-5">';
+
+          // Thresholds
+          html += '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-4 sm:p-5 space-y-4">';
+          html += '<h2 class="text-base font-bold text-white">Wear &amp; Brake Thresholds</h2>';
+          html += '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">';
+          Object.keys(appData.thresholds).forEach(function (key) {
             const cfg = appData.thresholds[key];
-            return '<div class="p-4 rounded-xl bg-[#0B1120] border border-white/[0.06] space-y-3">' +
-              '<div class="flex items-center justify-between"><span class="font-semibold text-sm text-white">' + esc(cfg.label) + '</span><span class="text-xs font-mono text-slate-400">' + esc(cfg.unit) + '</span></div>' +
-              '<div class="grid grid-cols-2 gap-3">' +
-              '<div><label class="block text-[11px] font-semibold text-amber-400 mb-1">Warn (&le;)</label>' +
-              '<input type="number" step="0.5" value="' + cfg.warn + '" onchange="appActions.updateThreshold(\'' + key + '\', \'warn\', this.value)" class="w-full px-3 py-2 rounded-lg bg-[#131C31] border border-white/10 font-mono text-base sm:text-sm text-white" /></div>' +
-              '<div><label class="block text-[11px] font-semibold text-red-400 mb-1">Critical (&le;)</label>' +
-              '<input type="number" step="0.5" value="' + cfg.crit + '" onchange="appActions.updateThreshold(\'' + key + '\', \'crit\', this.value)" class="w-full px-3 py-2 rounded-lg bg-[#131C31] border border-white/10 font-mono text-base sm:text-sm text-white" /></div>' +
-              '</div></div>';
-          }).join('');
+            html += '<div class="p-3.5 rounded-xl bg-[#0B1120] border border-white/[0.06] space-y-2.5">';
+            html += '<div class="flex justify-between text-xs"><strong class="text-white">' + esc(cfg.label) + '</strong><span class="font-mono text-slate-400">' + esc(cfg.unit) + '</span></div>';
+            html += '<div class="grid grid-cols-2 gap-2.5">';
+            html += '<div><label class="block text-[11px] text-amber-400 mb-1">Warn (&le;)</label><input type="number" step="0.5" value="' + esc(cfg.warn) + '" onchange="appActions.updateThreshold(\'' + key + '\', \'warn\', this.value)" class="w-full px-3 py-2 rounded-lg bg-[#131C31] border border-white/10 font-mono text-sm text-white" /></div>';
+            html += '<div><label class="block text-[11px] text-red-400 mb-1">Critical (&le;)</label><input type="number" step="0.5" value="' + esc(cfg.crit) + '" onchange="appActions.updateThreshold(\'' + key + '\', \'crit\', this.value)" class="w-full px-3 py-2 rounded-lg bg-[#131C31] border border-white/10 font-mono text-sm text-white" /></div>';
+            html += '</div></div>';
+          });
+          html += '</div></div>';
 
-          const rosterRows = appData.buses.slice()
-            .sort(function (a, b) { return a.unitNumber.localeCompare(b.unitNumber, undefined, { numeric: true }); })
-            .map(function (bus) {
-              return '<div class="px-4 py-3 flex items-center justify-between gap-3 text-sm">' +
-                '<span class="font-mono font-bold text-white bg-white/[0.06] px-3 py-1 rounded-lg">Unit #' + esc(bus.unitNumber) + '</span>' +
-                '<div class="flex items-center gap-2">' +
-                '<span class="px-2.5 py-0.5 rounded-full text-xs font-medium ' + (bus.status === 'Active' ? 'bg-emerald-500/10 text-emerald-300' : 'bg-slate-800 text-slate-400') + '">' + esc(bus.status) + '</span>' +
-                '<button onclick="appActions.openModal(\'bus\', \'' + bus.id + '\')" class="p-2 rounded-lg text-slate-400 hover:bg-white/10">' + ICONS.edit + '</button>' +
-                '<button onclick="appActions.deleteBus(\'' + bus.id + '\')" class="p-2 rounded-lg text-slate-500 hover:text-red-400">' + ICONS.trash + '</button>' +
-                '</div></div>';
-            }).join('');
+          // Fleet Roster
+          html += '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-4 sm:p-5 space-y-3">';
+          html += '<div class="flex items-center justify-between"><h3 class="text-base font-bold text-white">Fleet Units</h3><button onclick="appActions.openBusModal(null)" class="px-3.5 py-2 rounded-xl bg-[#9E1B32] text-white text-xs font-semibold">+ Add Bus</button></div>';
+          html += '<div class="divide-y divide-white/[0.06] border border-white/[0.06] rounded-xl overflow-hidden bg-[#0B1120]">';
+          appData.buses.slice().sort(function (a, b) { return a.unitNumber.localeCompare(b.unitNumber, undefined, { numeric: true }); }).forEach(function (bus) {
+            html += '<div class="px-4 py-3 flex items-center justify-between gap-2 text-sm">';
+            html += '<span class="font-mono font-bold text-white">Unit #' + esc(bus.unitNumber) + '</span>';
+            html += '<div class="flex items-center gap-2">';
+            html += '<span class="px-2.5 py-0.5 rounded-full text-xs ' + (bus.status === 'Active' ? 'bg-emerald-500/10 text-emerald-300' : 'bg-slate-800 text-slate-400') + '">' + esc(bus.status) + '</span>';
+            html += '<button onclick="appActions.openBusModal(\'' + bus.id + '\')" class="px-2.5 py-1 rounded-lg bg-white/5 text-xs text-slate-300">Edit</button>';
+            html += '<button onclick="appActions.deleteBus(\'' + bus.id + '\')" class="px-2.5 py-1 rounded-lg bg-red-500/10 text-xs text-red-300">Remove</button>';
+            html += '</div></div>';
+          });
+          html += '</div></div></div>';
 
-          mainHtml = '<div class="grid grid-cols-1 lg:grid-cols-3 gap-5">' +
-            '<div class="lg:col-span-2 space-y-5">' +
-            '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-4 sm:p-6 space-y-4">' +
-            '<h2 class="text-base font-bold text-white">Wear &amp; Brake Thresholds</h2>' +
-            '<div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">' + threshCards + '</div></div>' +
-            '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-4 sm:p-6 space-y-4">' +
-            '<div class="flex items-center justify-between"><h3 class="text-base font-bold text-white">Trolley Weekly Checks Roster</h3>' +
-            '<button onclick="appActions.openModal(\'bus\')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#9E1B32] text-white text-xs font-semibold min-h-[40px]">' + ICONS.plus + '<span>Add Bus</span></button></div>' +
-            '<div class="divide-y divide-white/[0.06] border border-white/[0.06] rounded-xl overflow-hidden bg-[#0B1120]">' + rosterRows + '</div>' +
-            '</div></div>' +
-            '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-5 space-y-3 self-start">' +
-            '<h3 class="text-base font-bold text-white">Data Backup</h3>' +
-            '<button onclick="appActions.exportJSON()" class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white/[0.06] text-white text-xs font-semibold border border-white/[0.08] min-h-[44px]">' + ICONS.download + '<span>Export Backup (.JSON)</span></button>' +
-            '<label class="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-[#0B1120] text-slate-300 text-xs font-semibold border border-white/[0.08] cursor-pointer min-h-[44px]">' + ICONS.upload + '<span>Import Backup (.JSON)</span><input type="file" accept=".json" onchange="appActions.importJSON(this)" class="hidden" /></label>' +
-            '<button onclick="appActions.openModal(\'reset\')" class="w-full px-4 py-2.5 rounded-xl bg-red-500/10 text-red-300 border border-red-500/25 text-xs font-medium min-h-[42px]">Reset Sample Data</button>' +
-            '</div></div>';
+          // Backup & Reset
+          html += '<div class="bg-[#131C31] border border-white/[0.07] rounded-2xl p-4 sm:p-5 space-y-3 self-start">';
+          html += '<h3 class="text-base font-bold text-white">Backup &amp; Reset</h3>';
+          html += '<button onclick="appActions.exportJSON()" class="w-full py-2.5 px-4 rounded-xl bg-white/[0.07] text-white text-xs font-semibold border border-white/[0.08]">Export Backup (.JSON)</button>';
+          html += '<label class="block w-full text-center py-2.5 px-4 rounded-xl bg-[#0B1120] text-slate-300 text-xs font-semibold border border-white/[0.08] cursor-pointer">Import Backup (.JSON)<input type="file" accept=".json" onchange="appActions.importJSON(this)" class="hidden" /></label>';
+          html += '<button onclick="appActions.resetDemo()" class="w-full py-2.5 px-4 rounded-xl bg-red-500/10 text-red-300 border border-red-500/25 text-xs font-semibold">Reset Sample Data</button>';
+          html += '</div></div>';
         }
 
-        // Modals
-        let modalHtml = '';
-        if (ui.modal) {
-          if (ui.modal.type === 'bus') {
-            modalHtml = '<div class="fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">' +
-              '<form onsubmit="appActions.saveBusModal(event)" class="bg-[#131C31] border border-white/10 rounded-2xl max-w-sm w-full p-5 space-y-4">' +
-              '<div class="flex items-center justify-between"><h3 class="text-base font-bold text-white">' + (ui.modal.busId ? 'Edit Unit' : 'Add Unit') + '</h3>' +
-              '<button type="button" onclick="appActions.closeModal()" class="p-1.5 text-slate-400">' + ICONS.x + '</button></div>' +
-              '<div class="grid grid-cols-2 gap-3">' +
-              '<div><label class="block text-xs text-slate-400 mb-1">Unit #</label><input id="modal-unit-number" type="text" required value="' + esc(ui.modal.unitNumber) + '" class="w-full px-3 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 font-mono text-base text-white" /></div>' +
-              '<div><label class="block text-xs text-slate-400 mb-1">Status</label><select id="modal-unit-status" class="w-full px-3 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 text-base text-white">' +
-              '<option value="Active"' + (ui.modal.status === 'Active' ? ' selected' : '') + '>Active</option>' +
-              '<option value="Out of Service"' + (ui.modal.status === 'Out of Service' ? ' selected' : '') + '>Out of Service</option>' +
-              '</select></div></div>' +
-              '<div class="flex justify-end gap-2"><button type="button" onclick="appActions.closeModal()" class="px-4 py-2 rounded-xl bg-white/10 text-xs">Cancel</button>' +
-              '<button type="submit" class="px-4 py-2 rounded-xl bg-[#9E1B32] text-white text-xs font-semibold">Save</button></div>' +
-              '</form></div>';
-          } else if (ui.modal.type === 'sms') {
-            modalHtml = '<div class="fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">' +
-              '<div class="bg-[#131C31] border border-white/10 rounded-2xl max-w-md w-full p-5 space-y-4">' +
-              '<div class="flex items-center justify-between"><h3 class="text-base font-bold text-white">SMS Setup</h3><button onclick="appActions.closeModal()" class="p-1.5 text-slate-400">' + ICONS.x + '</button></div>' +
-              '<div><label class="block text-xs text-slate-400 mb-1">Cell Number</label><input id="sms-phone-input" type="tel" value="' + esc(appData.smsPhone) + '" class="w-full px-3.5 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 font-mono text-base text-white" /></div>' +
-              '<div><label class="block text-xs text-slate-400 mb-1">Webhook URL (Optional)</label><input id="sms-webhook-input" type="url" value="' + esc(appData.webhookUrl || '') + '" placeholder="https://hook.us1.make.com/..." class="w-full px-3.5 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 font-mono text-base text-white" /></div>' +
-              '<div class="flex justify-end"><button onclick="appActions.saveSmsSettings()" class="px-4 py-2.5 rounded-xl bg-[#9E1B32] text-white text-xs font-semibold">Save &amp; Close</button></div>' +
-              '</div></div>';
-          } else if (ui.modal.type === 'reset') {
-            modalHtml = '<div class="fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">' +
-              '<div class="bg-[#131C31] border border-white/10 rounded-2xl max-w-sm w-full p-5 space-y-4">' +
-              '<h3 class="text-base font-bold text-white">Reset Sample Data?</h3>' +
-              '<p class="text-xs text-slate-300">Restores Units #9011–#9020 sample data.</p>' +
-              '<div class="flex justify-end gap-2"><button onclick="appActions.closeModal()" class="px-4 py-2 rounded-xl bg-white/10 text-xs">Cancel</button>' +
-              '<button onclick="appActions.resetData()" class="px-4 py-2 rounded-xl bg-red-600 text-white text-xs font-semibold">Reset</button></div>' +
-              '</div></div>';
-          }
+        html += '</main>';
+
+        // Add/Edit Bus Modal
+        if (ui.busModal) {
+          html += '<div class="fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">';
+          html += '<form onsubmit="appActions.saveBusModal(event)" class="bg-[#131C31] border border-white/10 rounded-2xl max-w-sm w-full p-5 space-y-4">';
+          html += '<div class="flex justify-between items-center"><h3 class="text-base font-bold text-white">' + (ui.busModal.id ? 'Edit Unit #' + esc(ui.busModal.unitNumber) : 'Add Unit Number') + '</h3><button type="button" onclick="appActions.closeBusModal()" class="text-slate-400">✕</button></div>';
+          html += '<div class="grid grid-cols-2 gap-3">';
+          html += '<div><label class="block text-xs text-slate-400 mb-1">Unit # *</label><input id="modal-unit-number" type="text" required value="' + esc(ui.busModal.unitNumber) + '" placeholder="9021" class="w-full px-3 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 font-mono text-sm text-white" /></div>';
+          html += '<div><label class="block text-xs text-slate-400 mb-1">Status</label><select id="modal-unit-status" class="w-full px-3 py-2.5 rounded-xl bg-[#0B1120] border border-white/10 text-sm text-white"><option value="Active"' + (ui.busModal.status === 'Active' ? ' selected' : '') + '>Active</option><option value="Out of Service"' + (ui.busModal.status === 'Out of Service' ? ' selected' : '') + '>Out of Service</option></select></div>';
+          html += '</div>';
+          html += '<div class="flex justify-end gap-2"><button type="button" onclick="appActions.closeBusModal()" class="px-4 py-2 rounded-xl bg-white/10 text-xs text-slate-200">Cancel</button><button type="submit" class="px-4 py-2 rounded-xl bg-[#9E1B32] text-xs font-semibold text-white">Save</button></div>';
+          html += '</form></div>';
         }
 
-        root.innerHTML = toastHtml + navHtml +
-          '<main class="max-w-7xl mx-auto px-3 sm:px-6 pt-3.5 pb-10 space-y-4">' + mainHtml + '</main>' +
-          modalHtml;
+        root.innerHTML = html;
       }
 
-      render();
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('./sw.js?v=3').catch(function () {});
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', render);
+      } else {
+        render();
+      }
     })();
   </script>
 </body>
 </html>
+```
