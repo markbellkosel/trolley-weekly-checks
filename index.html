@@ -116,18 +116,12 @@
       flex-wrap: wrap;
     }
 
-    .date-progress {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.85rem;
-      font-weight: 600;
-    }
-
     .date-badge {
       background: rgba(0, 0, 0, 0.22);
-      padding: 4px 10px;
+      padding: 5px 11px;
       border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
       font-variant-numeric: tabular-nums;
     }
 
@@ -178,57 +172,7 @@
       background: var(--green-light);
     }
 
-    /* Summary Cards */
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-
-    .summary-card {
-      background: var(--card);
-      border-radius: var(--radius);
-      padding: 14px 16px;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-    }
-
-    .summary-label {
-      font-size: 0.8rem;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .summary-value {
-      font-size: 1.5rem;
-      font-weight: 800;
-      margin-top: 6px;
-    }
-
-    .summary-value.green { color: var(--green-dark); }
-    .summary-value.amber { color: var(--amber); }
-
-    .summary-sub {
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin-top: 4px;
-    }
-
-    .progress-track {
-      height: 6px;
-      background: #d1fae5;
-      border-radius: 999px;
-      margin-top: 10px;
-      overflow: hidden;
-    }
-
-    .progress-fill {
-      height: 100%;
-      background: var(--green-dark);
-      border-radius: 999px;
-    }
-
-    /* Filter Bar (Search Removed) */
+    /* Filter Bar (No Counters, No Search Box) */
     .filter-card {
       background: var(--card);
       border-radius: var(--radius);
@@ -410,7 +354,6 @@
     }
 
     @media (max-width: 600px) {
-      .summary-grid,
       .metrics-grid {
         grid-template-columns: 1fr;
       }
@@ -419,7 +362,7 @@
 </head>
 <body>
 
-  <!-- Simplified Header (No IT Badge, Gear Icon, Next Check Due) -->
+  <!-- Simplified Header (No IT Badge, No Progress Counter, Gear Icon, Next Check Due) -->
   <header class="app-header">
     <div class="header-inner">
       <div class="header-top">
@@ -448,10 +391,7 @@
       </div>
 
       <div class="header-bottom">
-        <div class="date-progress">
-          <span class="date-badge" id="nextCheckDueBadge">Next check due: Fri 2026-12-18</span>
-          <span id="headerProgressText">6/10 Checked</span>
-        </div>
+        <span class="date-badge" id="nextCheckDueBadge">Next check due: Fri 2026-12-18</span>
         <button type="button" class="btn-primary" onclick="openNextPendingCheckIn()">
           + Log Check-In
         </button>
@@ -469,33 +409,12 @@
 
     <!-- MAIN FLEET LIST VIEW -->
     <section id="fleetView">
-      <!-- Summary Cards -->
-      <div class="summary-grid">
-        <div class="summary-card">
-          <div class="summary-label">Friday Progress</div>
-          <div class="summary-value">6<span style="font-size: 1rem; color: var(--muted);">/10</span></div>
-          <div class="progress-track">
-            <div class="progress-fill" style="width: 60%;"></div>
-          </div>
-        </div>
-        <div class="summary-card">
-          <div class="summary-label">Road Ready</div>
-          <div class="summary-value green">8</div>
-          <div class="summary-sub">All specs good</div>
-        </div>
-        <div class="summary-card">
-          <div class="summary-label">Watch / Service</div>
-          <div class="summary-value amber">2</div>
-          <div class="summary-sub">Needs review</div>
-        </div>
-      </div>
-
-      <!-- Filter Pills Only (No Search Box) -->
+      <!-- Filter Pills Only (No Counters, No Search Box) -->
       <div class="filter-card" id="filterBar">
-        <button type="button" class="filter-pill active" data-filter="all" onclick="setFilter('all', this)">All (10)</button>
-        <button type="button" class="filter-pill" data-filter="pending" onclick="setFilter('pending', this)">Pending (4)</button>
-        <button type="button" class="filter-pill" data-filter="watch" onclick="setFilter('watch', this)">Watch / Service (2)</button>
-        <button type="button" class="filter-pill" data-filter="ready" onclick="setFilter('ready', this)">Road Ready (8)</button>
+        <button type="button" class="filter-pill active" data-filter="all" onclick="setFilter('all', this)">All</button>
+        <button type="button" class="filter-pill" data-filter="pending" onclick="setFilter('pending', this)">Pending</button>
+        <button type="button" class="filter-pill" data-filter="watch" onclick="setFilter('watch', this)">Watch / Service</button>
+        <button type="button" class="filter-pill" data-filter="ready" onclick="setFilter('ready', this)">Road Ready</button>
       </div>
 
       <!-- Fleet Unit Cards -->
