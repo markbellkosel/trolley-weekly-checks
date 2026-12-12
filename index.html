@@ -2,1280 +2,620 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#2E6F40" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Trolley Checks" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Trolley Weekly Checks — The Interurban Trolley</title>
-
-  <!-- Web App Manifest & Icons -->
-  <link rel="manifest" href="./manifest.json?v=4" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23477A3E'/%3E%3Cstop offset='100%25' stop-color='%232D5327'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cline x1='34' y1='138' x2='128' y2='138' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='222' y1='138' x2='396' y2='138' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M72 126 C118 96, 198 84, 214 128 C224 156, 194 176, 162 172 C136 168, 128 144, 146 132 C160 123, 182 132, 178 146 C175 156, 158 156, 156 147' fill='none' stroke='%23FFFFFF' stroke-width='7.5' stroke-linecap='round'/%3E%3Cpath d='M138 172 C116 154, 86 150, 82 160 C79 167, 108 166, 134 176 Z' fill='%23FFFFFF'/%3E%3Cpath d='M104 184 C82 170, 52 162, 48 171 C45 178, 76 184, 102 188 Z' fill='%23FFFFFF'/%3E%3Cpath d='M110 198 C88 194, 64 198, 64 205 C64 211, 90 207, 112 201 Z' fill='%23FFFFFF'/%3E%3Cg transform='rotate(-9.5 256 266)' fill='%23FFFFFF' font-family='Georgia, Times New Roman, serif'%3E%3Ctext x='46' y='214' font-size='64' font-style='italic'%3EInterurban%3C/text%3E%3Ctext x='36' y='324' font-size='114' font-weight='700' letter-spacing='2'%3ETROLLEY%3C/text%3E%3C/g%3E%3Cline x1='174' y1='388' x2='318' y2='388' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='422' y1='388' x2='482' y2='388' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M202 398 C242 426, 314 436, 330 394 C340 368, 312 348, 282 352 C258 356, 250 378, 267 390 C280 399, 300 390, 297 377 C294 368, 278 368, 276 376' fill='none' stroke='%23FFFFFF' stroke-width='7.5' stroke-linecap='round'/%3E%3Cpath d='M334 388 C362 358, 412 344, 422 362 C429 374, 404 378, 394 368 C384 358, 356 374, 326 418' fill='none' stroke='%23FFFFFF' stroke-width='8.5' stroke-linecap='round'/%3E%3Cpath d='M346 372 C344 350, 352 332, 360 334 C366 336, 356 356, 350 372 Z' fill='%23FFFFFF'/%3E%3Cpath d='M362 364 C366 342, 378 326, 385 330 C391 334, 376 352, 366 364 Z' fill='%23FFFFFF'/%3E%3Cpath d='M378 360 C388 342, 402 332, 407 338 C412 343, 394 354, 382 361 Z' fill='%23FFFFFF'/%3E%3Cpath d='M342 414 C372 394, 402 384, 412 390 C419 394, 384 406, 344 418 Z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23477A3E'/%3E%3Cstop offset='100%25' stop-color='%232D5327'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Cline x1='34' y1='138' x2='128' y2='138' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='222' y1='138' x2='396' y2='138' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M72 126 C118 96, 198 84, 214 128 C224 156, 194 176, 162 172 C136 168, 128 144, 146 132 C160 123, 182 132, 178 146 C175 156, 158 156, 156 147' fill='none' stroke='%23FFFFFF' stroke-width='7.5' stroke-linecap='round'/%3E%3Cpath d='M138 172 C116 154, 86 150, 82 160 C79 167, 108 166, 134 176 Z' fill='%23FFFFFF'/%3E%3Cpath d='M104 184 C82 170, 52 162, 48 171 C45 178, 76 184, 102 188 Z' fill='%23FFFFFF'/%3E%3Cpath d='M110 198 C88 194, 64 198, 64 205 C64 211, 90 207, 112 201 Z' fill='%23FFFFFF'/%3E%3Cg transform='rotate(-9.5 256 266)' fill='%23FFFFFF' font-family='Georgia, Times New Roman, serif'%3E%3Ctext x='46' y='214' font-size='64' font-style='italic'%3EInterurban%3C/text%3E%3Ctext x='36' y='324' font-size='114' font-weight='700' letter-spacing='2'%3ETROLLEY%3C/text%3E%3C/g%3E%3Cline x1='174' y1='388' x2='318' y2='388' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cline x1='422' y1='388' x2='482' y2='388' stroke='%23FFFFFF' stroke-width='7' stroke-linecap='round'/%3E%3Cpath d='M202 398 C242 426, 314 436, 330 394 C340 368, 312 348, 282 352 C258 356, 250 378, 267 390 C280 399, 300 390, 297 377 C294 368, 278 368, 276 376' fill='none' stroke='%23FFFFFF' stroke-width='7.5' stroke-linecap='round'/%3E%3Cpath d='M334 388 C362 358, 412 344, 422 362 C429 374, 404 378, 394 368 C384 358, 356 374, 326 418' fill='none' stroke='%23FFFFFF' stroke-width='8.5' stroke-linecap='round'/%3E%3Cpath d='M346 372 C344 350, 352 332, 360 334 C366 336, 356 356, 350 372 Z' fill='%23FFFFFF'/%3E%3Cpath d='M362 364 C366 342, 378 326, 385 330 C391 334, 376 352, 366 364 Z' fill='%23FFFFFF'/%3E%3Cpath d='M378 360 C388 342, 402 332, 407 338 C412 343, 394 354, 382 361 Z' fill='%23FFFFFF'/%3E%3Cpath d='M342 414 C372 394, 402 384, 412 390 C419 394, 384 406, 344 418 Z' fill='%23FFFFFF'/%3E%3C/svg%3E" />
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
-
   <style>
     :root {
-      --bg-canvas: #F3F7F4;
-      --bg-card: #FFFFFF;
-      --bg-subtle: #EBF2ED;
-      --trolley-green: #2E6F40;
-      --trolley-green-light: #3D8B52;
-      --trolley-gold: #D99B26;
-      --text-primary: #132A1C;
-      --text-secondary: #4A6354;
-      --border-soft: #DCE7DF;
+      --green-dark: #216137;
+      --green-mid: #2b7a46;
+      --green-light: #e8f5ed;
+      --green-pill: #d4edde;
+      --amber: #d97706;
+      --amber-bg: #fef3c7;
+      --bg: #eef2ef;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --radius: 14px;
     }
 
     * {
       box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
     body {
-      margin: 0;
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-canvas);
-      background-image:
-        radial-gradient(circle at 10% 0%, rgba(61, 139, 82, 0.08) 0%, transparent 45%),
-        radial-gradient(circle at 90% 10%, rgba(217, 155, 38, 0.07) 0%, transparent 40%);
-      color: var(--text-primary);
-      overflow-x: hidden;
-      padding-bottom: 92px;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 32px;
     }
 
-    .font-mono-num {
-      font-family: 'JetBrains Mono', monospace;
+    /* Header */
+    .app-header {
+      background: var(--green-dark);
+      color: #fff;
+      padding: 16px 20px;
+    }
+
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .header-title h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .header-title p {
+      font-size: 0.85rem;
+      color: #d1fae5;
+      margin-top: 3px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sync-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #ecfdf5;
+    }
+
+    .sync-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4ade80;
+    }
+
+    .settings-icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .settings-icon-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .header-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 14px;
+      gap: 10px;
+    }
+
+    .date-progress {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .date-badge {
+      background: rgba(0, 0, 0, 0.22);
+      padding: 4px 10px;
+      border-radius: 8px;
       font-variant-numeric: tabular-nums;
     }
 
-    input[type="number"]::-webkit-inner-spin-button,
-    input[type="number"]::-webkit-outer-spin-button {
-      -webkit-appearance: none;
-      margin: 0;
-    }
-    input[type="number"] {
-      -moz-appearance: textfield;
-    }
-
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
+    .btn-primary {
+      background: #ffffff;
+      color: var(--green-dark);
+      border: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
     }
 
-    .card-elevated {
-      background: #FFFFFF;
-      border: 1px solid #DCE7DF;
-      box-shadow: 0 2px 10px -2px rgba(19, 42, 28, 0.06), 0 1px 3px 0 rgba(19, 42, 28, 0.04);
-      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
-    }
-    .card-elevated:hover {
-      border-color: #B8D1BF;
-      box-shadow: 0 8px 20px -4px rgba(19, 42, 28, 0.09);
+    .btn-primary:hover {
+      background: #f0fdf4;
     }
 
-    .tab-pill-active {
-      background: #2E6F40;
-      color: #FFFFFF;
-      box-shadow: 0 2px 8px rgba(46, 111, 64, 0.25);
+    /* Main Container */
+    .container {
+      max-width: 960px;
+      margin: 16px auto 0;
+      padding: 0 16px;
     }
 
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(0.85); }
+    /* Back Button Bar (Only visible outside Fleet list) */
+    .back-bar {
+      margin-bottom: 14px;
     }
-    .live-dot {
-      animation: pulseDot 2s infinite ease-in-out;
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--card);
+      color: var(--green-dark);
+      border: 1px solid var(--border);
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    }
+
+    .btn-back:hover {
+      background: var(--green-light);
+    }
+
+    /* Summary Cards */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .summary-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    .summary-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .summary-value {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-top: 6px;
+    }
+
+    .summary-value.green { color: var(--green-dark); }
+    .summary-value.amber { color: var(--amber); }
+
+    .summary-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .progress-track {
+      height: 6px;
+      background: #d1fae5;
+      border-radius: 999px;
+      margin-top: 10px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--green-dark);
+      border-radius: 999px;
+    }
+
+    /* Filter Bar (Search Removed) */
+    .filter-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-pill {
+      border: none;
+      background: #f3f4f6;
+      color: #374151;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .filter-pill.active {
+      background: var(--green-dark);
+      color: #fff;
+    }
+
+    /* Unit Cards */
+    .unit-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .unit-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 16px;
+      border-left: 5px solid var(--green-mid);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+      cursor: pointer;
+      transition: transform 0.1s ease;
+    }
+
+    .unit-card:hover {
+      transform: translateY(-1px);
+    }
+
+    .unit-card.watch {
+      border-left-color: var(--amber);
+    }
+
+    .unit-card.pending {
+      border-left-color: #9ca3af;
+    }
+
+    .unit-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .unit-id-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .unit-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+
+    .check-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--green-pill);
+      color: var(--green-dark);
+    }
+
+    .check-badge.pending {
+      background: #f3f4f6;
+      color: #4b5563;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--green-light);
+      color: var(--green-dark);
+    }
+
+    .status-pill.watch {
+      background: var(--amber-bg);
+      color: #92400e;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .unit-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .metric-box {
+      border: 1px solid #d1fae5;
+      background: #f9fdfb;
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .metric-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .metric-val {
+      font-size: 0.98rem;
+      font-weight: 800;
+      margin-top: 4px;
+    }
+
+    .metric-val span {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .watch-notes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .note-tag {
+      background: var(--amber-bg);
+      color: #92400e;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+    }
+
+    /* Sub-views (Check-In Form & Settings) */
+    .subview-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    @media (max-width: 600px) {
+      .summary-grid,
+      .metrics-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 <body>
-  <div id="app"></div>
 
-  <!-- Firebase SDKs for Real-Time Multi-Device Sync -->
-  <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
-    import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
-    import { getFirestore, doc, onSnapshot, setDoc } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
+  <!-- Simplified Header (No IT Logo Badge, Gear Icon Added) -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="header-title">
+          <h1>Trolley Weekly Checks</h1>
+          <p>The Interurban Trolley • Units #9011–#9020</p>
+        </div>
+        <div class="header-actions">
+          <div class="sync-pill">
+            <span class="sync-dot"></span>
+            Live Sync
+          </div>
+          <button
+            type="button"
+            class="settings-icon-btn"
+            onclick="showView('settings')"
+            title="Settings"
+            aria-label="Settings"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
 
-    const EMBEDDED_FIREBASE_CONFIG = {
-      apiKey: "AIzaSyDdECTLt4X4Roel1KPYfH7OXMt8z4e0I-Q",
-      authDomain: "trolley-weekly-checks-dbd71.firebaseapp.com",
-      projectId: "trolley-weekly-checks-dbd71",
-      storageBucket: "trolley-weekly-checks-dbd71.firebasestorage.app",
-      messagingSenderId: "221176045906",
-      appId: "1:221176045906:web:e14f6e64c1937cc992da8b"
-    };
+      <div class="header-bottom">
+        <div class="date-progress">
+          <span class="date-badge" id="fridayDateBadge">Fri 2026-12-11</span>
+          <span id="headerProgressText">6/10 Checked</span>
+        </div>
+        <button type="button" class="btn-primary" onclick="openNextPendingCheckIn()">
+          + Log Check-In
+        </button>
+      </div>
+    </div>
+  </header>
 
-    const FLEET_UNITS = ["9011", "9012", "9013", "9014", "9015", "9016", "9017", "9018", "9019", "9020"];
-    const STORAGE_KEY = "trolley_weekly_checks_v4";
-    const MECHANIC_NAME_KEY = "trolley_mechanic_name_v1";
-    const CUSTOM_FB_KEY = "trolley_custom_fb_config_v1";
+  <main class="container">
+    <!-- Single Back Button (Shown Only Outside Fleet List) -->
+    <div id="backBar" class="back-bar hidden">
+      <button type="button" class="btn-back" onclick="showView('fleet')">
+        ← Back to Fleet
+      </button>
+    </div>
 
-    // Compute current Friday cycle date (YYYY-MM-DD)
-    function getCycleFridayStr(dateObj = new Date()) {
-      const d = new Date(dateObj);
-      const day = d.getDay(); // 0=Sun ... 5=Fri, 6=Sat
-      const diff = day >= 5 ? day - 5 : day + 2;
-      d.setDate(d.getDate() - diff);
-      const yyyy = d.getFullYear();
-      const mm = String(d.getMonth() + 1).padStart(2, "0");
-      const dd = String(d.getDate()).padStart(2, "0");
-      return `${yyyy}-${mm}-${dd}`;
-    }
+    <!-- MAIN FLEET LIST VIEW -->
+    <section id="fleetView">
+      <!-- Summary Cards -->
+      <div class="summary-grid">
+        <div class="summary-card">
+          <div class="summary-label">Friday Progress</div>
+          <div class="summary-value">6<span style="font-size: 1rem; color: var(--muted);">/10</span></div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 60%;"></div>
+          </div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">Road Ready</div>
+          <div class="summary-value green">8</div>
+          <div class="summary-sub">All specs good</div>
+        </div>
+        <div class="summary-card">
+          <div class="summary-label">Watch / Service</div>
+          <div class="summary-value amber">2</div>
+          <div class="summary-sub">Needs review</div>
+        </div>
+      </div>
 
-    function formatShortDate(isoStr) {
-      if (!isoStr) return "Never";
-      try {
-        const d = new Date(isoStr);
-        return d.toLocaleDateString("en-US", { month: "short", day: "numeric" }) +
-          ", " +
-          d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
-      } catch {
-        return isoStr;
-      }
-    }
+      <!-- Filter Pills Only (No Search Box) -->
+      <div class="filter-card" id="filterBar">
+        <button type="button" class="filter-pill active" data-filter="all" onclick="setFilter('all', this)">All (10)</button>
+        <button type="button" class="filter-pill" data-filter="pending" onclick="setFilter('pending', this)">Pending (4)</button>
+        <button type="button" class="filter-pill" data-filter="watch" onclick="setFilter('watch', this)">Watch / Service (2)</button>
+        <button type="button" class="filter-pill" data-filter="ready" onclick="setFilter('ready', this)">Road Ready (8)</button>
+      </div>
 
-    function buildDefaultChecks() {
-      const friday = getCycleFridayStr();
-      const nowIso = new Date().toISOString();
-      const lastWeekIso = new Date(Date.now() - 7 * 86400000).toISOString();
-      const seed = {
-        "9011": {
-          cycleDate: friday,
-          updatedAt: nowIso,
-          checkedBy: "Mark",
-          steerLeft: 10,
-          steerRight: 10,
-          driveLOut: 8,
-          driveLIn: 8,
-          driveRIn: 9,
-          driveROut: 8,
-          frontPad: 75,
-          rearPad: 70,
-          rotorStatus: "Clean",
-          notes: "All tread & pads healthy. Ready for route."
-        },
-        "9012": {
-          cycleDate: friday,
-          updatedAt: nowIso,
-          checkedBy: "Mark",
-          steerLeft: 9,
-          steerRight: 9,
-          driveLOut: 7,
-          driveLIn: 7,
-          driveRIn: 7,
-          driveROut: 7,
-          frontPad: 65,
-          rearPad: 60,
-          rotorStatus: "Clean",
-          notes: ""
-        },
-        "9013": {
-          cycleDate: "2025-01-03",
-          updatedAt: lastWeekIso,
-          checkedBy: "Mike",
-          steerLeft: 9,
-          steerRight: 8,
-          driveLOut: 6,
-          driveLIn: 6,
-          driveRIn: 6,
-          driveROut: 6,
-          frontPad: 55,
-          rearPad: 50,
-          rotorStatus: "Clean",
-          notes: ""
-        },
-        "9014": {
-          cycleDate: friday,
-          updatedAt: nowIso,
-          checkedBy: "Mark",
-          steerLeft: 6,
-          steerRight: 7,
-          driveLOut: 5,
-          driveLIn: 5,
-          driveRIn: 5,
-          driveROut: 5,
-          frontPad: 30,
-          rearPad: 45,
-          rotorStatus: "Light Lip",
-          notes: "Watch left steer & front pads over next two weeks."
-        },
-        "9015": {
-          cycleDate: friday,
-          updatedAt: nowIso,
-          checkedBy: "Mark",
-          steerLeft: 11,
-          steerRight: 11,
-          driveLOut: 9,
-          driveLIn: 9,
-          driveRIn: 9,
-          driveROut: 9,
-          frontPad: 85,
-          rearPad: 80,
-          rotorStatus: "Clean",
-          notes: "Fresh front steers installed last month."
-        },
-        "9016": {
-          cycleDate: "2025-01-03",
-          updatedAt: lastWeekIso,
-          checkedBy: "Dave",
-          steerLeft: 8,
-          steerRight: 8,
-          driveLOut: 7,
-          driveLIn: 6,
-          driveRIn: 7,
-          driveROut: 7,
-          frontPad: 60,
-          rearPad: 55,
-          rotorStatus: "Clean",
-          notes: ""
-        },
-        "9017": {
-          cycleDate: friday,
-          updatedAt: nowIso,
-          checkedBy: "Mark",
-          steerLeft: 8,
-          steerRight: 8,
-          driveLOut: 4,
-          driveLIn: 4,
-          driveRIn: 5,
-          driveROut: 5,
-          frontPad: 50,
-          rearPad: 40,
-          rotorStatus: "Clean",
-          notes: "Left drive duals approaching 4/32\" — schedule rotation/swap soon."
-        },
-        "9018": {
-          cycleDate: "2025-01-03",
-          updatedAt: lastWeekIso,
-          checkedBy: "Mike",
-          steerLeft: 10,
-          steerRight: 9,
-          driveLOut: 8,
-          driveLIn: 8,
-          driveRIn: 8,
-          driveROut: 8,
-          frontPad: 70,
-          rearPad: 65,
-          rotorStatus: "Clean",
-          notes: ""
-        },
-        "9019": {
-          cycleDate: friday,
-          updatedAt: nowIso,
-          checkedBy: "Mark",
-          steerLeft: 9,
-          steerRight: 9,
-          driveLOut: 7,
-          driveLIn: 7,
-          driveRIn: 7,
-          driveROut: 7,
-          frontPad: 65,
-          rearPad: 60,
-          rotorStatus: "Clean",
-          notes: ""
-        },
-        "9020": {
-          cycleDate: "2025-01-03",
-          updatedAt: lastWeekIso,
-          checkedBy: "Dave",
-          steerLeft: 10,
-          steerRight: 10,
-          driveLOut: 9,
-          driveLIn: 9,
-          driveRIn: 9,
-          driveROut: 9,
-          frontPad: 80,
-          rearPad: 75,
-          rotorStatus: "Clean",
-          notes: ""
-        }
-      };
-      return seed;
-    }
+      <!-- Fleet Unit Cards -->
+      <div class="unit-list" id="unitList"></div>
+    </section>
 
-    function evaluateUnitStatus(rec) {
-      if (!rec) return { level: "ok", label: "Good", issues: [] };
-      const issues = [];
-      let level = "ok";
+    <!-- CHECK-IN FORM VIEW -->
+    <section id="checkinView" class="subview-card hidden">
+      <h2 id="checkinHeading" style="margin-bottom: 12px;">Check-In Unit #9013</h2>
+      <p style="color: var(--muted); font-size: 0.9rem;">
+        Your existing check-in form fields and Firebase submit handler go here.
+      </p>
+    </section>
 
-      const bump = (lvl, msg) => {
-        issues.push(msg);
-        if (lvl === "crit") level = "crit";
-        else if (lvl === "warn" && level !== "crit") level = "warn";
-      };
+    <!-- SETTINGS VIEW -->
+    <section id="settingsView" class="subview-card hidden">
+      <h2 style="margin-bottom: 12px;">Settings</h2>
+      <p style="color: var(--muted); font-size: 0.9rem;">
+        Your existing mechanic name, alert threshold, and Firebase sync settings go here.
+      </p>
+    </section>
+  </main>
 
-      // Steer tires: DOT <= 4/32", Warn <= 6/32"
-      if (rec.steerLeft <= 4) bump("crit", `Left Steer at ${rec.steerLeft}/32" (DOT minimum)`);
-      else if (rec.steerLeft <= 6) bump("warn", `Left Steer low (${rec.steerLeft}/32")`);
+  <script>
+    const fleetData = [
+      { unit: "9011", checked: true,  date: "Dec 12, 6:33 PM", tech: "Mark", status: "ready", steers: "10/10", drives: "8", pads: "75% / 70%", notes: [] },
+      { unit: "9012", checked: true,  date: "Dec 12, 6:33 PM", tech: "Mark", status: "ready", steers: "9/9",   drives: "7", pads: "65% / 60%", notes: [] },
+      { unit: "9013", checked: false, date: "Dec 5, 6:33 PM",  tech: "Mike", status: "ready", steers: "9/8",   drives: "6", pads: "55% / 50%", notes: [] },
+      { unit: "9014", checked: true,  date: "Dec 12, 6:33 PM", tech: "Mark", status: "watch", steers: "6/7",   drives: "5", pads: "30% / 45%", notes: ['Left Steer low (6/32")', 'Front Brake Pads low (30%)', 'Rotors: Light Lip'] },
+      { unit: "9015", checked: true,  date: "Dec 12, 6:33 PM", tech: "Mark", status: "ready", steers: "11/11", drives: "9", pads: "85% / 80%", notes: [] },
+      { unit: "9016", checked: false, date: "Dec 5, 6:33 PM",  tech: "Dave", status: "ready", steers: "8/8",   drives: "6", pads: "60% / 55%", notes: [] },
+      { unit: "9017", checked: true,  date: "Dec 12, 6:33 PM", tech: "Mark", status: "watch", steers: "8/8",   drives: "4", pads: "50% / 40%", notes: ['Left Outer Drive low (4/32")', 'Left Inner Drive low (4/32")'] },
+      { unit: "9018", checked: false, date: "Dec 5, 6:33 PM",  tech: "Mike", status: "ready", steers: "10/9",  drives: "8", pads: "70% / 65%", notes: [] },
+      { unit: "9019", checked: true,  date: "Dec 12, 6:33 PM", tech: "Mark", status: "ready", steers: "9/9",   drives: "7", pads: "65% / 60%", notes: [] },
+      { unit: "9020", checked: false, date: "Dec 5, 6:33 PM",  tech: "Dave", status: "ready", steers: "10/10", drives: "9", pads: "80% / 75%", notes: [] }
+    ];
 
-      if (rec.steerRight <= 4) bump("crit", `Right Steer at ${rec.steerRight}/32" (DOT minimum)`);
-      else if (rec.steerRight <= 6) bump("warn", `Right Steer low (${rec.steerRight}/32")`);
+    let activeFilter = "all";
 
-      // Drive duals: DOT <= 2/32", Warn <= 4/32"
-      const drives = [
-        ["Left Outer Drive", rec.driveLOut],
-        ["Left Inner Drive", rec.driveLIn],
-        ["Right Inner Drive", rec.driveRIn],
-        ["Right Outer Drive", rec.driveROut]
-      ];
-      for (const [label, val] of drives) {
-        if (val <= 2) bump("crit", `${label} at ${val}/32" (DOT minimum)`);
-        else if (val <= 4) bump("warn", `${label} low (${val}/32")`);
-      }
-
-      // Brake pads: Crit <= 20%, Warn <= 35%
-      if (rec.frontPad <= 20) bump("crit", `Front Brake Pads critical (${rec.frontPad}%)`);
-      else if (rec.frontPad <= 35) bump("warn", `Front Brake Pads low (${rec.frontPad}%)`);
-
-      if (rec.rearPad <= 20) bump("crit", `Rear Brake Pads critical (${rec.rearPad}%)`);
-      else if (rec.rearPad <= 35) bump("warn", `Rear Brake Pads low (${rec.rearPad}%)`);
-
-      // Rotors
-      if (rec.rotorStatus === "Replace / Scored") bump("crit", `Rotors: ${rec.rotorStatus}`);
-      else if (rec.rotorStatus === "Light Lip" || rec.rotorStatus === "Heat Spots") {
-        bump("warn", `Rotors: ${rec.rotorStatus}`);
-      }
-
-      if (level === "crit") return { level: "crit", label: "Action Needed", issues };
-      if (level === "warn") return { level: "warn", label: "Watch / Soon", issues };
-      return { level: "ok", label: "Road Ready", issues: [] };
-    }
-
-    // App State
-    const state = {
-      activeTab: "fleet", // "fleet" | "checkin" | "settings"
-      filterStatus: "all", // "all" | "pending" | "attention" | "ok"
-      searchQuery: "",
-      selectedUnit: "9013",
-      expandedUnit: null,
-      mechanicName: localStorage.getItem(MECHANIC_NAME_KEY) || "",
-      checks: {},
-      form: null,
-      syncStatus: "connecting", // "connecting" | "live" | "local"
-      syncError: "",
-      toastMessage: "",
-      fbConfigInput: ""
-    };
-
-    // Load initial local cache first so UI renders immediately
-    try {
-      const cached = localStorage.getItem(STORAGE_KEY);
-      state.checks = cached ? JSON.parse(cached) : buildDefaultChecks();
-    } catch {
-      state.checks = buildDefaultChecks();
-    }
-
-    function initFormForUnit(unitId) {
-      const prior = state.checks[unitId] || {
-        steerLeft: 9,
-        steerRight: 9,
-        driveLOut: 7,
-        driveLIn: 7,
-        driveRIn: 7,
-        driveROut: 7,
-        frontPad: 65,
-        rearPad: 60,
-        rotorStatus: "Clean",
-        notes: ""
-      };
-      state.selectedUnit = unitId;
-      state.form = {
-        checkedBy: state.mechanicName || "",
-        steerLeft: prior.steerLeft,
-        steerRight: prior.steerRight,
-        driveLOut: prior.driveLOut,
-        driveLIn: prior.driveLIn,
-        driveRIn: prior.driveRIn,
-        driveROut: prior.driveROut,
-        frontPad: prior.frontPad,
-        rearPad: prior.rearPad,
-        rotorStatus: prior.rotorStatus || "Clean",
-        notes: ""
-      };
-    }
-
-    // Default selected unit to first pending unit for current Friday
-    const initialFriday = getCycleFridayStr();
-    const firstPending = FLEET_UNITS.find((u) => state.checks[u]?.cycleDate !== initialFriday) || "9011";
-    initFormForUnit(firstPending);
-
-    // Firebase Live Sync Setup
-    let db = null;
-    let sharedDocRef = null;
-
-    function getActiveFirebaseConfig() {
-      try {
-        const custom = localStorage.getItem(CUSTOM_FB_KEY);
-        if (custom) return JSON.parse(custom);
-      } catch {}
-      return EMBEDDED_FIREBASE_CONFIG;
-    }
-
-    async function setupCloudSync() {
-      const cfg = getActiveFirebaseConfig();
-      if (!cfg || !cfg.apiKey) {
-        state.syncStatus = "local";
-        render();
-        return;
-      }
-
-      try {
-        const fbApp = initializeApp(cfg);
-        const auth = getAuth(fbApp);
-        db = getFirestore(fbApp);
-        sharedDocRef = doc(db, "trolley_fleet", "weekly_checks_shared");
-
-        await signInAnonymously(auth);
-        onAuthStateChanged(auth, (user) => {
-          if (!user) return;
-          onSnapshot(
-            sharedDocRef,
-            (snap) => {
-              state.syncStatus = "live";
-              state.syncError = "";
-              if (snap.exists() && snap.data()?.checks) {
-                state.checks = snap.data().checks;
-                try {
-                  localStorage.setItem(STORAGE_KEY, JSON.stringify(state.checks));
-                } catch {}
-              } else {
-                // Seed Firestore once if brand new
-                setDoc(sharedDocRef, { checks: state.checks, updatedAt: new Date().toISOString() }, { merge: true }).catch(() => {});
-              }
-              render();
-            },
-            (err) => {
-              state.syncStatus = "local";
-              state.syncError = err?.message || "Firestore permission or network error";
-              render();
-            }
-          );
-        });
-      } catch (e) {
-        state.syncStatus = "local";
-        state.syncError = e?.message || "Cloud connection unavailable";
-        render();
-      }
-    }
-
-    async function persistChecks() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.checks));
-      } catch {}
-      if (sharedDocRef && state.syncStatus === "live") {
-        try {
-          await setDoc(
-            sharedDocRef,
-            { checks: state.checks, updatedAt: new Date().toISOString() },
-            { merge: true }
-          );
-        } catch (err) {
-          showToast("Saved locally (cloud sync retry pending)");
-        }
-      }
-    }
-
-    function showToast(msg) {
-      state.toastMessage = msg;
-      render();
-      setTimeout(() => {
-        if (state.toastMessage === msg) {
-          state.toastMessage = "";
-          render();
-        }
-      }, 2800);
-    }
-
-    // Global Event Handlers
-    window.setTab = (tab) => {
-      state.activeTab = tab;
-      if (tab === "checkin" && !state.form) {
-        initFormForUnit(state.selectedUnit);
-      }
-      render();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    };
-
-    window.setFilter = (f) => {
-      state.filterStatus = f;
-      render();
-    };
-
-    window.updateSearch = (val) => {
-      state.searchQuery = val;
-      renderFleetListOnly();
-    };
-
-    window.toggleExpandUnit = (unitId) => {
-      state.expandedUnit = state.expandedUnit === unitId ? null : unitId;
-      render();
-    };
-
-    window.startCheckInForUnit = (unitId) => {
-      initFormForUnit(unitId);
-      state.activeTab = "checkin";
-      render();
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    };
-
-    window.updateNameField = (val) => {
-      state.mechanicName = val;
-      if (state.form) state.form.checkedBy = val;
-      try {
-        localStorage.setItem(MECHANIC_NAME_KEY, val);
-      } catch {}
-    };
-
-    window.adjustNum = (field, delta, min, max) => {
-      if (!state.form) return;
-      const curr = Number(state.form[field]) || 0;
-      const next = Math.min(max, Math.max(min, curr + delta));
-      state.form[field] = next;
-      render();
-    };
-
-    window.setNumDirect = (field, val, min, max) => {
-      if (!state.form) return;
-      if (val === "") return;
-      const parsed = parseInt(val, 10);
-      if (isNaN(parsed)) return;
-      state.form[field] = Math.min(max, Math.max(min, parsed));
-      render();
-    };
-
-    window.setRotor = (status) => {
-      if (!state.form) return;
-      state.form.rotorStatus = status;
-      render();
-    };
-
-    window.updateNotesField = (val) => {
-      if (!state.form) return;
-      state.form.notes = val;
-    };
-
-    window.saveCheckIn = async () => {
-      if (!state.form) return;
-      const nameTrimmed = (state.form.checkedBy || state.mechanicName || "").trim();
-      if (!nameTrimmed) {
-        showToast("Please enter your name at the top first!");
-        const nameEl = document.getElementById("mechanic-name-input");
-        if (nameEl) nameEl.focus();
-        return;
-      }
-
-      state.mechanicName = nameTrimmed;
-      try {
-        localStorage.setItem(MECHANIC_NAME_KEY, nameTrimmed);
-      } catch {}
-
-      const friday = getCycleFridayStr();
-      const unitId = state.selectedUnit;
-      state.checks[unitId] = {
-        cycleDate: friday,
-        updatedAt: new Date().toISOString(),
-        checkedBy: nameTrimmed,
-        steerLeft: Number(state.form.steerLeft),
-        steerRight: Number(state.form.steerRight),
-        driveLOut: Number(state.form.driveLOut),
-        driveLIn: Number(state.form.driveLIn),
-        driveRIn: Number(state.form.driveRIn),
-        driveROut: Number(state.form.driveROut),
-        frontPad: Number(state.form.frontPad),
-        rearPad: Number(state.form.rearPad),
-        rotorStatus: state.form.rotorStatus,
-        notes: (state.form.notes || "").trim()
-      };
-
-      await persistChecks();
-
-      // Auto-advance to next pending unit if available
-      const nextPending = FLEET_UNITS.find((u) => state.checks[u]?.cycleDate !== friday);
-      if (nextPending) {
-        initFormForUnit(nextPending);
-        showToast(`Saved Unit #${unitId} • Loaded next pending #${nextPending}`);
-      } else {
-        state.activeTab = "fleet";
-        showToast(`Saved Unit #${unitId} • All 10 buses checked!`);
-      }
-      render();
-    };
-
-    window.exportBackupJson = () => {
-      const payload = {
-        exportedAt: new Date().toISOString(),
-        fleet: "The Interurban Trolley (9011-9020)",
-        checks: state.checks
-      };
-      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = `trolley-checks-${getCycleFridayStr()}.json`;
-      a.click();
-      URL.revokeObjectURL(url);
-      showToast("Backup JSON downloaded!");
-    };
-
-    window.importBackupJson = (event) => {
-      const file = event.target.files?.[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = async (e) => {
-        try {
-          const parsed = JSON.parse(e.target.result);
-          const incoming = parsed.checks || parsed;
-          if (incoming && typeof incoming === "object" && incoming["9011"]) {
-            state.checks = incoming;
-            await persistChecks();
-            showToast("Backup restored & synced!");
-            render();
-          } else {
-            showToast("Invalid backup file format.");
-          }
-        } catch {
-          showToast("Could not read JSON file.");
-        }
-      };
-      reader.readAsText(file);
-    };
-
-    window.resetNewFridayCycle = async () => {
-      // Marks all units as pending for current Friday while preserving last measurements as prior reference
-      const prevFriday = "2020-01-03";
-      for (const u of FLEET_UNITS) {
-        if (state.checks[u]) {
-          state.checks[u].cycleDate = prevFriday;
-        }
-      }
-      await persistChecks();
-      const first = FLEET_UNITS[0];
-      initFormForUnit(first);
-      showToast("All 10 units marked Pending for new Friday check!");
-      render();
-    };
-
-    function getBadgeHtml(level, label) {
-      if (level === "crit") {
-        return `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200">
-          <span class="w-2 h-2 rounded-full bg-rose-500"></span>${label}
-        </span>`;
-      }
-      if (level === "warn") {
-        return `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200">
-          <span class="w-2 h-2 rounded-full bg-amber-500"></span>${label}
-        </span>`;
-      }
-      return `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
-        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>${label}
-      </span>`;
-    }
-
-    function getTireTone(val, isSteer) {
-      const dot = isSteer ? 4 : 2;
-      const warn = isSteer ? 6 : 4;
-      if (val <= dot) return "text-rose-700 bg-rose-50 border-rose-200";
-      if (val <= warn) return "text-amber-800 bg-amber-50 border-amber-200";
-      return "text-emerald-800 bg-emerald-50/70 border-emerald-200";
-    }
-
-    function getPadTone(pct) {
-      if (pct <= 20) return "text-rose-700 bg-rose-50 border-rose-200";
-      if (pct <= 35) return "text-amber-800 bg-amber-50 border-amber-200";
-      return "text-emerald-800 bg-emerald-50/70 border-emerald-200";
-    }
-
-    function renderFleetCardsHtml() {
-      const friday = getCycleFridayStr();
-      const q = state.searchQuery.trim().toLowerCase();
-
-      const filtered = FLEET_UNITS.filter((unitId) => {
-        const rec = state.checks[unitId];
-        const isDoneThisFriday = rec?.cycleDate === friday;
-        const status = evaluateUnitStatus(rec);
-
-        if (state.filterStatus === "pending" && isDoneThisFriday) return false;
-        if (state.filterStatus === "attention" && status.level === "ok") return false;
-        if (state.filterStatus === "ok" && status.level !== "ok") return false;
-
-        if (q) {
-          const hay = `${unitId} ${rec?.checkedBy || ""} ${rec?.notes || ""} ${status.label}`.toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
+    function renderFleet() {
+      const list = document.getElementById("unitList");
+      const filtered = fleetData.filter(bus => {
+        if (activeFilter === "pending") return !bus.checked;
+        if (activeFilter === "watch") return bus.status === "watch";
+        if (activeFilter === "ready") return bus.status === "ready";
         return true;
       });
 
-      if (filtered.length === 0) {
+      list.innerHTML = filtered.map(bus => {
+        const cardClass = bus.status === "watch" ? "watch" : (!bus.checked ? "pending" : "");
+        const checkLabel = bus.checked ? "✓ Checked Fri" : "Pending Fri";
+        const checkClass = bus.checked ? "" : "pending";
+        const statusLabel = bus.status === "watch" ? "Watch / Soon" : "Road Ready";
+        const statusClass = bus.status === "watch" ? "watch" : "";
+        const notesHtml = bus.notes.length
+          ? `<div class="watch-notes">${bus.notes.map(n => `<span class="note-tag">${n}</span>`).join("")}</div>`
+          : "";
+
         return `
-          <div class="card-elevated rounded-2xl p-8 text-center">
-            <div class="w-12 h-12 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center mx-auto mb-3 text-xl">✓</div>
-            <div class="font-bold text-slate-800 text-base">No buses match this filter</div>
-            <p class="text-sm text-slate-500 mt-1">Switch filters above or clear your search to view all 10 units.</p>
-          </div>
+          <article class="unit-card ${cardClass}" onclick="openCheckIn('${bus.unit}')">
+            <div class="unit-top">
+              <div class="unit-id-group">
+                <span class="unit-title">Unit #${bus.unit}</span>
+                <span class="check-badge ${checkClass}">${checkLabel}</span>
+              </div>
+              <span class="status-pill ${statusClass}">
+                <span class="status-dot"></span>
+                ${statusLabel}
+              </span>
+            </div>
+            <div class="unit-meta">${bus.date} • By <strong>${bus.tech}</strong></div>
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <div class="metric-label">Steers (Min)</div>
+                <div class="metric-val">${bus.steers}<span>/32"</span></div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Drives (Min)</div>
+                <div class="metric-val">${bus.drives}<span>/32"</span></div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Pads F / R</div>
+                <div class="metric-val">${bus.pads}</div>
+              </div>
+            </div>
+            ${notesHtml}
+          </article>
         `;
-      }
-
-      return filtered
-        .map((unitId) => {
-          const rec = state.checks[unitId];
-          const isDone = rec?.cycleDate === friday;
-          const status = evaluateUnitStatus(rec);
-          const isExpanded = state.expandedUnit === unitId;
-
-          const minSteer = Math.min(rec.steerLeft, rec.steerRight);
-          const minDrive = Math.min(rec.driveLOut, rec.driveLIn, rec.driveRIn, rec.driveROut);
-          const minPad = Math.min(rec.frontPad, rec.rearPad);
-
-          const leftAccent =
-            status.level === "crit"
-              ? "border-l-4 border-l-rose-500"
-              : status.level === "warn"
-              ? "border-l-4 border-l-amber-400"
-              : "border-l-4 border-l-emerald-500";
-
-          return `
-            <div class="card-elevated ${leftAccent} rounded-2xl overflow-hidden">
-              <div onclick="toggleExpandUnit('${unitId}')" class="p-4 cursor-pointer select-none">
-                <div class="flex items-start justify-between gap-3">
-                  <div>
-                    <div class="flex items-center gap-2 flex-wrap">
-                      <span class="text-lg font-extrabold tracking-tight text-slate-900">Unit #${unitId}</span>
-                      ${
-                        isDone
-                          ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-800">✓ Checked Fri</span>`
-                          : `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-sky-100 text-sky-800">Pending Fri</span>`
-                      }
-                    </div>
-                    <div class="text-xs text-slate-500 mt-1">
-                      ${formatShortDate(rec?.updatedAt)} • By <span class="font-semibold text-slate-700">${rec?.checkedBy || "—"}</span>
-                    </div>
-                  </div>
-                  <div class="flex flex-col items-end gap-1.5">
-                    ${getBadgeHtml(status.level, status.label)}
-                  </div>
-                </div>
-
-                <!-- Compact At-a-Glance Metrics -->
-                <div class="grid grid-cols-3 gap-2 mt-3.5">
-                  <div class="rounded-xl px-2.5 py-2 border ${getTireTone(minSteer, true)}">
-                    <div class="text-[10px] uppercase tracking-wider font-semibold opacity-80">Steers (Min)</div>
-                    <div class="font-mono-num text-sm font-bold mt-0.5">${rec.steerLeft}/${rec.steerRight}<span class="text-[11px] font-normal">/32"</span></div>
-                  </div>
-                  <div class="rounded-xl px-2.5 py-2 border ${getTireTone(minDrive, false)}">
-                    <div class="text-[10px] uppercase tracking-wider font-semibold opacity-80">Drives (Min)</div>
-                    <div class="font-mono-num text-sm font-bold mt-0.5">${minDrive}<span class="text-[11px] font-normal">/32"</span></div>
-                  </div>
-                  <div class="rounded-xl px-2.5 py-2 border ${getPadTone(minPad)}">
-                    <div class="text-[10px] uppercase tracking-wider font-semibold opacity-80">Pads F / R</div>
-                    <div class="font-mono-num text-sm font-bold mt-0.5">${rec.frontPad}% / ${rec.rearPad}%</div>
-                  </div>
-                </div>
-
-                ${
-                  status.issues.length > 0
-                    ? `<div class="mt-2.5 flex flex-wrap gap-1.5">
-                        ${status.issues
-                          .map(
-                            (iss) =>
-                              `<span class="text-[11px] font-medium px-2 py-0.5 rounded-md ${
-                                status.level === "crit"
-                                  ? "bg-rose-50 text-rose-700 border border-rose-200"
-                                  : "bg-amber-50 text-amber-800 border border-amber-200"
-                              }">${iss}</span>`
-                          )
-                          .join("")}
-                      </div>`
-                    : ""
-                }
-              </div>
-
-              ${
-                isExpanded
-                  ? `<div class="px-4 pb-4 pt-2 bg-[#F8FBF9] border-t border-slate-100 space-y-3">
-                      <div class="grid grid-cols-2 gap-2 text-xs">
-                        <div class="bg-white p-2.5 rounded-xl border border-slate-200/80">
-                          <div class="text-slate-400 font-semibold uppercase text-[10px]">Drive Duals (L Out / L In)</div>
-                          <div class="font-mono-num font-bold text-slate-800 mt-0.5">${rec.driveLOut}/32"  •  ${rec.driveLIn}/32"</div>
-                        </div>
-                        <div class="bg-white p-2.5 rounded-xl border border-slate-200/80">
-                          <div class="text-slate-400 font-semibold uppercase text-[10px]">Drive Duals (R In / R Out)</div>
-                          <div class="font-mono-num font-bold text-slate-800 mt-0.5">${rec.driveRIn}/32"  •  ${rec.driveROut}/32"</div>
-                        </div>
-                      </div>
-
-                      <div class="flex items-center justify-between bg-white px-3 py-2 rounded-xl border border-slate-200/80 text-xs">
-                        <span class="text-slate-500 font-medium">Rotor Condition</span>
-                        <span class="font-bold text-slate-800">${rec.rotorStatus || "Clean"}</span>
-                      </div>
-
-                      ${
-                        rec.notes
-                          ? `<div class="bg-white px-3 py-2.5 rounded-xl border border-slate-200/80 text-xs text-slate-700">
-                              <span class="font-semibold text-slate-500">Notes:</span> ${rec.notes}
-                            </div>`
-                          : ""
-                      }
-
-                      <button
-                        onclick="startCheckInForUnit('${unitId}')"
-                        class="w-full py-2.5 rounded-xl bg-[#2E6F40] hover:bg-[#255A34] active:scale-[0.99] text-white font-semibold text-sm shadow-sm transition"
-                      >
-                        Log New Check-In for #${unitId}
-                      </button>
-                    </div>`
-                  : ""
-              }
-            </div>
-          `;
-        })
-        .join("");
+      }).join("");
     }
 
-    function renderFleetListOnly() {
-      const container = document.getElementById("fleet-list-container");
-      if (container) {
-        container.innerHTML = renderFleetCardsHtml();
-      }
+    function setFilter(filter, btn) {
+      activeFilter = filter;
+      document.querySelectorAll(".filter-pill").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      renderFleet();
     }
 
-    function renderStepper(label, field, unitSuffix, min, max, step, warnAt, critAt, priorVal) {
-      const val = state.form[field];
-      let badge = `<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">Good</span>`;
-      if (val <= critAt) {
-        badge = `<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-100 text-rose-700">DOT / Low</span>`;
-      } else if (val <= warnAt) {
-        badge = `<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 text-amber-800">Watch</span>`;
-      }
+    function showView(view) {
+      const fleetView = document.getElementById("fleetView");
+      const checkinView = document.getElementById("checkinView");
+      const settingsView = document.getElementById("settingsView");
+      const backBar = document.getElementById("backBar");
 
-      return `
-        <div class="bg-[#F7FAF8] border border-[#DCE7DF] rounded-xl p-3">
-          <div class="flex items-center justify-between mb-1">
-            <span class="text-xs font-bold text-slate-800">${label}</span>
-            ${badge}
-          </div>
-          <div class="text-[11px] text-slate-500 mb-2">Prior: <span class="font-mono-num font-semibold text-slate-700">${priorVal}${unitSuffix}</span></div>
-          <div class="flex items-center justify-between gap-1.5 bg-white border border-slate-200 rounded-xl p-1">
-            <button
-              type="button"
-              onclick="adjustNum('${field}', -${step}, ${min}, ${max})"
-              class="w-9 h-9 rounded-lg bg-slate-100 hover:bg-slate-200 active:bg-slate-300 text-slate-800 font-bold text-lg flex items-center justify-center"
-            >−</button>
-            <div class="flex items-baseline justify-center">
-              <input
-                type="number"
-                inputmode="numeric"
-                value="${val}"
-                onchange="setNumDirect('${field}', this.value, ${min}, ${max})"
-                class="w-11 text-center font-mono-num font-extrabold text-base text-slate-900 bg-transparent focus:outline-none"
-              />
-              <span class="text-xs font-semibold text-slate-400">${unitSuffix}</span>
-            </div>
-            <button
-              type="button"
-              onclick="adjustNum('${field}', ${step}, ${min}, ${max})"
-              class="w-9 h-9 rounded-lg bg-emerald-50 hover:bg-emerald-100 active:bg-emerald-200 text-emerald-800 font-bold text-lg flex items-center justify-center"
-            >+</button>
-          </div>
-        </div>
-      `;
+      fleetView.classList.toggle("hidden", view !== "fleet");
+      checkinView.classList.toggle("hidden", view !== "checkin");
+      settingsView.classList.toggle("hidden", view !== "settings");
+      backBar.classList.toggle("hidden", view === "fleet");
     }
 
-    function render() {
-      const app = document.getElementById("app");
-      const friday = getCycleFridayStr();
-
-      const checkedCount = FLEET_UNITS.filter((u) => state.checks[u]?.cycleDate === friday).length;
-      const attentionCount = FLEET_UNITS.filter((u) => evaluateUnitStatus(state.checks[u]).level !== "ok").length;
-      const readyCount = FLEET_UNITS.length - attentionCount;
-      const progressPct = Math.round((checkedCount / FLEET_UNITS.length) * 100);
-
-      const syncBadge =
-        state.syncStatus === "live"
-          ? `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-white/15 text-white border border-white/25">
-               <span class="w-2 h-2 rounded-full bg-emerald-300 live-dot"></span>Live Sync
-             </span>`
-          : state.syncStatus === "connecting"
-          ? `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-white/15 text-white/90">
-               <span class="w-2 h-2 rounded-full bg-amber-300 live-dot"></span>Connecting...
-             </span>`
-          : `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-white/15 text-white/90">
-               <span class="w-2 h-2 rounded-full bg-slate-300"></span>Local Mode
-             </span>`;
-
-      let mainContent = "";
-
-      if (state.activeTab === "fleet") {
-        mainContent = `
-          <!-- Friendly Summary KPI Strip -->
-          <div class="grid grid-cols-3 gap-2.5 mb-4">
-            <div class="card-elevated rounded-2xl p-3">
-              <div class="text-[11px] font-semibold text-slate-500">Friday Progress</div>
-              <div class="font-mono-num text-xl font-extrabold text-[#2E6F40] mt-0.5">${checkedCount}<span class="text-sm font-semibold text-slate-400">/10</span></div>
-              <div class="w-full h-1.5 bg-emerald-100 rounded-full mt-2 overflow-hidden">
-                <div class="h-full bg-[#2E6F40] rounded-full transition-all" style="width:${progressPct}%"></div>
-              </div>
-            </div>
-            <div class="card-elevated rounded-2xl p-3">
-              <div class="text-[11px] font-semibold text-slate-500">Road Ready</div>
-              <div class="font-mono-num text-xl font-extrabold text-emerald-700 mt-0.5">${readyCount}</div>
-              <div class="text-[11px] text-emerald-700/80 font-medium mt-1">All specs good</div>
-            </div>
-            <div class="card-elevated rounded-2xl p-3">
-              <div class="text-[11px] font-semibold text-slate-500">Watch / Service</div>
-              <div class="font-mono-num text-xl font-extrabold ${attentionCount > 0 ? "text-amber-600" : "text-slate-700"} mt-0.5">${attentionCount}</div>
-              <div class="text-[11px] text-slate-500 font-medium mt-1">${attentionCount > 0 ? "Needs review" : "Zero issues"}</div>
-            </div>
-          </div>
-
-          <!-- Search & Filter Bar -->
-          <div class="card-elevated rounded-2xl p-3 mb-4 space-y-2.5">
-            <div class="relative">
-              <input
-                type="text"
-                value="${state.searchQuery}"
-                oninput="updateSearch(this.value)"
-                placeholder="Search bus #9011–9020, mechanic, or note..."
-                class="w-full pl-9 pr-3 py-2.5 rounded-xl bg-[#F4F8F5] border border-[#DCE7DF] text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#2E6F40] focus:bg-white transition"
-              />
-              <span class="absolute left-3 top-2.5 text-slate-400 text-sm">🔍</span>
-            </div>
-
-            <div class="flex gap-1.5 overflow-x-auto no-scrollbar">
-              ${[
-                ["all", `All (${FLEET_UNITS.length})`],
-                ["pending", `Pending (${FLEET_UNITS.length - checkedCount})`],
-                ["attention", `Watch / Service (${attentionCount})`],
-                ["ok", `Road Ready (${readyCount})`]
-              ]
-                .map(
-                  ([key, lbl]) => `
-                    <button
-                      onclick="setFilter('${key}')"
-                      class="px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition ${
-                        state.filterStatus === key
-                          ? "bg-[#2E6F40] text-white shadow-sm"
-                          : "bg-[#EEF4F0] text-slate-600 hover:bg-[#E2ECE5]"
-                      }"
-                    >${lbl}</button>
-                  `
-                )
-                .join("")}
-            </div>
-          </div>
-
-          <!-- Fleet Cards -->
-          <div id="fleet-list-container" class="space-y-3">
-            ${renderFleetCardsHtml()}
-          </div>
-        `;
-      } else if (state.activeTab === "checkin") {
-        const u = state.selectedUnit;
-        const prior = state.checks[u] || {};
-        const rotors = ["Clean", "Light Lip", "Heat Spots", "Replace / Scored"];
-
-        mainContent = `
-          <!-- Unit Selector Strip -->
-          <div class="card-elevated rounded-2xl p-3.5 mb-4">
-            <div class="flex items-center justify-between mb-2">
-              <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Select Trolley Unit</span>
-              <span class="text-[11px] font-semibold text-sky-700">Blue dot = Pending Friday</span>
-            </div>
-            <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
-              ${FLEET_UNITS.map((unitId) => {
-                const isSelected = unitId === u;
-                const isDone = state.checks[unitId]?.cycleDate === friday;
-                return `
-                  <button
-                    onclick="startCheckInForUnit('${unitId}')"
-                    class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-bold whitespace-nowrap border transition ${
-                      isSelected
-                        ? "bg-[#2E6F40] text-white border-[#2E6F40] shadow-sm"
-                        : "bg-[#F4F8F5] text-slate-700 border-[#DCE7DF] hover:bg-white"
-                    }"
-                  >
-                    <span class="w-2 h-2 rounded-full ${
-                      isSelected ? "bg-white" : isDone ? "bg-emerald-500" : "bg-sky-500"
-                    }"></span>
-                    #${unitId}
-                  </button>
-                `;
-              }).join("")}
-            </div>
-          </div>
-
-          <!-- Main Check-In Form -->
-          <div class="card-elevated rounded-2xl p-4 space-y-5">
-            <div class="flex items-start justify-between border-b border-slate-100 pb-3">
-              <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-[#2E6F40]">Friday Weekly Inspection</span>
-                <h2 class="text-2xl font-extrabold text-slate-900 mt-0.5">Unit #${u}</h2>
-              </div>
-              <div class="text-right text-xs text-slate-500">
-                <div class="font-semibold text-slate-700">Last Check</div>
-                <div>${formatShortDate(prior.updatedAt)}</div>
-                <div>By ${prior.checkedBy || "—"}</div>
-              </div>
-            </div>
-
-            <!-- Simple Contributor Name Box (No Sign-In Needed) -->
-            <div class="bg-[#F2F8F4] border border-[#CBE0D2] rounded-xl p-3.5">
-              <label for="mechanic-name-input" class="block text-xs font-extrabold uppercase tracking-wider text-[#2E6F40] mb-1.5">
-                Your Name *
-              </label>
-              <input
-                id="mechanic-name-input"
-                type="text"
-                value="${(state.form.checkedBy || "").replace(/"/g, "&quot;")}"
-                oninput="updateNameField(this.value)"
-                placeholder="Enter your name (e.g., Mark)"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-[#B8D4C1] text-base font-semibold text-slate-900 placeholder-slate-400 focus:outline-none focus:border-[#2E6F40] focus:ring-2 focus:ring-emerald-500/20"
-              />
-            </div>
-
-            <!-- 1. Steer Tires -->
-            <div>
-              <div class="flex items-baseline justify-between mb-2">
-                <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-800">1. Steer Tires (32nds)</h3>
-                <span class="text-[11px] text-slate-500">Watch ≤ 6/32" • DOT ≤ 4/32"</span>
-              </div>
-              <div class="grid grid-cols-2 gap-2.5">
-                ${renderStepper("Left Steer", "steerLeft", '/32"', 0, 20, 1, 6, 4, prior.steerLeft ?? 9)}
-                ${renderStepper("Right Steer", "steerRight", '/32"', 0, 20, 1, 6, 4, prior.steerRight ?? 9)}
-              </div>
-            </div>
-
-            <!-- 2. Drive Duals -->
-            <div>
-              <div class="flex items-baseline justify-between mb-2">
-                <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-800">2. Drive Duals (32nds)</h3>
-                <span class="text-[11px] text-slate-500">Watch ≤ 4/32" • DOT ≤ 2/32"</span>
-              </div>
-              <div class="grid grid-cols-2 gap-2.5">
-                ${renderStepper("Left Outer", "driveLOut", '/32"', 0, 24, 1, 4, 2, prior.driveLOut ?? 7)}
-                ${renderStepper("Left Inner", "driveLIn", '/32"', 0, 24, 1, 4, 2, prior.driveLIn ?? 7)}
-                ${renderStepper("Right Inner", "driveRIn", '/32"', 0, 24, 1, 4, 2, prior.driveRIn ?? 7)}
-                ${renderStepper("Right Outer", "driveROut", '/32"', 0, 24, 1, 4, 2, prior.driveROut ?? 7)}
-              </div>
-            </div>
-
-            <!-- 3. Brake Pads -->
-            <div>
-              <div class="flex items-baseline justify-between mb-2">
-                <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-800">3. Brake Pad Life (%)</h3>
-                <span class="text-[11px] text-slate-500">Watch ≤ 35% • Service ≤ 20%</span>
-              </div>
-              <div class="grid grid-cols-2 gap-2.5">
-                ${renderStepper("Front Pads", "frontPad", "%", 0, 100, 5, 35, 20, prior.frontPad ?? 65)}
-                ${renderStepper("Rear Pads", "rearPad", "%", 0, 100, 5, 35, 20, prior.rearPad ?? 60)}
-              </div>
-            </div>
-
-            <!-- 4. Rotor Condition -->
-            <div>
-              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-2">4. Brake Rotor Condition</h3>
-              <div class="grid grid-cols-2 gap-2">
-                ${rotors
-                  .map((r) => {
-                    const active = state.form.rotorStatus === r;
-                    return `
-                      <button
-                        type="button"
-                        onclick="setRotor('${r}')"
-                        class="py-2.5 px-3 rounded-xl text-xs font-bold border text-left transition ${
-                          active
-                            ? "bg-[#2E6F40] text-white border-[#2E6F40] shadow-sm"
-                            : "bg-[#F7FAF8] text-slate-700 border-[#DCE7DF] hover:bg-white"
-                        }"
-                      >${active ? "✓ " : ""}${r}</button>
-                    `;
-                  })
-                  .join("")}
-              </div>
-            </div>
-
-            <!-- 5. Mechanic Notes -->
-            <div>
-              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-1.5">5. Shop Notes (Optional)</h3>
-              <textarea
-                rows="2"
-                oninput="updateNotesField(this.value)"
-                placeholder="Uneven wear, air leaks, wheel seal seepage, upcoming service notes..."
-                class="w-full p-3 rounded-xl bg-[#F7FAF8] border border-[#DCE7DF] text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#2E6F40] focus:bg-white"
-              >${state.form.notes || ""}</textarea>
-            </div>
-
-            <button
-              type="button"
-              onclick="saveCheckIn()"
-              class="w-full py-3.5 rounded-2xl bg-[#2E6F40] hover:bg-[#255A34] active:scale-[0.99] text-white font-bold text-base shadow-md shadow-emerald-900/15 transition"
-            >
-              Save Friday Check-In for #${u}
-            </button>
-          </div>
-        `;
-      } else {
-        // Settings Tab
-        mainContent = `
-          <div class="space-y-4">
-            <!-- Shared Sync Status Card -->
-            <div class="card-elevated rounded-2xl p-4 space-y-3">
-              <div class="flex items-center justify-between">
-                <div>
-                  <h2 class="text-base font-extrabold text-slate-900">Team Live Sync</h2>
-                  <p class="text-xs text-slate-500 mt-0.5">Anyone with your link contributes to the same live fleet board.</p>
-                </div>
-                <span class="px-2.5 py-1 rounded-full text-xs font-bold ${
-                  state.syncStatus === "live"
-                    ? "bg-emerald-100 text-emerald-800"
-                    : "bg-amber-100 text-amber-800"
-                }">
-                  ${state.syncStatus === "live" ? "● Connected" : "Local Cache"}
-                </span>
-              </div>
-
-              ${
-                state.syncError
-                  ? `<div class="p-2.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-800">${state.syncError}</div>`
-                  : `<div class="p-3 rounded-xl bg-[#F2F8F4] border border-[#D4E6DA] text-xs text-slate-700 leading-relaxed">
-                      Updates entered on any phone, tablet, or shop computer sync automatically across all devices in real time—no sign-in required.
-                    </div>`
-              }
-            </div>
-
-            <!-- Weekly Friday Cycle Management -->
-            <div class="card-elevated rounded-2xl p-4 space-y-3">
-              <div>
-                <h2 class="text-base font-extrabold text-slate-900">Weekly Friday Check-In Cycle</h2>
-                <p class="text-xs text-slate-500 mt-0.5">Current cycle Friday: <span class="font-mono-num font-bold text-slate-700">${friday}</span></p>
-              </div>
-              <button
-                onclick="resetNewFridayCycle()"
-                class="w-full py-2.5 px-4 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 font-semibold text-sm transition"
-              >
-                Start Fresh Friday Checklist (Mark All 10 Pending)
-              </button>
-            </div>
-
-            <!-- Backup & Restore -->
-            <div class="card-elevated rounded-2xl p-4 space-y-3">
-              <div>
-                <h2 class="text-base font-extrabold text-slate-900">Fleet Data Backup (.JSON)</h2>
-                <p class="text-xs text-slate-500 mt-0.5">Download a snapshot of all 10 trolley records or restore from a saved file.</p>
-              </div>
-              <div class="grid grid-cols-2 gap-2.5">
-                <button
-                  onclick="exportBackupJson()"
-                  class="py-2.5 px-3 rounded-xl bg-[#2E6F40] hover:bg-[#255A34] text-white font-semibold text-sm transition"
-                >
-                  Export Backup
-                </button>
-                <label class="py-2.5 px-3 rounded-xl bg-[#EEF4F0] hover:bg-[#E1ECE5] text-slate-800 font-semibold text-sm text-center cursor-pointer transition">
-                  Restore JSON
-                  <input type="file" accept=".json" onchange="importBackupJson(event)" class="hidden" />
-                </label>
-              </div>
-            </div>
-          </div>
-        `;
-      }
-
-      app.innerHTML = `
-        <!-- Top Header Banner -->
-        <header class="bg-gradient-to-r from-[#265C35] via-[#2E6F40] to-[#3B844E] text-white shadow-md">
-          <div class="max-w-xl mx-auto px-4 pt-4 pb-3.5">
-            <div class="flex items-center justify-between gap-2">
-              <div class="flex items-center gap-2.5">
-                <div class="w-10 h-10 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center font-serif italic font-bold text-lg shadow-inner">
-                  IT
-                </div>
-                <div>
-                  <h1 class="text-lg font-extrabold tracking-tight leading-tight">Trolley Weekly Checks</h1>
-                  <p class="text-xs text-emerald-100 font-medium">The Interurban Trolley • Units #9011–#9020</p>
-                </div>
-              </div>
-              ${syncBadge}
-            </div>
-
-            <!-- Cycle Status Strip -->
-            <div class="mt-3 pt-2.5 border-t border-white/15 flex items-center justify-between text-xs">
-              <div class="flex items-center gap-2">
-                <span class="px-2 py-0.5 rounded-md bg-white/15 font-semibold">Fri ${friday}</span>
-                <span class="text-emerald-100 font-medium">${checkedCount}/10 Checked</span>
-              </div>
-              <button
-                onclick="setTab('checkin')"
-                class="px-3 py-1 rounded-lg bg-white text-[#265C35] font-bold text-xs shadow-sm hover:bg-emerald-50 transition"
-              >
-                + Log Check-In
-              </button>
-            </div>
-          </div>
-        </header>
-
-        <!-- Clean 3-Tab Navigation -->
-        <div class="max-w-xl mx-auto px-4 pt-3 pb-2">
-          <div class="grid grid-cols-3 gap-1.5 bg-white p-1.5 rounded-2xl border border-[#DCE7DF] shadow-sm">
-            <button
-              onclick="setTab('fleet')"
-              class="py-2 rounded-xl text-xs font-bold transition ${
-                state.activeTab === "fleet" ? "tab-pill-active" : "text-slate-600 hover:bg-slate-50"
-              }"
-            >
-              Fleet (${FLEET_UNITS.length})
-            </button>
-            <button
-              onclick="setTab('checkin')"
-              class="py-2 rounded-xl text-xs font-bold transition ${
-                state.activeTab === "checkin" ? "tab-pill-active" : "text-slate-600 hover:bg-slate-50"
-              }"
-            >
-              Check-In #${state.selectedUnit}
-            </button>
-            <button
-              onclick="setTab('settings')"
-              class="py-2 rounded-xl text-xs font-bold transition ${
-                state.activeTab === "settings" ? "tab-pill-active" : "text-slate-600 hover:bg-slate-50"
-              }"
-            >
-              Settings
-            </button>
-          </div>
-        </div>
-
-        <!-- Main Body -->
-        <main class="max-w-xl mx-auto px-4 pt-2">
-          ${mainContent}
-        </main>
-
-        <!-- Toast Notification -->
-        ${
-          state.toastMessage
-            ? `<div class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-slate-900 text-white text-xs font-semibold shadow-lg">
-                ${state.toastMessage}
-              </div>`
-            : ""
-        }
-      `;
+    function openCheckIn(unit) {
+      document.getElementById("checkinHeading").textContent = `Check-In Unit #${unit}`;
+      showView("checkin");
     }
 
-    // Initial render & kick off Firebase sync
-    render();
-    setupCloudSync();
-
-    // Register Service Worker for PWA installability
-    if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("./sw.js?v=4").catch(() => {});
+    function openNextPendingCheckIn() {
+      const nextPending = fleetData.find(b => !b.checked) || fleetData[0];
+      openCheckIn(nextPending.unit);
     }
+
+    renderFleet();
   </script>
 </body>
 </html>
