@@ -113,6 +113,7 @@
       align-items: center;
       margin-top: 14px;
       gap: 10px;
+      flex-wrap: wrap;
     }
 
     .date-progress {
@@ -418,7 +419,7 @@
 </head>
 <body>
 
-  <!-- Simplified Header (No IT Logo Badge, Gear Icon Added) -->
+  <!-- Simplified Header (No IT Badge, Gear Icon, Next Check Due) -->
   <header class="app-header">
     <div class="header-inner">
       <div class="header-top">
@@ -448,7 +449,7 @@
 
       <div class="header-bottom">
         <div class="date-progress">
-          <span class="date-badge" id="fridayDateBadge">Fri 2026-12-11</span>
+          <span class="date-badge" id="nextCheckDueBadge">Next check due: Fri 2026-12-18</span>
           <span id="headerProgressText">6/10 Checked</span>
         </div>
         <button type="button" class="btn-primary" onclick="openNextPendingCheckIn()">
@@ -534,6 +535,21 @@
 
     let activeFilter = "all";
 
+    function getNextFridayDueText() {
+      const now = new Date();
+      const dayOfWeek = now.getDay(); // 0 = Sun, 5 = Fri, 6 = Sat
+      const daysUntilFriday = (5 - dayOfWeek + 7) % 7;
+
+      const nextFriday = new Date(now);
+      nextFriday.setDate(now.getDate() + daysUntilFriday);
+
+      const yyyy = nextFriday.getFullYear();
+      const mm = String(nextFriday.getMonth() + 1).padStart(2, "0");
+      const dd = String(nextFriday.getDate()).padStart(2, "0");
+
+      return `Next check due: Fri ${yyyy}-${mm}-${dd}`;
+    }
+
     function renderFleet() {
       const list = document.getElementById("unitList");
       const filtered = fleetData.filter(bus => {
@@ -615,6 +631,7 @@
       openCheckIn(nextPending.unit);
     }
 
+    document.getElementById("nextCheckDueBadge").textContent = getNextFridayDueText();
     renderFleet();
   </script>
 </body>
