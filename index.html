@@ -329,7 +329,7 @@
         ["Right Outer Drive", rec.driveROut]
       ];
       for (const [label, val] of drives) {
-        if (val <= 2) bump("crit", `${label} at${val}/32" (DOT minimum)`);
+        if (val <= 2) bump("crit", `${label} at ${val}/32" (DOT minimum)`);
         else if (val <= 4) bump("warn", `${label} low (${val}/32")`);
       }
 
@@ -341,7 +341,9 @@
       else if (rec.rearPad <= 35) bump("warn", `Rear Brake Pads low (${rec.rearPad}%)`);
 
       // Rotors
-      if (rec.rotorStatus === "Replace / Scored") bump("crit", `Rotors: ${rec.rotorStatus}`); else if (rec.rotorStatus === "Light Lip" \vert{}\vert{} rec.rotorStatus === "Heat Spots") { bump("warn", `Rotors: ${rec.rotorStatus}`);
+      if (rec.rotorStatus === "Replace / Scored") bump("crit", `Rotors: ${rec.rotorStatus}`);
+      else if (rec.rotorStatus === "Light Lip" || rec.rotorStatus === "Heat Spots") {
+        bump("warn", `Rotors: ${rec.rotorStatus}`);
       }
 
       if (level === "crit") return { level: "crit", label: "Action Needed", issues };
@@ -707,7 +709,7 @@
         if (state.filterStatus === "ok" && status.level !== "ok") return false;
 
         if (q) {
-          const hay = `${unitId}${rec?.checkedBy || ""} ${rec?.notes \vert{}\vert{} ""} ${status.label}`.toLowerCase();
+          const hay = `${unitId} ${rec?.checkedBy || ""} ${rec?.notes || ""} ${status.label}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -747,7 +749,8 @@
                 <div class="flex items-start justify-between gap-3">
                   <div>
                     <div class="flex items-center gap-2 flex-wrap">
-                      <span class="text-lg font-extrabold tracking-tight text-slate-900">Unit #${unitId}</span>${
+                      <span class="text-lg font-extrabold tracking-tight text-slate-900">Unit #${unitId}</span>
+                      ${
                         isDone
                           ? `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-emerald-100 text-emerald-800">✓ Checked Fri</span>`
                           : `<span class="px-2 py-0.5 rounded-md text-[11px] font-bold bg-sky-100 text-sky-800">Pending Fri</span>`
@@ -774,7 +777,7 @@
                   </div>
                   <div class="rounded-xl px-2.5 py-2 border ${getPadTone(minPad)}">
                     <div class="text-[10px] uppercase tracking-wider font-semibold opacity-80">Pads F / R</div>
-                    <div class="font-mono-num text-sm font-bold mt-0.5">${rec.frontPad}\% /${rec.rearPad}%</div>
+                    <div class="font-mono-num text-sm font-bold mt-0.5">${rec.frontPad}% / ${rec.rearPad}%</div>
                   </div>
                 </div>
 
@@ -784,7 +787,11 @@
                         ${status.issues
                           .map(
                             (iss) =>
-                              `<span class="text-[11px] font-medium px-2 py-0.5 rounded-md ${ status.level === "crit" ? "bg-rose-50 text-rose-700 border border-rose-200" : "bg-amber-50 text-amber-800 border border-amber-200" }">${iss}</span>`
+                              `<span class="text-[11px] font-medium px-2 py-0.5 rounded-md ${
+                                status.level === "crit"
+                                  ? "bg-rose-50 text-rose-700 border border-rose-200"
+                                  : "bg-amber-50 text-amber-800 border border-amber-200"
+                              }">${iss}</span>`
                           )
                           .join("")}
                       </div>`
@@ -853,13 +860,14 @@
       return `
         <div class="bg-[#F7FAF8] border border-[#DCE7DF] rounded-xl p-3">
           <div class="flex items-center justify-between mb-1">
-            <span class="text-xs font-bold text-slate-800">${label}</span>${badge}
+            <span class="text-xs font-bold text-slate-800">${label}</span>
+            ${badge}
           </div>
           <div class="text-[11px] text-slate-500 mb-2">Prior: <span class="font-mono-num font-semibold text-slate-700">${priorVal}${unitSuffix}</span></div>
           <div class="flex items-center justify-between gap-1.5 bg-white border border-slate-200 rounded-xl p-1">
             <button
               type="button"
-              onclick="adjustNum('${field}', -${step}, ${min},${max})"
+              onclick="adjustNum('${field}', -${step}, ${min}, ${max})"
               class="w-9 h-9 rounded-lg bg-slate-100 hover:bg-slate-200 active:bg-slate-300 text-slate-800 font-bold text-lg flex items-center justify-center"
             >−</button>
             <div class="flex items-baseline justify-center">
@@ -867,14 +875,14 @@
                 type="number"
                 inputmode="numeric"
                 value="${val}"
-                onchange="setNumDirect('${field}', this.value, ${min},${max})"
+                onchange="setNumDirect('${field}', this.value, ${min}, ${max})"
                 class="w-11 text-center font-mono-num font-extrabold text-base text-slate-900 bg-transparent focus:outline-none"
               />
               <span class="text-xs font-semibold text-slate-400">${unitSuffix}</span>
             </div>
             <button
               type="button"
-              onclick="adjustNum('${field}',${step}, ${min},${max})"
+              onclick="adjustNum('${field}', ${step}, ${min}, ${max})"
               class="w-9 h-9 rounded-lg bg-emerald-50 hover:bg-emerald-100 active:bg-emerald-200 text-emerald-800 font-bold text-lg flex items-center justify-center"
             >+</button>
           </div>
@@ -1049,4 +1057,225 @@
             <!-- 2. Drive Duals -->
             <div>
               <div class="flex items-baseline justify-between mb-2">
-                <h3 class="text-xs font-extrabold uppercase tracking-wider text-
+                <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-800">2. Drive Duals (32nds)</h3>
+                <span class="text-[11px] text-slate-500">Watch ≤ 4/32" • DOT ≤ 2/32"</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2.5">
+                ${renderStepper("Left Outer", "driveLOut", '/32"', 0, 24, 1, 4, 2, prior.driveLOut ?? 7)}
+                ${renderStepper("Left Inner", "driveLIn", '/32"', 0, 24, 1, 4, 2, prior.driveLIn ?? 7)}
+                ${renderStepper("Right Inner", "driveRIn", '/32"', 0, 24, 1, 4, 2, prior.driveRIn ?? 7)}
+                ${renderStepper("Right Outer", "driveROut", '/32"', 0, 24, 1, 4, 2, prior.driveROut ?? 7)}
+              </div>
+            </div>
+
+            <!-- 3. Brake Pads -->
+            <div>
+              <div class="flex items-baseline justify-between mb-2">
+                <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-800">3. Brake Pad Life (%)</h3>
+                <span class="text-[11px] text-slate-500">Watch ≤ 35% • Service ≤ 20%</span>
+              </div>
+              <div class="grid grid-cols-2 gap-2.5">
+                ${renderStepper("Front Pads", "frontPad", "%", 0, 100, 5, 35, 20, prior.frontPad ?? 65)}
+                ${renderStepper("Rear Pads", "rearPad", "%", 0, 100, 5, 35, 20, prior.rearPad ?? 60)}
+              </div>
+            </div>
+
+            <!-- 4. Rotor Condition -->
+            <div>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-2">4. Brake Rotor Condition</h3>
+              <div class="grid grid-cols-2 gap-2">
+                ${rotors
+                  .map((r) => {
+                    const active = state.form.rotorStatus === r;
+                    return `
+                      <button
+                        type="button"
+                        onclick="setRotor('${r}')"
+                        class="py-2.5 px-3 rounded-xl text-xs font-bold border text-left transition ${
+                          active
+                            ? "bg-[#2E6F40] text-white border-[#2E6F40] shadow-sm"
+                            : "bg-[#F7FAF8] text-slate-700 border-[#DCE7DF] hover:bg-white"
+                        }"
+                      >${active ? "✓ " : ""}${r}</button>
+                    `;
+                  })
+                  .join("")}
+              </div>
+            </div>
+
+            <!-- 5. Mechanic Notes -->
+            <div>
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-800 mb-1.5">5. Shop Notes (Optional)</h3>
+              <textarea
+                rows="2"
+                oninput="updateNotesField(this.value)"
+                placeholder="Uneven wear, air leaks, wheel seal seepage, upcoming service notes..."
+                class="w-full p-3 rounded-xl bg-[#F7FAF8] border border-[#DCE7DF] text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:border-[#2E6F40] focus:bg-white"
+              >${state.form.notes || ""}</textarea>
+            </div>
+
+            <button
+              type="button"
+              onclick="saveCheckIn()"
+              class="w-full py-3.5 rounded-2xl bg-[#2E6F40] hover:bg-[#255A34] active:scale-[0.99] text-white font-bold text-base shadow-md shadow-emerald-900/15 transition"
+            >
+              Save Friday Check-In for #${u}
+            </button>
+          </div>
+        `;
+      } else {
+        // Settings Tab
+        mainContent = `
+          <div class="space-y-4">
+            <!-- Shared Sync Status Card -->
+            <div class="card-elevated rounded-2xl p-4 space-y-3">
+              <div class="flex items-center justify-between">
+                <div>
+                  <h2 class="text-base font-extrabold text-slate-900">Team Live Sync</h2>
+                  <p class="text-xs text-slate-500 mt-0.5">Anyone with your link contributes to the same live fleet board.</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-xs font-bold ${
+                  state.syncStatus === "live"
+                    ? "bg-emerald-100 text-emerald-800"
+                    : "bg-amber-100 text-amber-800"
+                }">
+                  ${state.syncStatus === "live" ? "● Connected" : "Local Cache"}
+                </span>
+              </div>
+
+              ${
+                state.syncError
+                  ? `<div class="p-2.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-800">${state.syncError}</div>`
+                  : `<div class="p-3 rounded-xl bg-[#F2F8F4] border border-[#D4E6DA] text-xs text-slate-700 leading-relaxed">
+                      Updates entered on any phone, tablet, or shop computer sync automatically across all devices in real time—no sign-in required.
+                    </div>`
+              }
+            </div>
+
+            <!-- Weekly Friday Cycle Management -->
+            <div class="card-elevated rounded-2xl p-4 space-y-3">
+              <div>
+                <h2 class="text-base font-extrabold text-slate-900">Weekly Friday Check-In Cycle</h2>
+                <p class="text-xs text-slate-500 mt-0.5">Current cycle Friday: <span class="font-mono-num font-bold text-slate-700">${friday}</span></p>
+              </div>
+              <button
+                onclick="resetNewFridayCycle()"
+                class="w-full py-2.5 px-4 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 font-semibold text-sm transition"
+              >
+                Start Fresh Friday Checklist (Mark All 10 Pending)
+              </button>
+            </div>
+
+            <!-- Backup & Restore -->
+            <div class="card-elevated rounded-2xl p-4 space-y-3">
+              <div>
+                <h2 class="text-base font-extrabold text-slate-900">Fleet Data Backup (.JSON)</h2>
+                <p class="text-xs text-slate-500 mt-0.5">Download a snapshot of all 10 trolley records or restore from a saved file.</p>
+              </div>
+              <div class="grid grid-cols-2 gap-2.5">
+                <button
+                  onclick="exportBackupJson()"
+                  class="py-2.5 px-3 rounded-xl bg-[#2E6F40] hover:bg-[#255A34] text-white font-semibold text-sm transition"
+                >
+                  Export Backup
+                </button>
+                <label class="py-2.5 px-3 rounded-xl bg-[#EEF4F0] hover:bg-[#E1ECE5] text-slate-800 font-semibold text-sm text-center cursor-pointer transition">
+                  Restore JSON
+                  <input type="file" accept=".json" onchange="importBackupJson(event)" class="hidden" />
+                </label>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      app.innerHTML = `
+        <!-- Top Header Banner -->
+        <header class="bg-gradient-to-r from-[#265C35] via-[#2E6F40] to-[#3B844E] text-white shadow-md">
+          <div class="max-w-xl mx-auto px-4 pt-4 pb-3.5">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5">
+                <div class="w-10 h-10 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center font-serif italic font-bold text-lg shadow-inner">
+                  IT
+                </div>
+                <div>
+                  <h1 class="text-lg font-extrabold tracking-tight leading-tight">Trolley Weekly Checks</h1>
+                  <p class="text-xs text-emerald-100 font-medium">The Interurban Trolley • Units #9011–#9020</p>
+                </div>
+              </div>
+              ${syncBadge}
+            </div>
+
+            <!-- Cycle Status Strip -->
+            <div class="mt-3 pt-2.5 border-t border-white/15 flex items-center justify-between text-xs">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded-md bg-white/15 font-semibold">Fri ${friday}</span>
+                <span class="text-emerald-100 font-medium">${checkedCount}/10 Checked</span>
+              </div>
+              <button
+                onclick="setTab('checkin')"
+                class="px-3 py-1 rounded-lg bg-white text-[#265C35] font-bold text-xs shadow-sm hover:bg-emerald-50 transition"
+              >
+                + Log Check-In
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <!-- Clean 3-Tab Navigation -->
+        <div class="max-w-xl mx-auto px-4 pt-3 pb-2">
+          <div class="grid grid-cols-3 gap-1.5 bg-white p-1.5 rounded-2xl border border-[#DCE7DF] shadow-sm">
+            <button
+              onclick="setTab('fleet')"
+              class="py-2 rounded-xl text-xs font-bold transition ${
+                state.activeTab === "fleet" ? "tab-pill-active" : "text-slate-600 hover:bg-slate-50"
+              }"
+            >
+              Fleet (${FLEET_UNITS.length})
+            </button>
+            <button
+              onclick="setTab('checkin')"
+              class="py-2 rounded-xl text-xs font-bold transition ${
+                state.activeTab === "checkin" ? "tab-pill-active" : "text-slate-600 hover:bg-slate-50"
+              }"
+            >
+              Check-In #${state.selectedUnit}
+            </button>
+            <button
+              onclick="setTab('settings')"
+              class="py-2 rounded-xl text-xs font-bold transition ${
+                state.activeTab === "settings" ? "tab-pill-active" : "text-slate-600 hover:bg-slate-50"
+              }"
+            >
+              Settings
+            </button>
+          </div>
+        </div>
+
+        <!-- Main Body -->
+        <main class="max-w-xl mx-auto px-4 pt-2">
+          ${mainContent}
+        </main>
+
+        <!-- Toast Notification -->
+        ${
+          state.toastMessage
+            ? `<div class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-slate-900 text-white text-xs font-semibold shadow-lg">
+                ${state.toastMessage}
+              </div>`
+            : ""
+        }
+      `;
+    }
+
+    // Initial render & kick off Firebase sync
+    render();
+    setupCloudSync();
+
+    // Register Service Worker for PWA installability
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js?v=4").catch(() => {});
+    }
+  </script>
+</body>
+</html>
